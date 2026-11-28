@@ -164,25 +164,20 @@
     "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much."
   },
   {
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-    "source": "The Hacker News",
-    "published": "2026-11-26T15:13:41+00:00",
-    "raw_text": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "source": "BleepingComputer",
+    "published": "2026-11-28T15:32:49+00:00",
+    "raw_text": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
     "categories": [
-      "Cybersecurity",
-      "Networks"
+      "Cybersecurity"
     ],
     "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
       "Cybersecurity": [
-        "malware",
-        "threat"
+        "malware"
       ]
     },
-    "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong"
+    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
   },
   {
     "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -451,24 +446,6 @@
       ]
     },
     "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]"
-  },
-  {
-    "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-    "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-    "source": "BleepingComputer",
-    "published": "2026-11-26T15:23:28+00:00",
-    "raw_text": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "malware",
-        "zero-day",
-        "exploit"
-      ]
-    },
-    "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]"
   },
   {
     "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
@@ -819,18 +796,6 @@
     "summary": "The open source version of CyberStrikeAI has been permanently removed from, but an enterprise version of the AI pentesting tool is still accessible"
   },
   {
-    "title": "CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers",
-    "url": "https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/",
-    "source": "InfoSecurity Magazine",
-    "published": "2026-11-26T14:15:00+00:00",
-    "raw_text": "Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw"
-  },
-  {
     "title": "1Password data breach included some customer info, internal source code",
     "url": "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html",
     "source": "CSO Online",
@@ -897,46 +862,6 @@
       ]
     },
     "summary": "Researchers have found a critical flaw in the Linux kernel’s NFS file-sharing server that lets unauthenticated attackers obtain a root shell on affected systems. The flaw remained undetected in the kernel for 12 years, until two researchers, one using an AI agent, discovered it independently. NFS is typically used inside local networks, including in container networks in Kubernetes clusters and on build servers in development environments. However, it is also enabled on many embedded devices and in network-attached storage (NAS) devices which might be running older kernel versions and can only be patched with firmware updates."
-  },
-  {
-    "title": "New GeoServer RCE exploit chain seen in the wild two days after disclosure",
-    "url": "https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html",
-    "source": "CSO Online",
-    "published": "2026-11-26T15:39:58+00:00",
-    "raw_text": "Attackers have begun probing a chain of five GeoServer vulnerabilities that enables unauthenticated remote code execution, just two days after the open source geospatial server project disclosed the flaws. Security firm watchTowr, which operates a global network of honeypot servers, reported that it observed the probing activity in the early morning hours of Wednesday. Attackers from multiple IP addresses created stored queries on GeoServer instances, checked whether they were created, and deleted them immediately, a technique that confirms a server is vulnerable without delivering a malicious payload. GeoServer is widely used by government agencies, utilities, and large organizations to publish maps and geospatial data, and it has become a recurring target for attackers. The full RCE chain was reported to the project in August by Jonah Burgess, a senior security researcher at Rapid7 who uses the online handle CryptoCat. The GeoServer project shipped fixes in October and early November but only disclosed the vulnerabilities and published advisories for them on Monday. Chained together, the flaws allow an external unauthenticated attacker to bypass security restrictions, read stored secrets, forge an administrator authentication cookie, and ultimately execute code on the underlying host. They affect GeoServer versions 3.0.0 to 3.0.1, 2.28.0 to 2.28.5, and 2.27.6 and earlier. Users are advised to upgrade to the fixed versions 3.0.2, 2.28.6, and 2.27.7 depending on which major release they use. A five-flaw chain According to Burgess’ technical write-up this week, one flaw (CVE-2026-129244) uses an overly long stored-query request to trigger a filesystem error that exposes the server’s data-directory path. A second flaw (CVE-2026-129243) allows attackers to call services with a slash in their names, such as x/WFS, bypassing access rules and letting unprivileged users create and delete stored queries, an action normally reserved for administrators. A saved query can then read files from the server, returning the administrator’s password digest along with a cookie-signing key that ships with the default value “geoserver,” a bug tracked as CVE-2026-120705. That key can then be used to forge an administrator cookie (CVE-2026-129245), and a deserialization bug in the database-backed user service finally allows running code with the privileges of the GeoServer process (CVE-2026-129242). Only the final step results in code execution, and only one of the five flaws, the predictable signing key, is rated as critical. Burgess also published a proof-of-concept exploit for the chain. However, researchers from Eye Security independently found a shorter, three-flaw RCE chain that shares the file-read step but reaches code execution through a different bug tracked as CVE-2026-120704 that was also patched. Eye Security used AI models to find the bugs, and the fact that different researchers found some of the same vulnerabilities (two researchers named McCaulay and Quikko are also credited on some of the flaws) highlights the fact that attackers could use AI to find the flaws as well, especially since patches can serve as blueprints for AI agents . In fact, Eye Security had to consider whether delaying disclosure after patches were released was worth the risk of malicious actors finding them independently in the meantime. “We used AI to find these bugs, and a determined attacker with good models could do the same, especially with the official patch to diff against,” Niels Teusink, a security researcher at Eye Security, wrote this week. “That makes the gap between releasing a fix and publishing details riskier than it used to be.” After the advisories were published, it took less than two days for attackers to start probing the flaws to identify vulnerable servers, likely in preparation for attacks. Over 3,000 GeoServer instances are currently exposed to the internet. GeoServer keeps getting targeted This is not the first time GeoServer has been targeted by attackers. In August , a zero-day SQL injection flaw was exploited before a patch was available , and in December 2025 the US Cybersecurity and Infrastructure Security Agency (CISA) ordered US agencies to patch another GeoServer flaw under active exploitation . Upgrading to a patched release resolves the entire chain, but the patches generate a new cookie-signing key that invalidates existing remember-me sessions. Clustered deployments must set a shared GEOSERVER_REMEMBERME_KEY so nodes sign cookies with the same key, and since the data directory might have been exposed, administrators should also change their passwords. Where patching cannot happen immediately, GeoServer advises blocking requests whose service value contains a slash, removing the remember-me filter from the web filter chain, and checking the data directory’s wfs/query folders for stored queries not created by a legitimate user.",
-    "categories": [
-      "Cybersecurity",
-      "Cloud Infrastructure",
-      "Networks",
-      "GRC",
-      "Data Centres",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ],
-      "Networks": [
-        "network"
-      ],
-      "Cybersecurity": [
-        "cve",
-        "zero-day",
-        "exploit",
-        "security",
-        "cyber"
-      ],
-      "GRC": [
-        "nist"
-      ],
-      "Data Centres": [
-        "rack"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Attackers have begun probing a chain of five GeoServer vulnerabilities that enables unauthenticated remote code execution, just two days after the open source geospatial server project disclosed the flaws. Security firm watchTowr, which operates a global network of honeypot servers, reported that it observed the probing activity in the early morning hours of Wednesday. Attackers from multiple IP addresses created stored queries on GeoServer instances, checked whether they were created, and deleted them immediately, a technique that confirms a server is vulnerable without delivering a malicious payload. GeoServer is widely used by government agencies, utilities, and large organizations to publish maps and geospatial data, and it has become a recurring target for attackers."
   },
   {
     "title": "Federal state of Vienna, Austria, publishes new data center strategy",
@@ -1585,68 +1510,6 @@
     "summary": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned"
   },
   {
-    "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-    "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-    "source": "The Register",
-    "published": "2026-11-26T15:29:00+00:00",
-    "raw_text": "The latest attack in spate of similar incidents targeting booking systems globally",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "breach"
-      ]
-    },
-    "summary": "The latest attack in spate of similar incidents targeting booking systems globally"
-  },
-  {
-    "title": "Rackspace pulls plug on Spot cloud service after security breach",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
-    "source": "The Register",
-    "published": "2026-11-26T14:45:00+00:00",
-    "raw_text": "Customers face frantic scramble to migrate workloads and rotate compromised credentials",
-    "categories": [
-      "Cybersecurity",
-      "Cloud Infrastructure",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud"
-      ],
-      "Cybersecurity": [
-        "breach",
-        "security"
-      ],
-      "Data Centres": [
-        "rack"
-      ]
-    },
-    "summary": "Customers face frantic scramble to migrate workloads and rotate compromised credentials"
-  },
-  {
-    "title": "Wyoming uranium operation shuts down after cyberattack",
-    "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-    "source": "The Register",
-    "published": "2026-11-26T14:02:00+00:00",
-    "raw_text": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
-    "categories": [
-      "Cybersecurity",
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Cybersecurity": [
-        "cyberattack",
-        "cyber"
-      ]
-    },
-    "summary": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet"
-  },
-  {
     "title": "Digital Realty: PUE hides carbon, and diesel is on the way out",
     "url": "https://www.computerweekly.com/news/366655356/Digital-Realty-PUE-hides-carbon-and-diesel-is-on-the-way-out",
     "source": "ComputerWeekly",
@@ -1952,6 +1815,38 @@
     "summary": "The basic white variant is down to a record-low $54 for Black Friday, with plenty of other colors also on sale."
   },
   {
+    "title": "Refocusing a Community Moving Toward Reproducible Research",
+    "url": "https://www.prnewswire.com/news-releases/refocusing-a-community-moving-toward-reproducible-research-302952036.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-28T15:13:00+00:00",
+    "raw_text": "Follow #MRITogether's Hackathon November 30th to December 4th 2026 BOULDER, Colo., Nov. 28, 2026 /PRNewswire/ -- MRI Together, a global community advancing open-source solutions to MRI, announces a new hackathon format for 2026 - from November 30th to December 4th, 2026. This year, the...",
+    "categories": [
+      "Data Centres",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "colo"
+      ],
+      "Industry & Market": [
+        "announces"
+      ]
+    },
+    "summary": "Follow #MRITogether's Hackathon November 30th to December 4th 2026 BOULDER, Colo., Nov. 28, 2026 /PRNewswire/ -- MRI Together, a global community advancing open-source solutions to MRI, announces a new hackathon format for 2026 - from November 30th to December 4th, 2026. This year, the..."
+  },
+  {
+    "title": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage",
+    "url": "https://www.prnewswire.com/news-releases/towards-a-child-marriage-free-world-by-2030-the-world-unites-to-mark-the-first-international-day-for-the-elimination-of-child-early-and-forced-marriage-302952034.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-28T14:43:00+00:00",
+    "raw_text": "WASHINGTON, Nov. 28, 2026 /PRNewswire/ -- To mark the inaugural International Day for the Elimination of Child, Early and Forced Marriage, the Child Marriage Free World campaign, an initiative of Just Rights for Children (JRC), brought together survivors, students, political leaders and...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "WASHINGTON, Nov. 28, 2026 /PRNewswire/ -- To mark the inaugural International Day for the Elimination of Child, Early and Forced Marriage, the Child Marriage Free World campaign, an initiative of Just Rights for Children (JRC), brought together survivors, students, political leaders and..."
+  },
+  {
     "title": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
     "url": "https://www.prnewswire.com/news-releases/94-of-men-feel-pressure-to-financially-support-themselves-and-their-dependents-302951855.html",
     "source": "PR Newswire - Technology",
@@ -2249,16 +2144,20 @@
     "summary": "BEIJING, Nov. 27, 2026 /PRNewswire/ -- A news report from China Global Television Network Corporation: From intangible cultural heritage experiences in the streets and alleys of ancient towns to the ancient Shu civilization showcased in museums, from everyday life in rural communities to..."
   },
   {
-    "title": "Flamengo gewinnt den brasilianischen Série-A-Titel, während GAC seine Präsenz in Brasilien durch den Fußball weiter ausbaut",
-    "url": "https://www.prnewswire.com/news-releases/flamengo-gewinnt-den-brasilianischen-serie-a-titel-wahrend-gac-seine-prasenz-in-brasilien-durch-den-fuWball-weiter-ausbaut-302951960.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-28T00:55:00+00:00",
-    "raw_text": "SAO PAULO, 28. November 2026 /PRNewswire/ -- Am 21. November spielte CR Flamengo am 36. Spieltag der brasilianischen Série A gegen Palmeiras unentschieden und sicherte sich damit vorzeitig den Meistertitel 2026. Als strategischer Partner von Flamengo feierte GAC diesen Triumph gemeinsam...",
+    "title": "Best DevOps Courses in 2026: Certifications, Learning Paths and Career Options - Analytics Insight",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1VBUWlEN3FHTGxJbFpITFZhR1JjLUxxOG12NmZ4anlQUGx1NW02bXRTYU5JUzZwT1NQdzRscnlwYTBBVERPMDBsbDJzczMwUjZ5VkN1LTQ0OE1SQkRIMmF5SzlvR1BHVV91cDVjWUVlQ3V4UjVqSTBwMkVQbkIxR2hpU2RXcDNpbWhzbHA0S1F5Nk1BTXFwQWpmVThDQzlnRnhPOW1sNHkzWEsySEh3amthU01mMWfSAcQBQVVfeXFMTlJkTTVmYUdVeG5XSHp1ZXlHRjN5QVVoY3VUTWNERjBVV281QjZ0TEIzWnBjWVVMS1ZzMl9TcTBtZnozWEU4X3RtUjF3UUI4OFRHUVhMb3c4NXd2NEVScFNUWFZTbWlrcmtGYnJmMHMxNkdVX2VKWk4xcEV0TkQ0dmgtXzNOSGU0cDA4WnZEbW85amlXV09SdllhRy1nc3p6UUdNN0ZUdnZjdlQwTUUwOXFEcjJhX1RBdEJKSGpWckhtY3R6bg?oc=5",
+    "source": "Google News: Cloud Infrastructure",
+    "published": "2026-11-28T13:30:00+00:00",
+    "raw_text": "Best DevOps Courses in 2026: Certifications, Learning Paths and Career Options Analytics Insight",
     "categories": [
-      "Uncategorised"
+      "Cloud Infrastructure"
     ],
-    "matched_keywords": {},
-    "summary": "SAO PAULO, 28. November 2026 /PRNewswire/ -- Am 21. November spielte CR Flamengo am 36. Spieltag der brasilianischen Série A gegen Palmeiras unentschieden und sicherte sich damit vorzeitig den Meistertitel 2026."
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "devops"
+      ]
+    },
+    "summary": "Best DevOps Courses in 2026: Certifications, Learning Paths and Career Options Analytics Insight"
   },
   {
     "title": "CrowdStrike strikes USD 44 billion Zscaler deal in cybersecurity mega-merger - https://internationalfinance.com/",
@@ -2331,22 +2230,6 @@
     "summary": "The Karol Markowicz Show: Nic Carter on AI, the Future of Work and Why Capital Is Fleeing Blue State KFBK News Radio"
   },
   {
-    "title": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence - StreetInsider",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMXVmbzNPcGdvQjJCTHZ3dWNJWWN5N0NXdkZacU9TUlY1Vzc4SE04SHNST1M3ejBVN2pmLXNNdHRBODh0S0RiOW1yWjJ0cHJtcXBnbkVqTmVmYnVrdFhiaGdQcWdiSEtnaGxMci1qaG5EamZjdnVmU0FZOEk1YkkyVDRTa3FXVHotR2lBbndrY05rRFFuSEliSmlvSGU2Z1I5QTMtWDExUE1ub2syVGJSTFA1TGY1eVg5N2xuLXFQTE5rSW5qZGtaTlUyRHdLTERsQ3VjQjFCVzl1Q2xJamVycXRZaWtRMENTRlpITUpWVVpkSUE1Z3UxNks1Y2EwWnJhb3VnNHczYzNkRC1DWFQwa0tKT1p0S2hienFqaE9TTVl3RjZCWGZMSU1sUWkzWHhtUF94QkhmM2ZBTWpG?oc=5",
-    "source": "Google News: Digital Workplace",
-    "published": "2026-11-27T21:58:35+00:00",
-    "raw_text": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence StreetInsider",
-    "categories": [
-      "Digital Workplace"
-    ],
-    "matched_keywords": {
-      "Digital Workplace": [
-        "hybrid work"
-      ]
-    },
-    "summary": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence StreetInsider"
-  },
-  {
     "title": "TASC outlines future of work in age of artificial intelligence - Middle East Online",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWxaRFpvdmZNdUYzVFN6d2J5YzBhNTNkYzBLeV9LMXBQTmhOc3BPU2ZCT0ZnQTY0Z1lhVUg2dEV1bnRzMzZIbWJuYk9scEJDRnFPSHhxMWFOUW5ENkpvLVl5elRUdldqYXVqV2Y2Wko2RTJ5R0NZRTZVMkJ0em05Yzc1cDVqR19xUlByMk1JcXM?oc=5",
     "source": "Google News: Digital Workplace",
@@ -2363,27 +2246,11 @@
     "summary": "TASC outlines future of work in age of artificial intelligence Middle East Online"
   },
   {
-    "title": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics - IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmpaeUhYRENOcUVic0xuLWtDcC0zUjZhUGtHbzVlcU5EVGFZdXhWci15RHQ0dEtKM2Vac3VwS1hVSWFXMVUxXy1rUm1tNHdFN283ZnhnTkhmSC1KeTlqT0VqV2FQWHRlWE0tOWhfd1pxQ1FjM1VoWkNQMkVoeVo4TVpSVGF2Yk1kdWFiUTk2ZXZBaW5zM2o5RXM2bW5CbkNwVExmbFl6LTdhckltcmhDbkxDQW9IaHlTMEZR?oc=5",
-    "source": "Google News: Digital Workplace",
-    "published": "2026-11-27T20:01:05+00:00",
-    "raw_text": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics IndexBox",
-    "categories": [
-      "Digital Workplace"
-    ],
-    "matched_keywords": {
-      "Digital Workplace": [
-        "hybrid work"
-      ]
-    },
-    "summary": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics IndexBox"
-  },
-  {
-    "title": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence - StreetInsider",
-    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOQU9IYkFXN2F4MlN3SnRIRVJkU1NSZWg2UUZBZkpuU2xVN1h1RU56QjZfRDQtYWJoNXpzdTFwel9DUUw1SFpoM1ZvNHFrS01iT3dEaWtWVloxeUFsN0dKMEd4UnMxWkVCSVhFV1FIYk9wU2wxbVFhTThfT2xOMXN0VTFrS01vOF96MUZJSVV4Ti1NQ1lXVjhDLUVSOElUTFhldFViSGtXTTdzVWY0QXhOSkJzV0p1eFpsTmY5SGdRTjA5SGJGeFJPMEJINmZDODR5azR6MmRCUHBKU1RvZ1duaTk2OG9ZalJhVEZVcnZ5LVhWcFRXakY5T2JWTS1UYlp3S0pOVFEwZ0Nhdm5hVU1rT1UxSDlHeEFRQUxNTGJqSjMxaDYtNEtreUhWTjVrcW1KcktWWGhZa2o4UQ?oc=5",
+    "title": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence - StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMXVmbzNPcGdvQjJCTHZ3dWNJWWN5N0NXdkZacU9TUlY1Vzc4SE04SHNST1M3ejBVN2pmLXNNdHRBODh0S0RiOW1yWjJ0cHJtcXBnbkVqTmVmYnVrdFhiaGdQcWdiSEtnaGxMci1qaG5EamZjdnVmU0FZOEk1YkkyVDRTa3FXVHotR2lBbndrY05rRFFuSEliSmlvSGU2Z1I5QTMtWDExUE1ub2syVGJSTFA1TGY1eVg5N2xuLXFQTE5rSW5qZGtaTlUyRHdLTERsQ3VjQjFCVzl1Q2xJamVycXRZaWtRMENTRlpITUpWVVpkSUE1Z3UxNks1Y2EwWnJhb3VnNHczYzNkRC1DWFQwa0tKT1p0S2hienFqaE9TTVl3RjZCWGZMSU1sUWkzWHhtUF94QkhmM2ZBTWpG?oc=5",
     "source": "Google News: Digital Workplace",
     "published": "2026-11-27T21:58:35+00:00",
-    "raw_text": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence StreetInsider",
+    "raw_text": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence StreetInsider",
     "categories": [
       "Digital Workplace"
     ],
@@ -2392,7 +2259,7 @@
         "hybrid work"
       ]
     },
-    "summary": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence StreetInsider"
+    "summary": "Coworking Spaces Market to Reach USD 43.16 Billion by 2032, Driven by Hybrid Work, Corporate Cost Optimization and Enterprise Demand, Says Mordor Intelligence StreetInsider"
   },
   {
     "title": "Writing Desk with Storage Market To 2035: Hybrid Work Fuels Demand - News and Statistics - IndexBox",
@@ -2411,20 +2278,36 @@
     "summary": "Writing Desk with Storage Market To 2035: Hybrid Work Fuels Demand - News and Statistics IndexBox"
   },
   {
-    "title": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work - Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUXlMcjRzSXRKSldUb0ItR3FhNE1ndWQ0MjRReC01ODZtRkxsZW55b2tLVTU3ODBfZGVCWm5jTVRDWVU4cHN2enUtM3ZydHY1aXlib0FBRlI5Y09EQnh0czJyZlNEVjZHdzd2MXZBSjByNi1fUzdjUENlRWlWOUZudEc1MnBkQ0RDRmRqWlRjMDlGN1RZLUIyQlFfNTYxaFl6aGRGWjRReHh0MjR3TGpTX1FJeHZIa0FwM191UmwyMjg0YXhidDRIdXdHQ19nbkVGRjdPenNPemRkMDA0cXpManFQU0hoV041V2VjRmFpcVlpOHRDSmxqdHJ4SWlkeVZV0gGGAkFVX3lxTFBRYnJRVzAyaDFMODhmZUFESk1QU19IdzdYQWRVSWVwbW5oYUJoaTA3SDJNRzY3MTdDWDBONXZ0TldJRzhvR0ZoLVRSYnpZWlh3ckpfVXBTN0pVdlJUUkp5MnJ6V0dvZ1dJVjJUbVRsb00yZlBoY2VVUjR4MmhUaHhyZWZqSEg1ZnkzTkNvRExTa3BCLWdTLTNDeE5zN1Vkclh2aTAzOUJySjlKXzZtVjBKMUItd0VQWFRaU1VobEZWQldRQlhQLUVkb2t5aVlkNHJ1MmFNV3hvRWt4S0FWX281ZjhoOTQ0cGs1SkxmaGcwTmVQY2t5QUY2YUJ6RHNERU53dDBpSEE?oc=5",
+    "title": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence - StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOQU9IYkFXN2F4MlN3SnRIRVJkU1NSZWg2UUZBZkpuU2xVN1h1RU56QjZfRDQtYWJoNXpzdTFwel9DUUw1SFpoM1ZvNHFrS01iT3dEaWtWVloxeUFsN0dKMEd4UnMxWkVCSVhFV1FIYk9wU2wxbVFhTThfT2xOMXN0VTFrS01vOF96MUZJSVV4Ti1NQ1lXVjhDLUVSOElUTFhldFViSGtXTTdzVWY0QXhOSkJzV0p1eFpsTmY5SGdRTjA5SGJGeFJPMEJINmZDODR5azR6MmRCUHBKU1RvZ1duaTk2OG9ZalJhVEZVcnZ5LVhWcFRXakY5T2JWTS1UYlp3S0pOVFEwZ0Nhdm5hVU1rT1UxSDlHeEFRQUxNTGJqSjMxaDYtNEtreUhWTjVrcW1KcktWWGhZa2o4UQ?oc=5",
     "source": "Google News: Digital Workplace",
-    "published": "2026-11-28T08:23:49+00:00",
-    "raw_text": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work Business Standard",
+    "published": "2026-11-27T21:58:35+00:00",
+    "raw_text": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence StreetInsider",
     "categories": [
       "Digital Workplace"
     ],
     "matched_keywords": {
       "Digital Workplace": [
-        "future of work"
+        "hybrid work"
       ]
     },
-    "summary": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work Business Standard"
+    "summary": "Flexible Office Market to Reach USD 97.45 Billion by 2032, Driven by Hybrid Work, Cost Optimization and Enterprise Managed Offices, Says Mordor Intelligence StreetInsider"
+  },
+  {
+    "title": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmpaeUhYRENOcUVic0xuLWtDcC0zUjZhUGtHbzVlcU5EVGFZdXhWci15RHQ0dEtKM2Vac3VwS1hVSWFXMVUxXy1rUm1tNHdFN283ZnhnTkhmSC1KeTlqT0VqV2FQWHRlWE0tOWhfd1pxQ1FjM1VoWkNQMkVoeVo4TVpSVGF2Yk1kdWFiUTk2ZXZBaW5zM2o5RXM2bW5CbkNwVExmbFl6LTdhckltcmhDbkxDQW9IaHlTMEZR?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-27T20:01:05+00:00",
+    "raw_text": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics IndexBox",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "hybrid work"
+      ]
+    },
+    "summary": "Whiteboard Market To 2035: Hybrid Work and Classroom Upgrades Drive Growth - News and Statistics IndexBox"
   },
   {
     "title": "Adjustable Desk Chair Market To 2035: Hybrid Work and Ergonomics Fuel Demand - News and Statistics - IndexBox",
@@ -2443,16 +2326,20 @@
     "summary": "Adjustable Desk Chair Market To 2035: Hybrid Work and Ergonomics Fuel Demand - News and Statistics IndexBox"
   },
   {
-    "title": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics - IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmFVdmMtZFBURmNxeWFJdE1rcktOUmhMQ0xSUWh1cFpOT3pRbzVQbVN1cnl5N3hvRUtEWGxIMDNTaVgxV2tibWRmRmlXMGZ1WTdHZ044eS1WVTdqTDBGRlRIVFFpbnVhUjdNb1ZDdTRoSThWMGJNdzRjWlRrbWJCcUNydjhRVV94amRFNF9Vdm5MNmlaRkxVZ3UtOG9mQTUyWnVVNV91czNOaDRMT2MxclR5M1VHdzZMR09CTDY4Q0xpalZ1QUNBaENrX2o2dw?oc=5",
+    "title": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work - Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUXlMcjRzSXRKSldUb0ItR3FhNE1ndWQ0MjRReC01ODZtRkxsZW55b2tLVTU3ODBfZGVCWm5jTVRDWVU4cHN2enUtM3ZydHY1aXlib0FBRlI5Y09EQnh0czJyZlNEVjZHdzd2MXZBSjByNi1fUzdjUENlRWlWOUZudEc1MnBkQ0RDRmRqWlRjMDlGN1RZLUIyQlFfNTYxaFl6aGRGWjRReHh0MjR3TGpTX1FJeHZIa0FwM191UmwyMjg0YXhidDRIdXdHQ19nbkVGRjdPenNPemRkMDA0cXpManFQU0hoV041V2VjRmFpcVlpOHRDSmxqdHJ4SWlkeVZV0gGGAkFVX3lxTFBRYnJRVzAyaDFMODhmZUFESk1QU19IdzdYQWRVSWVwbW5oYUJoaTA3SDJNRzY3MTdDWDBONXZ0TldJRzhvR0ZoLVRSYnpZWlh3ckpfVXBTN0pVdlJUUkp5MnJ6V0dvZ1dJVjJUbVRsb00yZlBoY2VVUjR4MmhUaHhyZWZqSEg1ZnkzTkNvRExTa3BCLWdTLTNDeE5zN1Vkclh2aTAzOUJySjlKXzZtVjBKMUItd0VQWFRaU1VobEZWQldRQlhQLUVkb2t5aVlkNHJ1MmFNV3hvRWt4S0FWX281ZjhoOTQ0cGs1SkxmaGcwTmVQY2t5QUY2YUJ6RHNERU53dDBpSEE?oc=5",
     "source": "Google News: Digital Workplace",
-    "published": "2026-11-27T19:06:04+00:00",
-    "raw_text": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics IndexBox",
+    "published": "2026-11-28T08:23:49+00:00",
+    "raw_text": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work Business Standard",
     "categories": [
-      "Uncategorised"
+      "Digital Workplace"
     ],
-    "matched_keywords": {},
-    "summary": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics IndexBox"
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "Steelcase Opens Its Largest WorkLife Showroom in India, Creating a Destination for the Future of Work Business Standard"
   },
   {
     "title": "Heavy Duty Monitor Stand Market To 2035: Hybrid Work and Bigger Screens Fuel Demand - News and Statistics - IndexBox",
@@ -2469,6 +2356,18 @@
       ]
     },
     "summary": "Heavy Duty Monitor Stand Market To 2035: Hybrid Work and Bigger Screens Fuel Demand - News and Statistics IndexBox"
+  },
+  {
+    "title": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmFVdmMtZFBURmNxeWFJdE1rcktOUmhMQ0xSUWh1cFpOT3pRbzVQbVN1cnl5N3hvRUtEWGxIMDNTaVgxV2tibWRmRmlXMGZ1WTdHZ044eS1WVTdqTDBGRlRIVFFpbnVhUjdNb1ZDdTRoSThWMGJNdzRjWlRrbWJCcUNydjhRVV94amRFNF9Vdm5MNmlaRkxVZ3UtOG9mQTUyWnVVNV91czNOaDRMT2MxclR5M1VHdzZMR09CTDY4Q0xpalZ1QUNBaENrX2o2dw?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-27T19:06:04+00:00",
+    "raw_text": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics IndexBox",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Home Treadmill Market To 2035: Connected Fitness Demand Drives Growth - News and Statistics IndexBox"
   },
   {
     "title": "Nestlé India Receives Rs 36.36 Lakh EPFO Demand - BW People",
@@ -2567,6 +2466,22 @@
       ]
     },
     "summary": "SoundHound vs. Five9: Which Conversational AI Stock Has an Edge? Zacks Investment Research"
+  },
+  {
+    "title": "Campaign Big Awards winners 2026: Customer Experience - Campaign UK",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0w2T1IwZU1VSVdLai1zSkVjU1owM2R0M2ZUSDVyQW1qdm9vTno3SFAxR2NhanhUdXotVnROUnlTZ2dkbTd4T29KY0NmN1gxYllrOVhLMU0xZnZXd2lwUlVsWW1GeXZSRWJjaWdxU0t1VmtINWJRZGg3WmtISTV3U25IalB0blB2eGg1NFhEcENSZDh6QnRvTmdEWWxFMktmLU9jZ2F0NHBBcUQ2WWVKem82cXR3S3RJc0E?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-28T14:12:35+00:00",
+    "raw_text": "Campaign Big Awards winners 2026: Customer Experience Campaign UK",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Campaign Big Awards winners 2026: Customer Experience Campaign UK"
   },
   {
     "title": "What Record Stores Can Teach You About Customer Experience - That Eric Alper",
