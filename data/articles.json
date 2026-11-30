@@ -1,5 +1,49 @@
 [
   {
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "source": "The Hacker News",
+    "published": "2026-11-30T12:23:02+00:00",
+    "raw_text": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+    "categories": [
+      "Cybersecurity",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "vulnerability"
+      ],
+      "Data Centres": [
+        "rack"
+      ]
+    },
+    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a"
+  },
+  {
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "source": "The Hacker News",
+    "published": "2026-11-30T12:04:14+00:00",
+    "raw_text": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "hacker",
+        "threat",
+        "security",
+        "cyber",
+        "penetration testing"
+      ],
+      "Industry & Market": [
+        "acquired"
+      ]
+    },
+    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a"
+  },
+  {
     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
     "source": "The Hacker News",
@@ -68,6 +112,55 @@
       ]
     },
     "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a"
+  },
+  {
+    "title": "AI agents can cut security corners—and you wouldn’t even notice",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "source": "BleepingComputer",
+    "published": "2026-11-30T15:01:11+00:00",
+    "raw_text": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ]
+    },
+    "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]"
+  },
+  {
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-11-30T13:08:08+00:00",
+    "raw_text": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cyberattack",
+        "cyber"
+      ]
+    },
+    "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]"
+  },
+  {
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "source": "BleepingComputer",
+    "published": "2026-11-30T12:39:54+00:00",
+    "raw_text": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
   },
   {
     "title": "Com group leader gets 14.5 years for blackmailing young girls",
@@ -189,20 +282,59 @@
     "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
   },
   {
-    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "source": "BleepingComputer",
-    "published": "2026-11-28T15:32:49+00:00",
-    "raw_text": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+    "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+    "source": "Help Net Security",
+    "published": "2026-11-30T14:03:00+00:00",
+    "raw_text": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of information.” Irregular built the experiment … More → The post AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs appeared first on Help Net Security .",
     "categories": [
       "Cybersecurity"
     ],
     "matched_keywords": {
       "Cybersecurity": [
-        "malware"
+        "security"
       ]
     },
-    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+    "summary": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of information.” Irregular built the experiment … More → The post AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs appeared first on Help Net Security ."
+  },
+  {
+    "title": "SAP stays tight-lipped on breach of its GitHub environment",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+    "source": "Help Net Security",
+    "published": "2026-11-30T12:51:36+00:00",
+    "raw_text": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help Net Security on Monday, repeating the initial canned statement it made to media outlets … More → The post SAP stays tight-lipped on breach of its GitHub environment appeared first on Help Net Security .",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "breach",
+        "security"
+      ]
+    },
+    "summary": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help Net Security on Monday, repeating the initial canned statement it made to media outlets … More → The post SAP stays tight-lipped on breach of its GitHub environment appeared first on Help Net Security ."
+  },
+  {
+    "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+    "source": "Help Net Security",
+    "published": "2026-11-30T12:00:12+00:00",
+    "raw_text": "Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to company data on May 12, 2026. In response, we promptly activated our cybersecurity incident response protocols and began an investigation with the assistance … More → The post Boston Scientific hit by vishing attack impacting 177,789 people appeared first on Help Net Security .",
+    "categories": [
+      "Cybersecurity",
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Cybersecurity": [
+        "security",
+        "cyber",
+        "incident response"
+      ]
+    },
+    "summary": "Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to company data on May 12, 2026. In response, we promptly activated our cybersecurity incident response protocols and began an investigation with the assistance … More → The post Boston Scientific hit by vishing attack impacting 177,789 people appeared first on Help Net Security ."
   },
   {
     "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
@@ -358,26 +490,26 @@
     "summary": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measurement tool that opens connections at a fixed rate and reports what the device in the middle did with each one. It is free software aimed at administrators, developers and testers who evaluate … More → The post Hottest cybersecurity open-source tools of the month: November 2026 appeared first on Help Net Security ."
   },
   {
-    "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
-    "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-    "source": "Help Net Security",
-    "published": "2026-11-29T09:00:10+00:00",
-    "raw_text": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .",
+    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+    "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "source": "SecurityWeek",
+    "published": "2026-11-30T12:00:00+00:00",
+    "raw_text": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
     "categories": [
       "Cybersecurity",
-      "Cloud Infrastructure"
+      "Networks"
     ],
     "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud"
+      "Networks": [
+        "wan"
       ],
       "Cybersecurity": [
-        "exploit",
+        "encryption",
         "security",
-        "penetration testing"
+        "cyber"
       ]
     },
-    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security ."
+    "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek ."
   },
   {
     "title": "Boston Scientific Data Breach Exposes 177,000 People",
@@ -442,6 +574,38 @@
     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek ."
   },
   {
+    "title": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+    "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/",
+    "source": "InfoSecurity Magazine",
+    "published": "2026-11-30T15:15:00+00:00",
+    "raw_text": "A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cyber"
+      ]
+    },
+    "summary": "A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks"
+  },
+  {
+    "title": "RuneScape Developer Jagex Urges Password Changes After Breach",
+    "url": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+    "source": "InfoSecurity Magazine",
+    "published": "2026-11-30T14:30:00+00:00",
+    "raw_text": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "breach"
+      ]
+    },
+    "summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed"
+  },
+  {
     "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
     "url": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
     "source": "InfoSecurity Magazine",
@@ -489,6 +653,35 @@
       ]
     },
     "summary": "New Balance Japan reveals supply chain breach affecting 3.7 million records"
+  },
+  {
+    "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+    "source": "Google Cloud Blog",
+    "published": "2026-12-01T03:44:00+00:00",
+    "raw_text": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers from live data. While ADK makes it straightforward to build an NL2SQL data agent, you need metrics that are tailored to SQL semantics to prove that the agent is accurate, reliable, and ready for production. Built-in ADK criteria, such as the tool_trajectory_avg_score (which checks for an exact match on tool arguments, including the raw SQL string) and the response_match_score (which measures word overlap by using ROUGE-1) often fall short because they penalize valid, helpful variations in LLM-generated SQL queries. When you design a custom evaluation metric in ADK , you can replace brittle string or table checks with deterministic, domain-aware evaluation. In this post, we'll walk through the five SQL evaluation traps that break standard benchmarks and show you how to build and run a custom semantic SQL evaluator in ADK. The evaluator's dilemma The evaluator's dilemma stems from a fundamental mismatch between rigid test assertions and flexible SQL semantics. A generated query can return the exact business answer that a user needs while still failing Exact String Match , comparing raw SQL text, or Naive Table Diff ,comparing result tables cell-by-cell by column header and row position. Standard evaluation tools assume that there's only one valid way to write a SQL query or structure a result set. This rigidity penalizes capable agents for cosmetic or user-friendly improvements, such as aliasing cryptic column headers or returning helpful context columns. To accurately evaluate modern data agents, you can combine built-in and custom metrics in ADK across three layers: Trajectory evaluation (built-in ADK metric): Verify that the agent calls the right database tools in sequence by using the tool_trajectory_avg_score criterion that's configured with the match_type field set to IN_ORDER and the ignore_args field set to true , so the criterion doesn't flag valid SQL syntax variations as tool-argument failures. Deterministic semantic equivalence (custom ADK metric): Normalize both the gold-standard result set and the agent's predicted result set into a standard form to verify data equivalence at zero LLM token cost. Rubric-Based evaluation (LLM-as-a-Judge metric): Use the rubric_based_final_response_quality_v1 criterion to confirm that any extra context columns are genuinely helpful and that the agent's natural-language summary matches the returned data. Before you design your custom deterministic metric in ADK, examine the five SQL scenarios where standard metrics fail. The five hidden complexities of SQL evaluation When you rely solely on Exact String Match or Naive Table Diff, your evaluation pipeline will flag false negatives across five common scenarios. 1. The alias problem: different column names An LLM-powered agent often improves output readability by aliasing column names with the AS keyword. Your database schema might store a cryptic identifier like the prod_sale_rev_fy25 column , whereas the agent presents it as \"Revenue FY2025\" . Gold Standard Query: code_block <ListValue: [StructValue([('code', \"SELECT prod_name, prod_sale_rev_fy25 FROM sales WHERE region = 'NA';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f81710b9190>)])]> Gold Result Set: prod_name prod_sale_rev_fy25 Photon Blaster 150000 Gravity Boots 220000 LLM Predicted Query: code_block <ListValue: [StructValue([('code', 'SELECT prod_name AS \"Product Name\", prod_sale_rev_fy25 AS \"Revenue FY2025\" FROM sales WHERE region = \\'NA\\';'), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8172487f10>)])]> LLM Result Set: Product Name Revenue FY2025 Photon Blaster 150000 Gravity Boots 220000 Although the agent's query is more readable for a business user, both Exact String Match and Naive Table Diff fail because the output column headers differ. 2. The permutation problem: different column order The sequence of columns in a SELECT clause doesn't change the semantic meaning of the returned data. An agent might select the required columns in a different order than the gold-standard query. Gold Standard Query: code_block <ListValue: [StructValue([('code', \"SELECT user_id, email, last_login FROM users WHERE status = 'active';\"), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f81718dc210>)])]> Gold Result Set: user_id email last_login 101 abc@example.com 2026-08-17 102 xyz@example.com 2026-08-18 LLM Predicted Query: code_block <ListValue: [StructValue([('code', \"SELECT email, last_login, user_id FROM users WHERE status = 'active';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f817170f510>)])]> LLM Result Set: email last_login user_id abc@example.com 2026-08-17 101 xyz@example.com 2026-08-18 102 Naive Table Diff marks this query as a failure even though every record contains the exact requested attributes. 3. The sorting problem: different row order Unless a prompt explicitly requires a sorted ranking with an ORDER BY clause, the SQL standard doesn't guarantee row order. Two identical queries can return rows in different sequences depending on parallel execution plans in distributed warehouses like BigQuery. Gold Standard Query: code_block <ListValue: [StructValue([('code', \"SELECT ticket_id, priority FROM support_tickets WHERE assignee = 'abc';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b27ad0>)])]> Gold Result Set: ticket_id priority A-101 P1 A-103 P2 A-102 P1 LLM Predicted Query: code_block <ListValue: [StructValue([('code', \"SELECT ticket_id, priority FROM support_tickets WHERE assignee = 'abc';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b27b90>)])]> LLM Result Set: ticket_id priority A-103 P2 A-101 P1 A-102 P1 Naive Table Diff fails when it enforces an arbitrary row order on unordered queries. Conversely, if a prompt explicitly asks for a ranked or sorted list, such as \"top 5 customers\", then your evaluator should enforce row order for that test case. 4. The data type and precision problem An agent's query might return values in a different but mathematically equivalent data type or numeric precision. For example, a gold-standard query might explicitly cast a column to the DECIMAL(10, 2) data type , while the agent selects the raw numeric column. Gold Standard Query: code_block <ListValue: [StructValue([('code', 'SELECT item, CAST(price AS DECIMAL(10, 2)) as price FROM products;'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b26950>)])]> Gold Result Set: item price Quantum Widget 99.50 Flux Capacitor 1200.00 LLM Predicted Query: code_block <ListValue: [StructValue([('code', 'SELECT item, price FROM products;'), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b24fd0>)])]> LLM Result Set: item price Quantum Widget 99.5 Flux Capacitor 1200 Mathematically, 99.50 and 99.5 are equal, but unnormalized string or type comparisons in a Naive Table Diff flag this result as an error. 5. The superset problem: extra, helpful columns Capable data agents often anticipate follow-up questions by including relevant context columns. When a user asks, \"Show me the names of our active projects,\" a minimal query returns only the project_name column , whereas a helpful agent also includes the project_lead and due_date columns. Gold Standard Query: code_block <ListValue: [StructValue([('code', \"SELECT project_name FROM projects WHERE status = 'active';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b26ed0>)])]> Gold Result Set: project_name Project Phoenix Project Chimera LLM Predicted Query: code_block <ListValue: [StructValue([('code', \"SELECT project_name, project_lead, due_date FROM projects WHERE status = 'active';\"), ('language', 'lang-sql'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b24950>)])]> LLM Result Set: project_name project_lead due_date Project Phoenix abc 2027-01-31 Project Chimera xyz 2027-03-15 Naive Table Diff rejects the predicted table because it contains three columns instead of one, penalizing the agent for providing useful context. Blueprint for a custom semantic metric in ADK When built-in ADK criteria can't express a domain-specific rule like SQL result-set equivalence, ADK lets you author a custom Python metric and register it through the custom_metrics field in your evaluation config. To prevent a flawed query from passing by coincidence, pair this evaluator with realistic, multi-row test fixtures. Our custom metric normalizes gold-standard and predicted result sets through a methodical six-step pipeline: Standard value normalization: Cast numbers ( int , float , Decimal , and numeric strings) to floats that are rounded to a fixed precision, convert dates and timestamps to ISO-8601 strings, and strip whitespace from text. Column alignment by value counts: Represent each column as an unordered frequency counter ( collections.Counter ) of its normalized values. Match each gold column only against predicted columns that share identical value counts, neutralizing column aliases ( AS ). Superset column filtering: When the allow_superset parameter is True , require at least as many predicted columns as gold columns ( m >= k), match only the required gold columns, and ignore extra context columns. One-to-One column mapping: Identify a valid one-to-one mapping between every gold column and a distinct candidate predicted column. Order-invariant row hashing: Project the predicted rows through the candidate column mapping and count the row tuples with the collections.Counter class so the comparison is invariant to row order. Equality verdict: Return a boolean match verdict with the matched column mapping for debugging. The ADK metric wrapper converts the verdict into a pass/fail EvaluationResult object. Step-by-step implementation The following sections provide a step by step implementation to build the evaluator in a single Python module ( nl2sql_custom_metric.py ) and how to wire the evaluator into ADK. 1. Imports and standard value normalization Import the required Python standard library modules alongside ADK's evaluation types. The SemanticSQLEvaluator evaluates the semantic values between the gold result set and the predicted LLM result set. The evaluator uses the _norm helper to resolve complexity 4, the data types and precision problem, by converting integers, floats, Decimal objects, and numeric strings (such as \"99.50\" returned by database drivers) into rounded floats, formatting dates as ISO strings, and trimming text whitespace. If your schema stores leading-zero codes (like \"02134\" zip codes) or 64-bit integer IDs as strings, you should keep those columns as strings so they are not converted to floats. The following code shows a sample implementation to configure imports and a class to normalize standard value in nl2sql_custom_metric.py : code_block <ListValue: [StructValue([('code', 'import collections\\r\\nfrom datetime import date, datetime\\r\\nfrom decimal import Decimal\\r\\nimport itertools\\r\\nfrom typing import Any\\r\\n\\r\\nfrom google.adk.evaluation.eval_case import ConversationScenario, Invocation, get_all_tool_responses\\r\\nfrom google.adk.evaluation.eval_metrics import EvalMetric\\r\\nfrom google.adk.evaluation.evaluator import EvalStatus, EvaluationResult, PerInvocationResult\\r\\n\\r\\nclass SemanticSQLEvaluator:\\r\\n \"\"\"Evaluates semantic equivalence between gold and predicted SQL result sets.\"\"\"\\r\\n\\r\\n def __init__(self, precision: int = 4):\\r\\n self.precision = precision\\r\\n\\r\\n def _norm(self, val: Any) -> Any:\\r\\n if val is None or isinstance(val, bool):\\r\\n return val\\r\\n if isinstance(val, (float, Decimal, int)):\\r\\n return round(float(val), self.precision)\\r\\n if isinstance(val, (datetime, date)):\\r\\n return val.isoformat()\\r\\n if isinstance(val, str):\\r\\n try:\\r\\n return round(float(val.strip()), self.precision)\\r\\n except ValueError:\\r\\n return val.strip()\\r\\n return str(val).strip()'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b267d0>)])]> 2. Shape validation and column alignment by value counts To implement the evaluate method, perform the following actions: Verify that the row counts and column counts are compatible. Normalize both tables ( g_mat and p_mat ) into 2D matrices. Compute a collections.Counter object of value counts( g_cnts and p_cnts ) for every column. Compare each predicted column to a gold column. If both columns contain the exact same value, it is considered a match. When you compute a collections.Counter object, this action helps you solve complexity 1, the column aliases problem, and complexity 5, the superset columns problem . This action also reduces combinatorial explosion on wide tables., The following code shows a sample implementation to shape validation and column alignment in nl2sql_custom_metric.py : code_block <ListValue: [StructValue([('code', 'def evaluate(\\r\\n self, gold: list[dict[str, Any]], pred: list[dict[str, Any]], allow_superset: bool = True\\r\\n ) -> tuple[bool, str]:\\r\\n if not gold and not pred:\\r\\n return True, \"Both result sets are empty.\"\\r\\n if not gold or not pred or len(gold) != len(pred):\\r\\n return False, f\"Row count mismatch: expected {len(gold)}, got {len(pred)}.\"\\r\\n\\r\\n gold_cols, pred_cols = list(gold[0].keys()), list(pred[0].keys())\\r\\n k, m = len(gold_cols), len(pred_cols)\\r\\n if (not allow_superset and m != k) or (allow_superset and m < k):\\r\\n return False, f\"Column count mismatch: required {k}, got {m}.\"\\r\\n\\r\\n g_mat = [[self._norm(row.get(c)) for c in gold_cols] for row in gold]\\r\\n p_mat = [[self._norm(row.get(c)) for c in pred_cols] for row in pred]\\r\\n g_cnts = [collections.Counter(r[c] for r in g_mat) for c in range(k)]\\r\\n p_cnts = [collections.Counter(r[c] for r in p_mat) for c in range(m)]\\r\\n\\r\\n candidates = [[p for p, pc in enumerate(p_cnts) if pc == gc] for gc in g_cnts]\\r\\n if not all(candidates):\\r\\n return False, \"Column value distributions do not match.\"'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b27710>)])]> 3. One-to-one column mapping and row hashing Matching individual column value counts is necessary but not sufficient, because values across columns must also stay aligned in each row. To resolve complexity 2, the column permutations problem, and complexity 3, arbitrary row sorting , iterate over valid one-to-one column mappings ( len(set(mapping)) == k ) from your pre-filtered candidates and compare the projected rows as unordered tuple counters ( collections.Counter ): The following code shows a sample implementation to configure one-to-one column mapping and row hashing in nl2sql_custom_metric.py : code_block <ListValue: [StructValue([('code', 'gold_counter = collections.Counter(tuple(r) for r in g_mat)\\r\\n for mapping in itertools.product(*candidates):\\r\\n if len(set(mapping)) == k:\\r\\n if collections.Counter(tuple(r[i] for i in mapping) for r in p_mat) == gold_counter:\\r\\n return True, f\"Matches via {[pred_cols[i] for i in mapping]}\"\\r\\n return False, \"Row tuples do not align across any column mapping.\"'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b240d0>)])]> 4. Wrap the evaluator as an ADK custom metric To prepare the SemanticSQLEvaluator class into ADK, use the _extract_rows function and the semantic_sql_result_match function . The _extract_rows function helps to ensure the final_response field is free of natural-language prose by performing the following actions: Use ADK's get_all_tool_responses(inv.intermediate_data) helper function to retrieve tool responses from intermediate data. To grade the final SQL execute, iterate across the tool responses in reverse. Return each \"rows\" list that is returned by the agent's execute_sql_query tool. This result helps to ensure the final_response field is free of natural-language prose. The semantic_sql_result_match function checks the score and sets EvalStatus . If score == 1.0 , then EvalStatus is set to PASSED. ADK sets the eval_metric.threshold = None before it invokes a custom metric and uses the returned EvalStatus . The following code shows a sample implementation to wrap the evaluator as an ADK custom metric in nl2sql_custom_metric.py : code_block <ListValue: [StructValue([('code', 'def _extract_rows(inv: Invocation) -> list[dict[str, Any]]:\\r\\n for resp in reversed(get_all_tool_responses(inv.intermediate_data)):\\r\\n if resp.name == \"execute_sql_query\" and resp.response:\\r\\n return resp.response.get(\"rows\", [])\\r\\n return []\\r\\n\\r\\ndef semantic_sql_result_match(\\r\\n eval_metric: EvalMetric,\\r\\n actual_invocations: list[Invocation],\\r\\n expected_invocations: list[Invocation] | None = None,\\r\\n conversation_scenario: ConversationScenario | None = None,\\r\\n) -> EvaluationResult:\\r\\n \"\"\"ADK custom metric entry point registered via custom_metrics in eval_config.json.\"\"\"\\r\\n del eval_metric, conversation_scenario\\r\\n evaluator = SemanticSQLEvaluator(precision=4)\\r\\n results = []\\r\\n for actual, expected in zip(actual_invocations, expected_invocations or []):\\r\\n matched, _ = evaluator.evaluate(_extract_rows(expected), _extract_rows(actual))\\r\\n score = 1.0 if matched else 0.0\\r\\n status = EvalStatus.PASSED if score == 1.0 else EvalStatus.FAILED\\r\\n results.append(PerInvocationResult(actual_invocation=actual, expected_invocation=expected, score=score, eval_status=status))\\r\\n if not results:\\r\\n return EvaluationResult()\\r\\n overall = sum(r.score for r in results) / len(results)\\r\\n return EvaluationResult(overall_score=overall, overall_eval_status=EvalStatus.PASSED if overall == 1.0 else EvalStatus.FAILED, per_invocation_results=results)'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b27c10>)])]> 5. Register the custom metric To register the semantic_sql_result_match metric inside your eval_config.json file, include the tool_trajectory_avg_score criteria and rubric_based_final_response_quality_v1 rubric. The tool_trajectory_avg_score criteria includes the \"ignore_args\": true to help ensure ADK verifies that execute_sql_query is called without requiring identical SQL text. The rubric_based_final_response_quality_v1 includes the judge AI model and rubric id and content: The following code shows a sample implementation to register the custom metric in eval_config.json : code_block <ListValue: [StructValue([('code', '{\\r\\n \"criteria\": {\\r\\n \"tool_trajectory_avg_score\": {\\r\\n \"threshold\": 1.0,\\r\\n \"match_type\": \"IN_ORDER\",\\r\\n \"ignore_args\": true\\r\\n },\\r\\n \"semantic_sql_result_match\": 1.0,\\r\\n \"rubric_based_final_response_quality_v1\": {\\r\\n \"threshold\": 0.8,\\r\\n \"judge_model_options\": {\\r\\n \"judge_model\": \"gemini-2.5-flash\"\\r\\n },\\r\\n \"rubrics\": [\\r\\n {\\r\\n \"rubric_id\": \"accurate_and_helpful_summary\",\\r\\n \"rubric_content\": {\\r\\n \"text_property\": \"The response accurately summarizes the returned SQL rows, and any extra columns provide relevant user context.\"\\r\\n }\\r\\n }\\r\\n ]\\r\\n }\\r\\n },\\r\\n \"custom_metrics\": {\\r\\n \"semantic_sql_result_match\": {\\r\\n \"code_config\": {\\r\\n \"name\": \"nl2sql_custom_metric.semantic_sql_result_match\"\\r\\n },\\r\\n \"description\": \"Evaluates semantic equivalence between gold and predicted SQL result sets.\"\\r\\n }\\r\\n }\\r\\n}'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b270d0>)])]> In your evaluation set file ( nl2sql.evalset.json ), each test case records the user prompt, the expected execute_sql_query tool call and its gold-standard tool_responses rows, and the reference natural-language answer. The following code shows a sample implementation to define your evaluation set in nl2sql.evalset.json : code_block <ListValue: [StructValue([('code', '{\\r\\n \"eval_set_id\": \"nl2sql_eval_suite\",\\r\\n \"eval_cases\": [\\r\\n {\\r\\n \"eval_id\": \"sales_revenue_na_alias_case\",\\r\\n \"conversation\": [\\r\\n {\\r\\n \"invocation_id\": \"turn-1\",\\r\\n \"user_content\": {\\r\\n \"parts\": [{\"text\": \"Show product sales revenue for FY25 in the NA region.\"}],\\r\\n \"role\": \"user\"\\r\\n },\\r\\n \"final_response\": {\\r\\n \"parts\": [{\"text\": \"In NA for FY25, Photon Blaster generated $150,000 and Gravity Boots generated $220,000.\"}],\\r\\n \"role\": \"model\"\\r\\n },\\r\\n \"intermediate_data\": {\\r\\n \"tool_uses\": [\\r\\n {\\r\\n \"id\": \"call-1\",\\r\\n \"name\": \"execute_sql_query\",\\r\\n \"args\": {\"sql\": \"SELECT prod_name, prod_sale_rev_fy25 FROM sales WHERE region = \\'NA\\';\"}\\r\\n }\\r\\n ],\\r\\n \"tool_responses\": [\\r\\n {\\r\\n \"id\": \"call-1\",\\r\\n \"name\": \"execute_sql_query\",\\r\\n \"response\": {\\r\\n \"rows\": [\\r\\n {\"prod_name\": \"Photon Blaster\", \"prod_sale_rev_fy25\": 150000},\\r\\n {\"prod_name\": \"Gravity Boots\", \"prod_sale_rev_fy25\": 220000}\\r\\n ]\\r\\n }\\r\\n }\\r\\n ]\\r\\n }\\r\\n }\\r\\n ]\\r\\n }\\r\\n ]\\r\\n}'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b25450>)])]> 6. Run the custom metric in ADK Assuming that your ADK agent module ( my_nl2sql_agent ) exposes an execute_sql_query(sql: str) -> dict tool that returns a {\"rows\": [...]} , you can run the complete three-layer evaluation suite from your terminal by using the adk eval CLI command. code_block <ListValue: [StructValue([('code', 'PYTHONPATH=. adk eval my_nl2sql_agent nl2sql.evalset.json \\\\\\r\\n --config_file_path eval_config.json \\\\\\r\\n --print_detailed_results'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8171b25690>)])]> Next steps Ready to test your own data agent? Install Agent Development Kit (ADK) , register the semantic_sql_result_match custom metric in your eval_config.json file . Explore the ADK Custom Metrics documentation and evaluation samples on GitHub to start running evaluations today.",
+    "categories": [
+      "Industry & Market",
+      "Cloud Infrastructure",
+      "Networks",
+      "GRC"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Networks": [
+        "lan"
+      ],
+      "GRC": [
+        "nist"
+      ],
+      "Industry & Market": [
+        "valuation",
+        "ey"
+      ]
+    },
+    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers from live data. While ADK makes it straightforward to build an NL2SQL data agent, you need metrics that are tailored to SQL semantics to prove that the agent is accurate, reliable, and ready for production. Built-in ADK criteria, such as the tool_trajectory_avg_score (which checks for an exact match on tool arguments, including the raw SQL string) and the response_match_score (which measures word overlap by using ROUGE-1) often fall short because they penalize valid, helpful variations in LLM-generated SQL queries."
   },
   {
     "title": "As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense",
@@ -570,6 +763,183 @@
       ]
     },
     "summary": "Deception technology is undergoing a radical transformation in the AI era, giving defenders new tools and techniques to detect and ensnare internal and external AI threat agents. Prior to the AI era, deception technology , or the practice of tricking cyber adversaries into digital traps using fabricated IT assets designed to lure them, was a relatively expensive proposition in its highest form, deployed mostly by very large institutions and governments, which devoted or “sacrificed” expensive digital and physical infrastructure to complex honeypots and other deceptive operations. Now, however, deception technology is evolving to turn AI agents’ weaknesses into new, and more cost-effective, defensive strategies. Experts say defenders can exploit the same persistence AI agents show in pursuing their tasks to delay and distract them, while burning up their AI tokens, including by baffling them with fake vulnerabilities they futilely toil to exploit."
+  },
+  {
+    "title": "Viettel, Singtel begin construction of 2,500km VTS subsea cable",
+    "url": "https://www.datacenterdynamics.com/en/news/viettel-singtel-begin-construction-of-2500km-vts-subsea-cable/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T14:39:17+00:00",
+    "raw_text": "Will connect Vietnam, Singapore, and Thailand",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ]
+    },
+    "summary": "Will connect Vietnam, Singapore, and Thailand"
+  },
+  {
+    "title": "300MW data center and energy campus proposed outside Newcastle, Australia",
+    "url": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T14:30:30+00:00",
+    "raw_text": "Hunter Horizon Park proposed by Energy Development Corporation and CABP",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Hunter Horizon Park proposed by Energy Development Corporation and CABP"
+  },
+  {
+    "title": "AI data centers force network operators to wait up to 18 months for equipment",
+    "url": "https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T14:29:58+00:00",
+    "raw_text": "Surging optical demand drives 50 percent surge in prices, Retn report warns",
+    "categories": [
+      "Networks",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "network"
+      ],
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Surging optical demand drives 50 percent surge in prices, Retn report warns"
+  },
+  {
+    "title": "Orange suffers data center fire in France - no reported impact to operations",
+    "url": "https://www.datacenterdynamics.com/en/news/orange-suffers-data-center-fire-in-france-no-reported-impact-to-operations/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T14:27:00+00:00",
+    "raw_text": "Telco sees 100+ staff temporarily evacuated at Val-de-Reuil campus",
+    "categories": [
+      "Networks",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "telco"
+      ],
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Telco sees 100+ staff temporarily evacuated at Val-de-Reuil campus"
+  },
+  {
+    "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
+    "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T12:58:38+00:00",
+    "raw_text": "First building at campus due live this year",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "First building at campus due live this year"
+  },
+  {
+    "title": "Keppel breaks ground on 60MW data center outside Seoul, South Korea",
+    "url": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T12:56:45+00:00",
+    "raw_text": "KT Cloud anchor tenant on facility, due live 2030",
+    "categories": [
+      "Cloud Infrastructure",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "KT Cloud anchor tenant on facility, due live 2030"
+  },
+  {
+    "title": "EIA opens consultation on mandatory data center energy reporting in US market",
+    "url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T12:50:34+00:00",
+    "raw_text": "Would apply to data centers with a capacity of 1MW or more",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "data center",
+        "capacity"
+      ]
+    },
+    "summary": "Would apply to data centers with a capacity of 1MW or more"
+  },
+  {
+    "title": "Verizon in talks over $6bn acquisition of fiber provider Fidium - report",
+    "url": "https://www.datacenterdynamics.com/en/news/verizon-in-talks-over-6bn-acquisition-of-fiber-provider-fidium-report/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T12:40:30+00:00",
+    "raw_text": "Would be a further boost to the carrier's fiber buildout goals",
+    "categories": [
+      "Networks",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "fiber"
+      ],
+      "Industry & Market": [
+        "acquisition"
+      ]
+    },
+    "summary": "Would be a further boost to the carrier's fiber buildout goals"
+  },
+  {
+    "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+    "url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T12:19:30+00:00",
+    "raw_text": "Will cover 800VDC distribution technologies",
+    "categories": [
+      "Networks",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Will cover 800VDC distribution technologies"
+  },
+  {
+    "title": "UK national supercomputer ARCHER2 shut down despite replacement system not expected until 2028",
+    "url": "https://www.datacenterdynamics.com/en/news/uk-national-supercomputer-archer2-shutdown-despite-replacement-system-not-expected-until-2028/",
+    "source": "DataCenterDynamics",
+    "published": "2026-11-30T11:56:00+00:00",
+    "raw_text": "Leaves country without a national supercomputer for first time in more than three decades",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Leaves country without a national supercomputer for first time in more than three decades"
   },
   {
     "title": "GPX Global Systems to sell Egyptian data center portfolio for $145m",
@@ -772,40 +1142,20 @@
     "summary": "Facility being constructed at Alte Messe"
   },
   {
-    "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
-    "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
-    "source": "DataCenterDynamics",
-    "published": "2026-11-28T16:00:00+00:00",
-    "raw_text": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
+    "title": "Pop!_OS 26.04 is here – for new installs, anyway",
+    "url": "https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349",
+    "source": "The Register",
+    "published": "2026-11-30T11:45:00+00:00",
+    "raw_text": "Want to try a tiling Linux? Forget Omarchy, try this",
     "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "ai infrastructure"
-      ]
-    },
-    "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience"
-  },
-  {
-    "title": "Federal state of Vienna, Austria, publishes new data center strategy",
-    "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
-    "source": "DataCenterDynamics",
-    "published": "2026-11-28T12:00:47+00:00",
-    "raw_text": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
-    "categories": [
-      "Networks",
-      "Data Centres"
+      "Networks"
     ],
     "matched_keywords": {
       "Networks": [
-        "lan"
-      ],
-      "Data Centres": [
-        "data center"
+        "wan"
       ]
     },
-    "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city"
+    "summary": "Want to try a tiling Linux? Forget Omarchy, try this"
   },
   {
     "title": "UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year",
@@ -936,6 +1286,166 @@
     "summary": "Our unfriendly neighborhood sysadmin takes the hot seat for two minutes"
   },
   {
+    "title": "UK and Irish SAP users still struggling to get off ECC",
+    "url": "https://www.computerweekly.com/news/366655424/UK-and-Irish-SAP-users-still-struggling-to-get-off-ECC",
+    "source": "ComputerWeekly",
+    "published": "2026-11-30T09:45:00+00:00",
+    "raw_text": "<p>The UK and Ireland SAP User Group (UKISUG) Connect 2026 conference opened with a keynote that demonstrated the extent to which SAP users feel prepared for the end of support of <a href=\"https://www.computerweekly.com/podcast/Justifying-ECC-upgrade-A-Computer-Weekly-Downtime-Upload-podcast\">Enterprise Core Components</a> (ECC) enterprise resource planning (ERP) software.</p> <p>Research conducted by UKISUG among 39 senior IT decision-makers at member organisations in the UK and Ireland between 1 October and 6 November 2026 found that 44% say they are predominantly using ECC. Although mainstream support for ECC 6 ends on 31 December 2027, 28% of delegates attending the UKISUG keynote said they have agreed a date to migrate off ECC.</p> <p><a href=\"https://www.computerweekly.com/podcast/Low-code-challenges-A-Computer-Weekly-Downtime-Upload-podcast\">Conor Riordan</a>, UKISUG chair, said that many members of the user group are looking to use extended maintenance as part of their transition over to S/4Hana. He urged delegates still running ECC to look at using SAP’s AI-powered migration and modernisation to help them migrate to a more modern platform.</p> <p>“So, please, I ask you, reach out to your SAP account team, reach out to your partners, and see when and how you can use these new assistants,” he said.</p> <p>Riordan’s rationale appears to reflect the general shift in the industry away from on-premise IT such as ECC to cloud-based ERP and the functionality now available on modern cloud-based systems.</p> <p>“SAP’s direction to the cloud is really clear, and most of us are heading in the same direction,” said Riordan during his keynote presentation. “But we’re also starting from different starting points. UKISUG members are balancing legacy estates, skills and building the business, and we recognise that cloud is where SAP’s latest innovation arrives first, particularly when it comes to AI.”</p> <p>Riodan said organisations whose journey to cloud ERP will take a long time should not be inhibited from having the latest innovations. “That’s why we welcome <a href=\"https://www.computerweekly.com/news/366643794/Sapphire-2026-SAP-executives-admit-route-change-on-high-road-to-business-AI\">SAP’s announcement at Sapphire this year</a> to bring selected AI capabilities both to ECC and S4/Hana enterprise customers. It recognises that innovation shouldn’t have to wait until everybody is on to the latest version of the technology.”</p> <div class=\"extra-info\"> <div class=\"extra-info-inner\"> <h3 class=\"splash-heading\">Read more ECC stories</h3> <ul class=\"default-list\"> <li>Three ways to move off <a href=\"https://www.computerweekly.com/news/366636765/S4Hana-in-2026-Three-ways-to-move-off-SAP-ECC\">SAP ECC</a>: We speak to three companies that have taken very different approaches to migrate off SAP Enterprise Core Components onto S/4Hana.</li> <li><a href=\"https://www.computerweekly.com/news/366632822/SAP-ECC-customers-bet-on-composable-ERP-to-avoid-upgrading\">SAP ECC customers</a> bet on composable ERP to avoid upgrading: Organisations running SAP ECC 6.0 are finding it hard to justify upgrading to the latest SAP S/4Hana cloud-based subscriptions.</li> </ul> </div> </div> <p>HMRC was the headline customer at this year’s event. James Hall, HMRC’s chief architect for SAP, spoke about HMRC’s enterprise tax management platform (ETMP), which uses SAP for tax and revenue management and public sector collections and disbursements, supporting more than 50 tax regimes and around 40,000 internal users.</p> <p>He said the SAP ECC ERP system processes almost a trillion pounds in tax revenue each year, and that HMRC has been working to modernise it safely. “Continuity is a fundamental design constraint and not simply a project risk,” said Hall. “We need to move from an ageing estate to a supported platform.</p> <p>“We must preserve the sunken investment in the platform and ensure the organisation’s ability to collect, manage and account for tax revenue throughout the transition,” he said, adding that the approach the HMRC has taken is based on controlled migration, evidence and rehearsal.</p> <p>“We have run a technical conversion group of content which involves converting a copy of ETMP to S4/Hana and asked business users to validate selected functions,” said Hall. “This has allowed us to learn about the data, the custom code, the conversion process and the future user experience before production migration.”</p>",
+    "categories": [
+      "Industry & Market",
+      "Cloud Infrastructure",
+      "Networks",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Networks": [
+        "lan"
+      ],
+      "Industry & Market": [
+        "investment",
+        "ey"
+      ],
+      "Digital Customer Experience": [
+        "user experience"
+      ]
+    },
+    "summary": "<p>The UK and Ireland SAP User Group (UKISUG) Connect 2026 conference opened with a keynote that demonstrated the extent to which SAP users feel prepared for the end of support of <a href=\"https://www.computerweekly.com/podcast/Justifying-ECC-upgrade-A-Computer-Weekly-Downtime-Upload-podcast\">Enterprise Core Components</a> (ECC) enterprise resource planning (ERP) software.</p> <p>Research conducted by UKISUG among 39 senior IT decision-makers at member organisations in the UK and Ireland between 1 October and 6 November 2026 found that 44% say they are predominantly using ECC. Although mainstream support for ECC 6 ends on 31 December 2027, 28% of delegates attending the UKISUG keynote said they have agreed a date to migrate off ECC.</p> <p><a href=\"https://www.computerweekly.com/podcast/Low-code-challenges-A-Computer-Weekly-Downtime-Upload-podcast\">Conor Riordan</a>, UKISUG chair, said that many members of the user group are looking to use extended maintenance as part of their transition over to S/4Hana. He urged delegates still running ECC to look at using SAP’s AI-powered migration and modernisation to help them migrate to a more modern platform.</p> <p>“So, please, I ask you, reach out to your SAP account team, reach out to your partners, and see when and how you can use these new assistants,” he said.</p> <p>Riordan’s rationale appears to reflect the general shift in the industry away from on-premise IT such as ECC to cloud-based ERP and the functionality now available on modern cloud-based systems.</p> <p>“SAP’s direction to the cloud is really clear, and most of us are heading in the same direction,” said Riordan during his keynote presentation. “But we’re also starting from different starting points."
+  },
+  {
+    "title": "Aspire puts physical AI and robotics at centre of UAE innovation",
+    "url": "https://www.computerweekly.com/news/366655573/Aspire-puts-physical-AI-and-robotics-at-centre-of-UAE-innovation",
+    "source": "ComputerWeekly",
+    "published": "2026-11-30T09:14:00+00:00",
+    "raw_text": "<p>The UAE is moving beyond artificial intelligence (AI) research and experimentation towards technologies that can be tested, deployed and scaled in real-world environments. For Stephane Timpano, CEO of Aspire, the organisation responsible for <a href=\"https://www.computerweekly.com/news/366637746/ENEC-TII-and-Aspire-test-autonomous-aerial-systems-for-critical-infrastructure-security\">driving technology innovation through global challenges</a>, this means focusing on practical applications of AI, particularly in robotics and what is increasingly known as <a href=\"https://www.computerweekly.com/news/366652916/Kazakhstan-NVIDIA-look-to-open-new-chapter-in-physical-AI\">physical AI</a>.</p> <p>Rather than focusing solely on laboratory research and simulations, Aspire uses real-world testbeds and international competitions to accelerate the development of emerging technologies. One example is the <a href=\"https://www.computerweekly.com/news/366634520/Inside-the-Middle-East-tech-ambition-How-A2RL-is-shaping-the-future-of-AI-driven-mobility\" target=\"_blank\" rel=\"noopener\">Abu Dhabi Autonomous Racing League (A2RL)</a>, which moves autonomous systems out of controlled research environments and into competitive, real-world testing.</p> <p>“A2RL is one of the practical examples where, instead of focusing on lab research and simulations, we actually bring that on a real testbed,” says Timpano.</p> <p>Aspire plans to expand this approach through additional challenges focused on robotics and artificial intelligence. The organisation is preparing to launch a major robotics challenge centred on industrial environments, reflecting growing demand for AI applications that can operate in physical settings.</p> <p>Timpano says Aspire is also seeing increased interest in robotics through its collaboration with other organisations within the Advanced Technology Research Council (ATRC) ecosystem, particularly the Technology Innovation Institute (TII).</p> <blockquote class=\"main-article-pullquote\"> <div class=\"main-article-pullquote-inner\"> <figure> Physical AI is a frontier that has not been cracked yet, and we have the keys to a huge market </figure> <figcaption> <strong>Stephane Timpano, Aspire</strong> </figcaption> <i class=\"icon\" data-icon=\"z\"></i> </div> </blockquote> <p>“Physical AI is a frontier that has not been cracked yet, and we have the keys to a huge market,” he says.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Turning AI experimentation into business value\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Turning AI experimentation into business value</h2> <p>Despite significant investment in AI across industries, many organisations are still <a href=\"https://www.computerweekly.com/news/366651211/Saudi-Arabias-next-AI-challenge-is-turning-infrastructure-into-capability\">struggling to move beyond pilot projects</a> and demonstrate measurable returns.</p> <p>Timpano believes one of the challenges is that businesses have focused too heavily on <a href=\"https://www.computerweekly.com/feature/Undercover-agent-Can-process-mining-police-AI-automation\">process automation</a>, rather than exploring how AI can fundamentally improve decision-making and organisational performance.</p> <p>“A lot of organisations have developed what they call AI, but it is process-based AI, which is not really what changes things. They have automated a few things, but they don’t really see the return on investment,” he says.</p> <p>He argues that businesses need to develop a more mature understanding of <a href=\"https://www.computerweekly.com/feature/Workday-Rising-Humans-and-AI-must-labour-cheek-by-jowl\">how AI can complement human intelligence</a>, rather than simply using it to accelerate existing processes.</p> <p>The challenge, he adds, is not necessarily adopting more AI tools, but understanding what organisations want to achieve with them.</p> <p>Timpano compares the current AI investment cycle with the emergence of the internet and digital transformation 25 to 30 years ago, when organisations rushed to establish digital departments and launch technology projects before digital capabilities eventually became embedded in everyday business operations.</p> <p>“AI has to go through that process more quickly, to really make sure that organisations can integrate AI into their day-to-day processes. Digital was an easier way to do things, a more efficient way to do things. AI helps with that, but it also helps to take better decisions. This is where I believe we still are not grasping the value of AI,” he says.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Using global challenges to accelerate innovation\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Using global challenges to accelerate innovation</h2> <p>A central part of Aspire’s approach is its Grand Challenges programme, which brings together researchers, scientists, startups and technology developers to address specific industrial and societal problems.</p> <p>The competitions are designed not only to recognise technological breakthroughs, but also to give researchers access to the funding, infrastructure and real-world environments they need to demonstrate their solutions.</p> <blockquote> <div class=\"imagecaption alignLeft\"> <img src=\"https://cdn.ttgtmedia.com/rms/computerweekly/Stephane-Timpano-Aspire-PR-140px.jpg\" alt=\"Photo of Stephane Timpano, CEO of Aspire\"> </div> <p><span style=\"font-size: 14pt;\"><strong><span style=\"color: #34495e;\">“A lot of organisations have developed what they call AI, but it is process-based AI, which is not really what changes things. They have automated a few things, but they don’t really see the return on investment”</span></strong></span></p> <p><em><span style=\"color: #34495e;\">Stephane Timpano, Aspire</span></em></p> </blockquote> <p>According to Timpano, individual challenges can attract between 200 and 500 applicants, with Aspire selecting the most promising participants and providing them with opportunities to test their technologies.</p> <p>One example is the <a href=\"https://www.mohamedbinzayedwi.ae/al-miyah-challenge-for-agriculture\" target=\"_blank\" rel=\"noopener\">Al Miyah Challenge</a>, which focuses on developing innovative water technologies. “This is the way we really help researchers to test their environment. The solution that brings the best results is most likely to find a business in the UAE to grow that solution,” says Timpano.</p> <p>This approach reflects Aspire’s broader ambition to connect scientific research with commercial applications, helping transform promising discoveries into technologies that can be adopted by industry.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Building the UAE’s global AI ecosystem\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Building the UAE’s global AI ecosystem</h2> <p>Timpano believes the UAE has several advantages that position it to become an influential player in the global artificial intelligence ecosystem, including its financial resources, ability to attract international talent, and its commitment to investing in research and development.</p> <p>He points to the development of the wider ATRC ecosystem as evidence of how quickly the country’s research capabilities have evolved. When TII was established six years ago, the organisation had only a handful of researchers. Today, it has close to 1,000 researchers under the leadership of <a href=\"https://www.computerweekly.com/news/366638759/UAEs-TII-challenges-big-tech-dominance-with-open-source-Falcon-AI-models\" target=\"_blank\" rel=\"noopener\">Najwa Aaraj</a>.</p> <p>The ecosystem has also developed an entrepreneurial dimension. Timpano says there were no startups when the initiative began, but now four are operational, with additional ventures in development.</p> <p>Aspire has also expanded its international profile through its global challenges, attracting participants with specialist skills and bringing international research talent to the UAE.</p> <p>“Today, our challenges have global visibility, and we have been bringing the best of specific skills to the UAE to demonstrate what they can do,” he says.</p> <p>As a government-funded organisation within the ATRC ecosystem, Aspire’s role is closely linked to the UAE’s broader ambition to build domestic research capabilities and develop technologies with strategic relevance.</p> <p>“Since day one, we have been funded by the government, and the government wants to make sure that every dirham invested in research counts,” Timpano says.</p> <p>He adds that the initial priority was to establish a foundation of talent and technical competencies that had not existed in the country a decade ago. The next phase is to ensure that investment is directed towards technologies that matter both to the UAE and to wider society.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Quantum computing: The next technology frontier\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Quantum computing: The next technology frontier</h2> <p>Looking ahead, Timpano expects artificial intelligence to continue transforming industries and society, but believes another technology could have an equally significant impact: <a href=\"https://www.techtarget.com/news/quantum-computing/871920/\" target=\"_blank\" rel=\"noopener\">quantum computing</a>.</p> <p>While AI currently dominates conversations around technological innovation, he describes quantum computing as a quieter revolution developing in parallel.</p> <blockquote class=\"main-article-pullquote\"> <div class=\"main-article-pullquote-inner\"> <figure> Quantum technologies are going to ... boost whatever we are doing today with AI, and the speed of the revolution is going to be even bigger [than] what we have today </figure> <figcaption> <strong>Stephane Timpano, Aspire</strong> </figcaption> <i class=\"icon\" data-icon=\"z\"></i> </div> </blockquote> <p>Timpano expects advances in quantum technologies to enhance existing AI capabilities and accelerate the pace of technological change.</p> <p>“Quantum technologies are going to be available. They are going to boost whatever we are doing today with AI, and the speed of the revolution is going to be even bigger compared to what we have today,” he says.</p> <p>For Timpano, the combination of AI, quantum computing and other emerging technologies will define a period of unprecedented technological transformation.</p> <p>“I think the last five years and the next 10 to 15 years are going to be, in the history of humanity, one of the biggest shifts that we have seen from a technology perspective,” he says.</p> <p>As the UAE continues to invest in advanced research and attract international expertise, Aspire’s strategy reflects a growing emphasis on ensuring that technological breakthroughs do not remain confined to laboratories. From autonomous racing and industrial robotics to water technology and physical AI, the organisation is looking to create an environment where innovation can be tested, developed, and ultimately translated into commercial and societal impact.</p> <div class=\"extra-info\"> <div class=\"extra-info-inner\"> <h3 class=\"splash-heading\">Read more about autonomous vehicle technology in the Middle East</h3> <ul class=\"default-list\"> <li><a href=\"https://www.computerweekly.com/news/366633399/Abu-Dhabi-bets-on-autonomous-racing-to-accelerate-AI-and-mobility-innovation\">Abu Dhabi bets on autonomous racing to accelerate AI and mobility innovation</a>: Through the Autonomous Racing League, Aspire and the Advanced Technology Research Council are using high-speed competition to test and advance real-world AI and robotics systems.</li> <li><a href=\"https://www.computerweekly.com/news/366634346/Abu-Dhabi-accelerates-autonomous-mobility-push-with-29-commercial-partnerships\">Abu Dhabi accelerates autonomous mobility push with 29 commercial partnerships</a>: The emirate is building one of the world’s most advanced regulatory and testing ecosystems for AI-driven mobility, from high-speed racing labs to city-wide delivery pilots.</li> <li><a href=\"https://www.computerweekly.com/news/366634125/UAE-advances-urban-air-mobility-with-simulation-driven-regulatory-framework\">UAE advances urban air mobility with simulation-driven regulatory framework</a>: Abu Dhabi’s TII, Aspire and GCAA are pioneering autonomous flying taxi and delivery drone regulations through advanced simulations and real-world pilot zones.</li> </ul> </div> </div> </section>",
+    "categories": [
+      "Industry & Market",
+      "Networks",
+      "Cybersecurity",
+      "GRC",
+      "Data Centres",
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "digital transformation"
+      ],
+      "Networks": [
+        "cdn",
+        "wan",
+        "lan"
+      ],
+      "Cybersecurity": [
+        "security",
+        "soc"
+      ],
+      "GRC": [
+        "regulation",
+        "regulatory"
+      ],
+      "Data Centres": [
+        "rack",
+        "colo"
+      ],
+      "Industry & Market": [
+        "partnership",
+        "funding",
+        "investment",
+        "ey"
+      ]
+    },
+    "summary": "<p>The UAE is moving beyond artificial intelligence (AI) research and experimentation towards technologies that can be tested, deployed and scaled in real-world environments. For Stephane Timpano, CEO of Aspire, the organisation responsible for <a href=\"https://www.computerweekly.com/news/366637746/ENEC-TII-and-Aspire-test-autonomous-aerial-systems-for-critical-infrastructure-security\">driving technology innovation through global challenges</a>, this means focusing on practical applications of AI, particularly in robotics and what is increasingly known as <a href=\"https://www.computerweekly.com/news/366652916/Kazakhstan-NVIDIA-look-to-open-new-chapter-in-physical-AI\">physical AI</a>.</p> <p>Rather than focusing solely on laboratory research and simulations, Aspire uses real-world testbeds and international competitions to accelerate the development of emerging technologies. One example is the <a href=\"https://www.computerweekly.com/news/366634520/Inside-the-Middle-East-tech-ambition-How-A2RL-is-shaping-the-future-of-AI-driven-mobility\" target=\"_blank\" rel=\"noopener\">Abu Dhabi Autonomous Racing League (A2RL)</a>, which moves autonomous systems out of controlled research environments and into competitive, real-world testing.</p> <p>“A2RL is one of the practical examples where, instead of focusing on lab research and simulations, we actually bring that on a real testbed,” says Timpano.</p> <p>Aspire plans to expand this approach through additional challenges focused on robotics and artificial intelligence. The organisation is preparing to launch a major robotics challenge centred on industrial environments, reflecting growing demand for AI applications that can operate in physical settings.</p> <p>Timpano says Aspire is also seeing increased interest in robotics through its collaboration with other organisations within the Advanced Technology Research Council (ATRC) ecosystem, particularly the Technology Innovation Institute (TII).</p> <blockquote class=\"main-article-pullquote\"> <div class=\"main-article-pullquote-inner\"> <figure> Physical AI is a frontier that has not been cracked yet, and we have the keys to a huge market </figure> <figcaption> <strong>Stephane Timpano, Aspire</strong> </figcaption> <i class=\"icon\" data-icon=\"z\"></i> </div> </blockquote> <p>“Physical AI is a frontier that has not been cracked yet, and we have the keys to a huge market,” he says.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Turning AI experimentation into business value\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Turning AI experimentation into business value</h2> <p>Despite significant investment in AI across industries, many organisations are still <a href=\"https://www.computerweekly.com/news/366651211/Saudi-Arabias-next-AI-challenge-is-turning-infrastructure-into-capability\">struggling to move beyond pilot projects</a> and demonstrate measurable returns.</p> <p>Timpano believes one of the challenges is that businesses have focused too heavily on <a href=\"https://www.computerweekly.com/feature/Undercover-agent-Can-process-mining-police-AI-automation\">process automation</a>, rather than exploring how AI can fundamentally improve decision-making and organisational performance.</p> <p>“A lot of organisations have developed what they call AI, but it is process-based AI, which is not really what changes things."
+  },
+  {
+    "title": "How UK councils can fix data governance without a ‘big bang’",
+    "url": "https://www.computerweekly.com/opinion/How-UK-councils-can-fix-data-governance-without-a-big-bang",
+    "source": "ComputerWeekly",
+    "published": "2026-11-30T09:07:00+00:00",
+    "raw_text": "<p>Local authorities in the UK face a data problem. The root cause is not poor data collection, but legacy data architecture, siloed information, inconsistent documentation and a lack of effective data sharing between teams.</p> <p><a href=\"https://www.computerweekly.com/resources/IT-for-government-and-public-sector\">For many councils</a>, data exists everywhere across dozens of systems, spreadsheets and shared drives but nobody has a clear picture of what is held where, who is responsible for it, or whether it is being managed in line with legal obligations.</p> <p>Data is not just digital. It also exists in paper files, printed forms and handwritten records, all of which need to be included in the council’s approach to data governance.</p> <p>This leads to issues around security, trust and efficiency, whilst raising worries around compliance, as, without a clear picture of the data estate or a reliable way to demonstrate adherence to data protection law, teams are exposed to ICO enforcement risk. It’s becoming increasingly common for local authorities to be served with monetary penalties for <a href=\"https://www.computerweekly.com/news/366654774/UK-councils-lead-on-email-anti-spoofing-but-lock-into-Microsoft\">information security failings</a>, and teams need to demonstrate that the sensitive and personal data they own is being adequately protected.</p> <p>To solve council data governance challenges to improve efficiency and compliance requires a structured approach that combines data discovery, <a href=\"https://www.computerweekly.com/news/366638454/Birmingham-Oracle-project-Data-cleansing-and-resourcing-issues\">practical tools and clear accountability</a>.</p> <h3>Data quality issues need to be identified and prioritised</h3> <p>Expert consultants and data architects can be embedded into service areas to build an accurate picture of what data exists, who owns it, what it’s used for and whether it’s being managed properly.&nbsp;</p> <p>Expert discovery processes can help ensure that all service areas have complete visibility of their data estate, with every application, dataset and owner in one place. Rationalisation opportunities can also be identified where duplicate systems, unused applications and orphaned contracts are discovered in audits.</p> <p>To effectively assess and manage each dataset, the owner, supplier, data type, sensitivity classification, and a Data Protection Impact Assessment (DPIA) status need to be identified and recorded.</p> <p>Retention policies are also vital for local councils, as this defines how long an organisation stores different categories of data and outlines when and how that data should be deleted or anonymised. To ensure information is managed appropriately throughout its lifecycle, local authorities should apply strict retention policies and use Microsoft 365 sensitivity labels to classify datasets.</p> <h3>A purpose-designed governance application</h3> <p>Discovery work only has lasting value if the findings don't just sit in a spreadsheet.</p> <p>To improve efficiency and operations, a high-level data repository should be created, to consolidate all the information about a council's data estate while keeping information live, searchable and actionable.&nbsp;</p> <p>The application needs to be a working governance tool, or work centre, where automated scanning technology flags governance gaps, for example, <a href=\"https://www.computerweekly.com/news/366644966/Met-Palantir-pilot-The-DPIA-that-raises-more-questions-than-answers\">a retention policy or DPIA</a>, and creates actions for owners so problems are managed, not just identified.&nbsp;</p> <p>The purpose-designed governance application should provide a single, accessible view of every known dataset across the council's data estate, and provide built-in reporting so managers and senior leaders can see the health of their data estate, and where gaps exist so they can take action, without needing to ask a central team.</p> <h3>An effective governance model</h3> <p>A policy document nobody reads is not governance. Instead, governance has to be programmed into the tool, and the application should keep information governed on an ongoing basis.</p> <p>Alongside an application, a governance model needs to be put in place that makes accountability explicit. This model should address all seven governance layers from dataset identification and ownership assignment through to retention policy application, data quality monitoring, DPIA management and ongoing review cycle governance.</p> <p>Every dataset should have three named roles attached to it, clearly establishing responsibility:&nbsp;</p> <ul class=\"default-list\"> <li> <p>an Information Asset Owner (accountable for its accuracy and compliance)</p> </li> <li> <p>a Data Steward (responsible for its day-to-day quality), and;&nbsp;</p> </li> <li> <p>a Department Governance Officer (who makes sure their area keeps pace with review cycles and actions).&nbsp;</p> </li> </ul> <p>Data quality and compliance depend on someone caring enough to act, and through named ownership being built into the application, governance becomes real rather than theoretical.</p> <p>Monthly meetings at the departmental level should be implemented to ensure governance between automated scans.</p> <h3>What councils need to do now</h3> <p>With compliance requirements evolving and security risks increasing in the age of AI, local authorities should act now to establish a clear, sustainable approach to data governance.</p> <p>The temptation may be to take a “big bang” approach to transformation by actioning large-scale, broad enterprise transformation projects quickly to fix the entire technical infrastructures at once, but this is not always the correct approach for large, data-heavy organisations.&nbsp;</p> <p>Instead, councils may benefit more from a phased approach. For example, by selecting two service areas to act as a proving ground for building a complete, working governance model in a contained scope. Teams can then use everything learned as the template for the rest of the council.</p> <p>A successful data governance pilot project will prove that the model works and effectively produce a blueprint to be used everywhere and scaled, and ensure ROI. If a pilot data governance project is successful, the team can simply roll this out rather than start from scratch, meaning the templates, processes, applications and accountability structures are already in place.</p> <p>To ensure compliance and effective governance in an increasingly complex landscape, local authorities should take a structured approach. That should include:&nbsp;</p> <ul class=\"default-list\"> <li> <p>Conducting discovery interviews</p> </li> <li> <p>Mapping the data estate</p> </li> <li> <p>Populating the application</p> </li> <li> <p>Applying retention policies and classifications</p> </li> <li> <p>Initiating any missing DPIAs, and;&nbsp;</p> </li> <li> <p>Establishing responsibilities and the governance routines that keep data governance effective on an ongoing basis.&nbsp;</p> </li> </ul> <p>By starting with a pilot in a small number of service areas, councils can test the approach, demonstrate its value and establish a model that can be rolled out more widely. This approach will ensure a complete, accurate, governed picture of the data estate, and allow local authorities to demonstrate compliance, improve data quality and security, and make better-informed decisions based on reliable information.</p> <p><em>Allan Gordon is Programme Director at Entec Si</em></p> <div class=\"extra-info\"> <div class=\"extra-info-inner\"> <h3 class=\"splash-heading\">Read more about UK council IT</h3> <ul class=\"default-list\"> <li><a href=\"https://www.computerweekly.com/news/366650725/Barnet-council-bringing-Capita-IT-work-inhouse-after-alternative-contract-abandoned\">Barnet council bringing Capita IT work in-house after alternative contract ‘abandoned’</a>. London Borough of Barnet’s extended IT service contract with Capita finally comes to an end</li> <li><a href=\"https://www.computerweekly.com/news/366652585/Blackmail-call-as-Warwickshire-council-approves-9m-Microsoft-renewal\">‘Blackmail’ call as Warwickshire council approves £9m Microsoft renewal</a>. Warwickshire County Council approves a three-year Microsoft 365 renewal worth about £9m, up £375,000 a year, as the council’s former leader calls the licence model ‘blackmail’</li> </ul> </div> </div> <p></p> <p></p> <p></p>",
+    "categories": [
+      "GRC",
+      "Industry & Market",
+      "Networks",
+      "Cybersecurity",
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Cybersecurity": [
+        "security"
+      ],
+      "GRC": [
+        "governance",
+        "compliance",
+        "audit",
+        "policy",
+        "data protection"
+      ],
+      "Industry & Market": [
+        "raises",
+        "ey"
+      ],
+      "Digital Workplace": [
+        "microsoft 365"
+      ]
+    },
+    "summary": "<p>Local authorities in the UK face a data problem. The root cause is not poor data collection, but legacy data architecture, siloed information, inconsistent documentation and a lack of effective data sharing between teams.</p> <p><a href=\"https://www.computerweekly.com/resources/IT-for-government-and-public-sector\">For many councils</a>, data exists everywhere across dozens of systems, spreadsheets and shared drives but nobody has a clear picture of what is held where, who is responsible for it, or whether it is being managed in line with legal obligations.</p> <p>Data is not just digital. It also exists in paper files, printed forms and handwritten records, all of which need to be included in the council’s approach to data governance.</p> <p>This leads to issues around security, trust and efficiency, whilst raising worries around compliance, as, without a clear picture of the data estate or a reliable way to demonstrate adherence to data protection law, teams are exposed to ICO enforcement risk. It’s becoming increasingly common for local authorities to be served with monetary penalties for <a href=\"https://www.computerweekly.com/news/366654774/UK-councils-lead-on-email-anti-spoofing-but-lock-into-Microsoft\">information security failings</a>, and teams need to demonstrate that the sensitive and personal data they own is being adequately protected.</p> <p>To solve council data governance challenges to improve efficiency and compliance requires a structured approach that combines data discovery, <a href=\"https://www.computerweekly.com/news/366638454/Birmingham-Oracle-project-Data-cleansing-and-resourcing-issues\">practical tools and clear accountability</a>.</p> <h3>Data quality issues need to be identified and prioritised</h3> <p>Expert consultants and data architects can be embedded into service areas to build an accurate picture of what data exists, who owns it, what it’s used for and whether it’s being managed properly.&nbsp;</p> <p>Expert discovery processes can help ensure that all service areas have complete visibility of their data estate, with every application, dataset and owner in one place."
+  },
+  {
+    "title": "Cloudera identifies Middle East as key growth market as demand for hybrid AI accelerates",
+    "url": "https://www.computerweekly.com/news/366655423/Cloudera-identifies-Middle-East-as-key-growth-market-as-demand-for-hybrid-AI-accelerates",
+    "source": "ComputerWeekly",
+    "published": "2026-11-30T07:40:00+00:00",
+    "raw_text": "<p>Cloudera is positioning the <a href=\"https://www.computerweekly.com/resources/Middle-East\">Middle East</a> as one of its most important growth markets, as governments and enterprises across the Gulf accelerate investment in artificial intelligence (AI), sovereign infrastructure and hybrid cloud environments.</p> <p>The company is looking to <a href=\"https://www.computerweekly.com/news/366655555/Cloudera-bets-on-hybrid-AI-and-data-sovereignty-as-Middle-East-demand-accelerates\">capitalise on growing demand for enterprise data platforms</a> that allow organisations to deploy AI applications across public cloud, private cloud and on-premise infrastructure, while retaining control over sensitive data and managing increasingly complex technology costs.</p> <p>Speaking to Computer Weekly Middle East at <a href=\"https://www.computerweekly.com/blog/CW-Developer-Network/Cloudera-EVOLVE26-What-the-analysts-C-suite-said\" target=\"_blank\" rel=\"noopener\">Cloudera’s Evolve26 event in Madrid</a>, chief executive Charles Sansbury said the Middle East had become a strategic priority for the company, highlighting established businesses in Saudi Arabia, Qatar and the UAE, alongside plans to strengthen its regional presence.</p> <p>“The Middle East is one of the most important markets for us,” he said. “We’ve got a good business in Saudi, a good business in Qatar, a good business in Dubai, in the Emirates broadly, so Abu Dhabi as well.”</p> <p>The company is also expanding its regional operations, with Sansbury confirming that Cloudera was preparing to open, or had potentially already opened, a regional headquarters in <a href=\"https://www.computerweekly.com/feature/How-KAFD-is-building-the-digital-backbone-of-Riyadhs-financial-district\">Riyadh</a>.</p> <p>For Cloudera, the region’s <a href=\"https://www.computerweekly.com/news/366640549/AI-infrastructure-investment-in-the-Middle-East-enters-a-new-geopolitical-reality\">investment in AI infrastructure</a> represents a significant commercial opportunity. Sansbury argued that Gulf countries are moving rapidly to establish themselves as global centres for AI development, supported by their ability to invest in advanced technology infrastructure.</p> <p>He compared the current developments to the transition from fixed-line telecommunications to mobile networks in Scandinavian countries, where limited legacy infrastructure allowed markets to move more quickly towards newer technologies.</p> <blockquote class=\"main-article-pullquote\"> <div class=\"main-article-pullquote-inner\"> <figure> When you think about IT and AI, Middle Eastern countries are jumping to the front of the line in terms of the quality of infrastructure, and so it’s become a global centre for AI development and AI infrastructure </figure> <figcaption> <strong>Charles Sansbury, Cloudera</strong> </figcaption> <i class=\"icon\" data-icon=\"z\"></i> </div> </blockquote> <p>“When you think about IT and AI, the Middle Eastern countries in general, and the couple I mentioned in particular because of their ability to invest, are jumping to the front of the line in terms of the quality of infrastructure there,” he added. “And so it’s become a global centre for AI development and AI infrastructure.”</p> <section class=\"section main-article-chapter\" data-menu-title=\"Hybrid infrastructure creates an opportunity\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Hybrid infrastructure creates an opportunity</h2> <p>Cloudera’s regional ambitions are closely linked to its wider strategy around hybrid cloud and enterprise AI. At Evolve26, the company introduced Anywhere Cloud, a platform designed to provide a consistent cloud-like experience across different computing environments, including public cloud, private cloud, on-premise infrastructure and sovereign environments.</p> <p>The platform reflects Cloudera’s view that large organisations will continue to operate across multiple infrastructure environments rather than moving all their workloads to public cloud.</p> <p>Sansbury said the company’s proposition was particularly relevant to large enterprises with complex data requirements, multiple geographical operations and increasingly demanding security and governance obligations.</p> <p>“We’re the only provider right now that can provide a layer, a data platform, that goes across multiple computing platforms and multiple geographies,” he said.</p> <p>He identified hybrid flexibility as one of Cloudera’s main differentiators in an increasingly competitive market dominated by hyperscalers, AI platforms and enterprise data providers.</p> <p>The approach also allows organisations to determine where individual workloads should run based on their performance, security and economic requirements.</p> <blockquote> <div class=\"imagecaption alignLeft\"> <img src=\"https://cdn.ttgtmedia.com/rms/computerweekly/Charles-Sansbury-CEO-Cloudera-140px.jpg\" alt=\"Photo of Charles Sansbury, CEO of Cloudera\"> </div> <p><span style=\"font-size: 14pt;\"><strong><span style=\"color: #34495e;\">“We’re the only provider right now that can provide a layer, a data platform, that goes across multiple computing platforms and multiple geographies”</span></strong></span></p> <p><em><span style=\"color: #34495e;\">Charles Sansbury, Cloudera</span></em></p> </blockquote> <p>For example, workloads with consistent and predictable computing requirements may be more economical to operate on infrastructure owned by the organisation, while applications with variable computing demands may be better suited to public cloud.</p> <p>Sansbury said this flexibility was becoming increasingly important as enterprises reassessed the economics of their cloud and AI investments.</p> <p>“Companies have now figured out that these jobs that have consistent and predictable and sustained compute needs are better off running on hardware that you own,” he said.</p> <p>The company’s <a href=\"https://www.cloudera.com/products/anywhere-cloud.html\" target=\"_blank\" rel=\"noopener\">Anywhere Cloud</a> strategy is built around four priorities: a common control plane across different computing environments, unified security and governance, tools for building and deploying AI applications, and a cloud-like user experience.</p> <p>Over the past three years, Cloudera has invested approximately US$1bn in developing its wider data platform and expanding its capabilities through acquisitions and internal development.</p> <p>The company has also established partnerships with AI providers, including <a href=\"https://www.computerweekly.com/news/366625256/How-Mistral-is-driving-growth-through-open-source-and-enterprise-AI\">Mistral</a>, to support customers building and deploying AI applications across their preferred infrastructure environments.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Moving beyond AI experimentation\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Moving beyond AI experimentation</h2> <p>However, Sansbury acknowledged that the <a href=\"https://www.computerweekly.com/news/366646235/Alphabet-borrows-100bn-to-pay-for-AI-investments\">significant investment flowing into AI</a> has not always translated into measurable business returns. He said many organisations had initially funded AI projects because of the pressure to demonstrate that they were embracing the technology, rather than because they had identified a clear business problem to solve.</p> <p>“From what we’re hearing from customers, so many projects were funded, deployed and failed to deliver value,” he said.</p> <p>While some applications have demonstrated tangible benefits, particularly in financial services, he argued that enterprises should not necessarily expect every successful AI deployment to be a high-profile innovation.</p> <p>Fraud detection and prevention, for example, can deliver measurable financial benefits by reducing losses, while recommendation engines can help financial institutions identify the next best offer for customers.</p> <p>“I think what’s going to happen is that AI is going to be more of a workmanlike technology. It’s going to happen in the background and add a lot of value, but a lot of value won’t be as splashy as maybe some are hoping,” he said.</p> <p>The CEO also observed that enterprises were becoming more cautious about their <a href=\"https://www.computerweekly.com/news/366653633/How-to-avoid-blowing-your-AI-budget\">AI budgets</a>, particularly as they approached the end of 2026 and began planning expenditure for 2027.</p> <p>Some organisations were also reconsidering the structure of their AI teams, with initiatives initially established separately from IT departments increasingly being integrated into existing technology organisations to improve management flexibility and control costs.</p> <p>Nevertheless, Sansbury believes the market is maturing rapidly. “The good news now is I think the market has matured very quickly. So the projects that we’re seeing funded right now actually do have a business plan tied to them that generates return.”</p> <p>For Cloudera, this shift towards more commercially focused AI deployments reinforces the importance of giving organisations control over where their data and workloads reside.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Building a stronger regional presence\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Building a stronger regional presence</h2> <p>While Cloudera has established customer relationships across the Gulf, Sansbury said the company wanted to increase its engagement with regional organisations and spend more time meeting customers in person.</p> <p>He highlighted the importance of direct relationships in the Middle East, where face-to-face engagement remains an important part of developing business partnerships. “It’s still a top market that’s a priority for the company to invest in,” he said.</p> <p>He added that the company’s global leadership wanted to spend more time in the region as soon as circumstances allowed, particularly given the relevance of its hybrid data platform to the requirements of organisations in Saudi Arabia, Qatar and the UAE.</p> <p>For Cloudera, the opportunity extends beyond the immediate growth in AI spending. The company believes the next phase of enterprise technology investment will be shaped by the need to balance AI innovation with infrastructure economics, data sovereignty and security.</p> <h3>Read more about Cloudera</h3> <ul class=\"default-list\"> <li><a href=\"https://www.computerweekly.com/news/366628696/Cloudera-touts-hybrid-data-platform-to-power-enterprise-AI-boom\">Cloudera touts hybrid data platform to power enterprise AI boom</a>: At its Evolve APAC 2025 conference in Singapore, Cloudera promises to end the compromise between on-premise data control and public cloud convenience with its hybrid data platform.</li> <li><a href=\"https://www.computerweekly.com/news/366632617/Cloudera-Evolve-London-91-of-organisations-say-data-unfit-for-AI-purposes\">Cloudera Evolve London: 91% of organisations say data unfit for AI purposes</a>. Cloudera research finds only 9% of organisations have fully AI-ready data, with siloed data and security major barriers to enterprise AI success, as well as gender bias in AI development.</li> </ul> </section>",
+    "categories": [
+      "Networks",
+      "Industry & Market",
+      "Data Centres",
+      "Cloud Infrastructure",
+      "Cybersecurity",
+      "GRC",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "hybrid cloud"
+      ],
+      "Networks": [
+        "network",
+        "cdn",
+        "wan",
+        "lan",
+        "telecom"
+      ],
+      "Cybersecurity": [
+        "security"
+      ],
+      "GRC": [
+        "governance"
+      ],
+      "Data Centres": [
+        "hyperscale",
+        "colo",
+        "ai infrastructure"
+      ],
+      "Industry & Market": [
+        "acquisition",
+        "partnership",
+        "investment",
+        "ey"
+      ],
+      "Digital Customer Experience": [
+        "user experience"
+      ]
+    },
+    "summary": "<p>Cloudera is positioning the <a href=\"https://www.computerweekly.com/resources/Middle-East\">Middle East</a> as one of its most important growth markets, as governments and enterprises across the Gulf accelerate investment in artificial intelligence (AI), sovereign infrastructure and hybrid cloud environments.</p> <p>The company is looking to <a href=\"https://www.computerweekly.com/news/366655555/Cloudera-bets-on-hybrid-AI-and-data-sovereignty-as-Middle-East-demand-accelerates\">capitalise on growing demand for enterprise data platforms</a> that allow organisations to deploy AI applications across public cloud, private cloud and on-premise infrastructure, while retaining control over sensitive data and managing increasingly complex technology costs.</p> <p>Speaking to Computer Weekly Middle East at <a href=\"https://www.computerweekly.com/blog/CW-Developer-Network/Cloudera-EVOLVE26-What-the-analysts-C-suite-said\" target=\"_blank\" rel=\"noopener\">Cloudera’s Evolve26 event in Madrid</a>, chief executive Charles Sansbury said the Middle East had become a strategic priority for the company, highlighting established businesses in Saudi Arabia, Qatar and the UAE, alongside plans to strengthen its regional presence.</p> <p>“The Middle East is one of the most important markets for us,” he said. “We’ve got a good business in Saudi, a good business in Qatar, a good business in Dubai, in the Emirates broadly, so Abu Dhabi as well.”</p> <p>The company is also expanding its regional operations, with Sansbury confirming that Cloudera was preparing to open, or had potentially already opened, a regional headquarters in <a href=\"https://www.computerweekly.com/feature/How-KAFD-is-building-the-digital-backbone-of-Riyadhs-financial-district\">Riyadh</a>.</p> <p>For Cloudera, the region’s <a href=\"https://www.computerweekly.com/news/366640549/AI-infrastructure-investment-in-the-Middle-East-enters-a-new-geopolitical-reality\">investment in AI infrastructure</a> represents a significant commercial opportunity. Sansbury argued that Gulf countries are moving rapidly to establish themselves as global centres for AI development, supported by their ability to invest in advanced technology infrastructure.</p> <p>He compared the current developments to the transition from fixed-line telecommunications to mobile networks in Scandinavian countries, where limited legacy infrastructure allowed markets to move more quickly towards newer technologies.</p> <blockquote class=\"main-article-pullquote\"> <div class=\"main-article-pullquote-inner\"> <figure> When you think about IT and AI, Middle Eastern countries are jumping to the front of the line in terms of the quality of infrastructure, and so it’s become a global centre for AI development and AI infrastructure </figure> <figcaption> <strong>Charles Sansbury, Cloudera</strong> </figcaption> <i class=\"icon\" data-icon=\"z\"></i> </div> </blockquote> <p>“When you think about IT and AI, the Middle Eastern countries in general, and the couple I mentioned in particular because of their ability to invest, are jumping to the front of the line in terms of the quality of infrastructure there,” he added. “And so it’s become a global centre for AI development and AI infrastructure.”</p> <section class=\"section main-article-chapter\" data-menu-title=\"Hybrid infrastructure creates an opportunity\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Hybrid infrastructure creates an opportunity</h2> <p>Cloudera’s regional ambitions are closely linked to its wider strategy around hybrid cloud and enterprise AI."
+  },
+  {
     "title": "Governing agentic AI, now and in the future",
     "url": "https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future",
     "source": "ComputerWeekly",
@@ -979,6 +1489,18 @@
     "summary": "<p>The UK government believes artificial intelligence (AI) has the <a href=\"https://www.computerweekly.com/news/366652587/Autumn-Budget-2026-Healey-sets-out-AI-funding\">potential to boost the economy</a> by £38bn. However, its benefits will only be realised as and when the technology can be trusted.</p> <p>There are three parts to trust: the trust in AI that needs to be attained today; the trust that needs to be developed as agentic AI becomes more mainstream; and the trust that must be achieved long-term to benefit society.</p> <p>The recently published Business, Innovation, Science and Trade (BIST) Committee’s <a href=\"https://www.computerweekly.com/news/366654649/UK-government-warned-that-lax-AI-safety-undermines-GDP-boost\"><em>Guardrails for growth: AI safety and security</em> report</a> warned that <a href=\"https://www.computerweekly.com/news/366650080/Financial-firms-face-vulnerability-bottlenecks-from-frontier-AI\">frontier AI is advancing faster than our ability to manage its risks</a>. This, according to the report’s authors, could lead to a situation where public bodies, citizens and businesses are wary of entrusting AI with boosting productivity.</p> <p>At the highest level, the development of frontier AI models appears to be progressing at an uncontrolled rate, with little or no consideration given to <a href=\"https://www.computerweekly.com/news/366651940/AI-Faster-than-the-speed-of-safety\">AI safety</a>.</p> <p>In his keynote presentation at November’s <a href=\"https://www.computerweekly.com/conference/Essential-guide-Gartner-IT-Symposium-2026\">Gartner Symposium in Barcelona</a>, Yuval Noah Harari, co-founder of social impact company Sapienship, said: “We have almost no experience of how to build large-scale, robust systems of cooperation. When you test AI safety in a laboratory, you can test it for kind of limited, short-term scenarios, and you can try to make sure there are no accidents."
   },
   {
+    "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+    "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+    "source": "ZDNet",
+    "published": "2026-11-30T12:23:44+00:00",
+    "raw_text": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened.",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened."
+  },
+  {
     "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
     "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
     "source": "ZDNet",
@@ -995,297 +1517,305 @@
     "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost."
   },
   {
-    "title": "Data Center Engineering Plastics Market worth $2.96 billion by 2032 - Exclusive Report by MarketsandMarkets™",
-    "url": "https://www.prnewswire.com/news-releases/data-center-engineering-plastics-market-worth-2-96-billion-by-2032---exclusive-report-by-marketsandmarkets-302952402.html",
+    "title": "American Water Named on Forbes America's Best Companies List for 2027",
+    "url": "https://www.prnewswire.com/news-releases/american-water-named-on-forbes-americas-best-companies-list-for-2027-302952782.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:45:00+00:00",
-    "raw_text": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Data Center Engineering Plastics Market is projected to grow from USD 1.11 billion in 2026 to USD 2.96 billion by 2032, at a CAGR of 17.7%. Browse 240 market data Tables and 80 Figures spread through...",
+    "published": "2026-11-30T15:52:00+00:00",
+    "raw_text": "Ranked No. 1 in water and wastewater utilities CAMDEN, N.J., Nov. 30, 2026 /PRNewswire/ -- American Water (NYSE: AWK), the largest regulated water and wastewater utility company in the U.S., announced today that it has been named on Forbes America's Best Companies list for 2027. American...",
     "categories": [
-      "Data Centres"
+      "Uncategorised"
     ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center"
-      ]
-    },
-    "summary": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Data Center Engineering Plastics Market is projected to grow from USD 1.11 billion in 2026 to USD 2.96 billion by 2032, at a CAGR of 17.7%. Browse 240 market data Tables and 80 Figures spread through..."
+    "matched_keywords": {},
+    "summary": "Ranked No. 1 in water and wastewater utilities CAMDEN, N.J., Nov. 30, 2026 /PRNewswire/ -- American Water (NYSE: AWK), the largest regulated water and wastewater utility company in the U.S., announced today that it has been named on Forbes America's Best Companies list for 2027. American..."
   },
   {
-    "title": "Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes",
-    "url": "https://www.prnewswire.com/news-releases/spire-inc-announces-proposed-offering-of-450-million-of-convertible-senior-notes-302952556.html",
+    "title": "Field Hockey Equipment Market to Reach USD 8.24 Billion by 2034 as Composite Sticks and Online Retail Gain Ground, says Maximize Market Research",
+    "url": "https://www.prnewswire.com/news-releases/field-hockey-equipment-market-to-reach-usd-8-24-billion-by-2034-as-composite-sticks-and-online-retail-gain-ground-says-maximize-market-research-302952777.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:45:00+00:00",
-    "raw_text": "ST. LOUIS, Nov. 30, 2026 /PRNewswire/ -- Spire Inc. (NYSE: SR) (\"Spire\" or the \"Company\") today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \"Notes\") in a private offering (the...",
+    "published": "2026-11-30T15:51:00+00:00",
+    "raw_text": "New MMR study values the Field Hockey Equipment Market at USD 6.78 billion in 2026, projecting a 2.5% CAGR over 2027–2034 PUNE, India, Nov. 30, 2026 /PRNewswire/ -- The latest research report from Maximize Market Research (MMR) reveals that the Global Field Hockey Equipment Market was...",
     "categories": [
       "Industry & Market"
     ],
     "matched_keywords": {
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "New MMR study values the Field Hockey Equipment Market at USD 6.78 billion in 2026, projecting a 2.5% CAGR over 2027–2034 PUNE, India, Nov. 30, 2026 /PRNewswire/ -- The latest research report from Maximize Market Research (MMR) reveals that the Global Field Hockey Equipment Market was..."
+  },
+  {
+    "title": "Five Retail Reports Land in 48 Hours as Holiday Shopping Kicks Off",
+    "url": "https://www.prnewswire.com/news-releases/five-retail-reports-land-in-48-hours-as-holiday-shopping-kicks-off-302952781.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:51:00+00:00",
+    "raw_text": "MIAMI, Nov. 30, 2026 /PRNewswire/ -- Stock Preachers News Commentary - The holiday shopping season is off to a fast start, and retail stocks have a packed calendar this week. According to Reuters, shoppers spent $13.1 billion online on Black Friday, up 11.1% from last year and ahead of...",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ]
+    },
+    "summary": "MIAMI, Nov. 30, 2026 /PRNewswire/ -- Stock Preachers News Commentary - The holiday shopping season is off to a fast start, and retail stocks have a packed calendar this week. According to Reuters, shoppers spent $13.1 billion online on Black Friday, up 11.1% from last year and ahead of..."
+  },
+  {
+    "title": "Illinois School Leader Selected for National Extraordinary Educators Leadership Collaborative",
+    "url": "https://www.prnewswire.com/news-releases/illinois-school-leader-selected-for-national-extraordinary-educators-leadership-collaborative-302950100.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:50:00+00:00",
+    "raw_text": "Thomas Houlihan recognized for commitment to student achievement, schoolwide innovation, and strong outcomes for students CHICAGO, Nov. 30, 2026 /PRNewswire/ -- A school leader from Illinois has been selected for Curriculum Associates' Extraordinary Educators Leadership Collaborative...",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "soc"
+      ]
+    },
+    "summary": "Thomas Houlihan recognized for commitment to student achievement, schoolwide innovation, and strong outcomes for students CHICAGO, Nov. 30, 2026 /PRNewswire/ -- A school leader from Illinois has been selected for Curriculum Associates' Extraordinary Educators Leadership Collaborative..."
+  },
+  {
+    "title": "Alchemy 21/12 Unveils H2GLOW™, a 14-Day Biotechnology Skincare Treatment With Early Results Exceeding Select Published Fractional Laser Benchmarks",
+    "url": "https://www.prnewswire.com/news-releases/alchemy-2112-unveils-h2glow-a-14-day-biotechnology-skincare-treatment-with-early-results-exceeding-select-published-fractional-laser-benchmarks-302952774.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:46:00+00:00",
+    "raw_text": "The California-based biotechnology company announces the exclusive preview of its inaugural Oleotide™ Technology-powered treatment, with just 250 ampoules available ahead of its January 2027 commercial launch. THOUSAND OAKS, Calif., Nov. 30, 2026 /PRNewswire/ -- Alchemy 21/12, Inc., a...",
+    "categories": [
+      "Networks",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "iot"
+      ],
       "Industry & Market": [
         "announces"
       ]
     },
-    "summary": "ST. LOUIS, Nov. 30, 2026 /PRNewswire/ -- Spire Inc. (NYSE: SR) (\"Spire\" or the \"Company\") today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \"Notes\") in a private offering (the..."
+    "summary": "The California-based biotechnology company announces the exclusive preview of its inaugural Oleotide™ Technology-powered treatment, with just 250 ampoules available ahead of its January 2027 commercial launch. THOUSAND OAKS, Calif., Nov. 30, 2026 /PRNewswire/ -- Alchemy 21/12, Inc., a..."
   },
   {
-    "title": "'WATCH OUT, LEWIS!' AMANDA HOLDEN KICKS OFF NEW ROLE AS YAS ISLAND'S LATEST CELEBRITY AMBASSADOR",
-    "url": "https://www.prnewswire.com/news-releases/watch-out-lewis-amanda-holden-kicks-off-new-role-as-yas-islands-latest-celebrity-ambassador-302952559.html",
+    "title": "AI in Remote Patient Monitoring (RPM) Market worth $10.81 billion by 2031 - Exclusive Report by MarketsandMarkets™",
+    "url": "https://www.prnewswire.com/news-releases/ai-in-remote-patient-monitoring-rpm-market-worth-10-81-billion-by-2031---exclusive-report-by-marketsandmarkets-302952446.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:43:00+00:00",
-    "raw_text": "The Britain's Got Talent judge makes her debut in playful F1-inspired reveal ahead of the Formula 1® Etihad Airways Abu Dhabi Grand Prix 2026 ABU DHABI, UAE, Nov. 30, 2026 /PRNewswire/ -- Yas Island Abu Dhabi has announced British television and radio personality Amanda Holden as its...",
+    "published": "2026-11-30T15:45:00+00:00",
+    "raw_text": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the AI in Remote Patient Monitoring (RPM) Market is projected to reach USD 10.81 billion by 2031 from USD 3.17 billion in 2026, at a CAGR of 27.8% during the forecast period. Browse 320 market data Tables...",
     "categories": [
-      "Networks"
+      "Uncategorised"
     ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ]
-    },
-    "summary": "The Britain's Got Talent judge makes her debut in playful F1-inspired reveal ahead of the Formula 1® Etihad Airways Abu Dhabi Grand Prix 2026 ABU DHABI, UAE, Nov. 30, 2026 /PRNewswire/ -- Yas Island Abu Dhabi has announced British television and radio personality Amanda Holden as its..."
+    "matched_keywords": {},
+    "summary": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the AI in Remote Patient Monitoring (RPM) Market is projected to reach USD 10.81 billion by 2031 from USD 3.17 billion in 2026, at a CAGR of 27.8% during the forecast period. Browse 320 market data Tables..."
   },
   {
-    "title": "AITO comienza entregas en Emiratos Árabes Unidos, impulsando su expansión global a través de la localización",
-    "url": "https://www.prnewswire.com/news-releases/aito-comienza-entregas-en-emiratos-arabes-unidos-impulsando-su-expansion-global-a-traves-de-la-localizacion-302952558.html",
+    "title": "AI Infrastructure Market to Reach USD 96.12 Billion by 2035, Growing at 14.26% CAGR - Market Growth Reports",
+    "url": "https://www.prnewswire.com/news-releases/ai-infrastructure-market-to-reach-usd-96-12-billion-by-2035--growing-at-14-26-cagr---market-growth-reports-302952771.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:42:00+00:00",
-    "raw_text": "DUBAI, EAU, 30 de noviembre de 2026 /PRNewswire/ -- AITO, la marca de vehículos eléctricos inteligentes de lujo del Grupo Seres, debutó en Emiratos Árabes Unidos en Dubái el 28 de noviembre, con el lanzamiento del AITO 9, un SUV insignia inteligente para todo tipo de escenarios, y el AITO...",
-    "categories": [
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "ipo"
-      ]
-    },
-    "summary": "DUBAI, EAU, 30 de noviembre de 2026 /PRNewswire/ -- AITO, la marca de vehículos eléctricos inteligentes de lujo del Grupo Seres, debutó en Emiratos Árabes Unidos en Dubái el 28 de noviembre, con el lanzamiento del AITO 9, un SUV insignia inteligente para todo tipo de escenarios, y el AITO..."
-  },
-  {
-    "title": "Brand Engagement Network's Cataneo MYDAS Platform Now Available on Oracle Cloud Marketplace",
-    "url": "https://www.prnewswire.com/news-releases/brand-engagement-networks-cataneo-mydas-platform-now-available-on-oracle-cloud-marketplace-302952325.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:40:00+00:00",
-    "raw_text": "AI-enhanced advertising sales and revenue optimization platform expands global reach and unlocks new commercial opportunities for media organizations. NEW YORK and MUNICH, Nov. 30, 2026 /PRNewswire/ -- Brand Engagement Network, Inc. (Nasdaq: BNAI) (\"BEN\") today announced that MYDAS, the...",
+    "published": "2026-11-30T15:45:00+00:00",
+    "raw_text": "PUNE, India, Nov. 30, 2026 /PRNewswire/ -- According to Market Growth Reports, the global AI Infrastructure Market is projected to grow from USD 25.35 billion to USD 96.12 billion by 2035, registering a CAGR of 14.26%. Increasing adoption of artificial intelligence, generative AI, cloud...",
     "categories": [
       "Cloud Infrastructure",
-      "Networks",
-      "Industry & Market"
+      "Data Centres"
     ],
     "matched_keywords": {
       "Cloud Infrastructure": [
-        "cloud",
-        "oracle cloud"
+        "cloud"
       ],
-      "Networks": [
-        "network"
-      ],
-      "Industry & Market": [
-        "expands"
+      "Data Centres": [
+        "ai infrastructure"
       ]
     },
-    "summary": "AI-enhanced advertising sales and revenue optimization platform expands global reach and unlocks new commercial opportunities for media organizations. NEW YORK and MUNICH, Nov. 30, 2026 /PRNewswire/ -- Brand Engagement Network, Inc. (Nasdaq: BNAI) (\"BEN\") today announced that MYDAS, the..."
+    "summary": "PUNE, India, Nov. 30, 2026 /PRNewswire/ -- According to Market Growth Reports, the global AI Infrastructure Market is projected to grow from USD 25.35 billion to USD 96.12 billion by 2035, registering a CAGR of 14.26%. Increasing adoption of artificial intelligence, generative AI, cloud..."
   },
   {
-    "title": "THE LEELA EXPANDS ITS LEISURE PORTFOLIO WITH TWO NEW SIGNINGS IN THE ANDAMAN AND NICOBAR ISLANDS",
-    "url": "https://www.prnewswire.com/news-releases/the-leela-expands-its-leisure-portfolio-with-two-new-signings-in-the-andaman-and-nicobar-islands-302952554.html",
+    "title": "Roof Repair Vs Replacement Explained in HelloNation Article Featuring Roofing Expert Jason Rule",
+    "url": "https://www.prnewswire.com/news-releases/roof-repair-vs-replacement-explained-in-hellonation-article-featuring-roofing-expert-jason-rule-302947109.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:36:00+00:00",
-    "raw_text": "The addition of 160 keys across Sri Vijaya Puram and Shaheed Dweep marks The Leela's entry into the Andaman and Nicobar Islands, further strengthening its presence in India's luxury leisure market. MUMBAI, India, Nov. 30, 2026 /PRNewswire/ -- The Leela Palaces, Hotels and Resorts, India's...",
+    "published": "2026-11-30T15:40:00+00:00",
+    "raw_text": "The article outlines how homeowners can assess a roof's age, condition, and damage to inform roofing decisions. CONCORD, N.H., Nov. 30, 2026 /PRNewswire/ -- What should homeowners do first when deciding between roof repair and full roof replacement? HelloNation has published the piece and...",
     "categories": [
-      "Industry & Market",
-      "Networks"
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "The article outlines how homeowners can assess a roof's age, condition, and damage to inform roofing decisions. CONCORD, N.H., Nov. 30, 2026 /PRNewswire/ -- What should homeowners do first when deciding between roof repair and full roof replacement? HelloNation has published the piece and..."
+  },
+  {
+    "title": "Online Shoppers Spend a Record $13.1 Billion on Black Friday",
+    "url": "https://www.prnewswire.com/news-releases/online-shoppers-spend-a-record-13-1-billion-on-black-friday-302952762.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:34:00+00:00",
+    "raw_text": "SEATTLE, Nov. 30, 2026 /PRNewswire/ -- Equity Insider News Commentary - E-commerce heads into Cyber Monday on a high. According to Reuters, shoppers spent a total of $13.1 billion online on Black Friday, up 11.1% from last year and ahead of Adobe's initial forecast of around $12.9...",
+    "categories": [
+      "Cybersecurity",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cyber"
+      ],
+      "Digital Customer Experience": [
+        "e-commerce"
+      ]
+    },
+    "summary": "SEATTLE, Nov. 30, 2026 /PRNewswire/ -- Equity Insider News Commentary - E-commerce heads into Cyber Monday on a high. According to Reuters, shoppers spent a total of $13.1 billion online on Black Friday, up 11.1% from last year and ahead of Adobe's initial forecast of around $12.9..."
+  },
+  {
+    "title": "MASH Market Forecast to Grow Significantly by 2036, Owing to Launch of Drug Classes Such as FGF21 Analogs, THR-β Agonists, PPAR Agonists, GLP-1/Glucagon Receptor Agonists, and FASN Inhibitors | DelveInsight",
+    "url": "https://www.prnewswire.com/news-releases/mash-market-forecast-to-grow-significantly-by-2036-owing-to-launch-of-drug-classes-such-as-fgf21-analogs-thr--agonists-ppar-agonists-glp-1glucagon-receptor-agonists-and-fasn-inhibitors--delveinsight-302951510.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:31:00+00:00",
+    "raw_text": "According to DelveInsight's latest research, the MASH market was USD 3 billion across the 7MM in 2025, and it is growing at a significant CAGR through 2036. The United States accounted for over USD 2 billion of the total approximately USD 3 billion 7MM MASH therapeutics market in 2025....",
+    "categories": [
+      "GRC"
+    ],
+    "matched_keywords": {
+      "GRC": [
+        "nist"
+      ]
+    },
+    "summary": "According to DelveInsight's latest research, the MASH market was USD 3 billion across the 7MM in 2025, and it is growing at a significant CAGR through 2036. The United States accounted for over USD 2 billion of the total approximately USD 3 billion 7MM MASH therapeutics market in 2025...."
+  },
+  {
+    "title": "Stage is set for Formula 1 Finale in Abu Dhabi",
+    "url": "https://www.prnewswire.com/news-releases/stage-is-set-for-formula-1-finale-in-abu-dhabi-302952759.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:31:00+00:00",
+    "raw_text": "Abu Dhabi Grand Prix brings a week of sport and entertainment to Yas Island ABU DHABI, UAE, Nov. 30, 2026 /PRNewswire/ -- The eyes of the sporting world have turned to the 2026 Formula 1 Etihad Airways Abu Dhabi Grand Prix, and tens of thousands of fans are set to converge on Yas Island...",
+    "categories": [
+      "Networks",
+      "Industry & Market"
     ],
     "matched_keywords": {
       "Networks": [
         "lan"
       ],
       "Industry & Market": [
-        "expands",
         "ey"
       ]
     },
-    "summary": "The addition of 160 keys across Sri Vijaya Puram and Shaheed Dweep marks The Leela's entry into the Andaman and Nicobar Islands, further strengthening its presence in India's luxury leisure market. MUMBAI, India, Nov. 30, 2026 /PRNewswire/ -- The Leela Palaces, Hotels and Resorts, India's..."
+    "summary": "Abu Dhabi Grand Prix brings a week of sport and entertainment to Yas Island ABU DHABI, UAE, Nov. 30, 2026 /PRNewswire/ -- The eyes of the sporting world have turned to the 2026 Formula 1 Etihad Airways Abu Dhabi Grand Prix, and tens of thousands of fans are set to converge on Yas Island..."
   },
   {
-    "title": "Giving Tuesday (2026): What Nonprofit Status Does and Doesn't Guarantee by Better Business Advice",
-    "url": "https://www.prnewswire.com/news-releases/giving-tuesday-2026-what-nonprofit-status-does-and-doesnt-guarantee-by-better-business-advice-302952283.html",
+    "title": "KAILAS 9a Challenge Finals Bring World-Class Climbing to Guangzhou",
+    "url": "https://www.prnewswire.com/news-releases/kailas-9a-challenge-finals-bring-world-class-climbing-to-guangzhou-302952761.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:30:00+00:00",
-    "raw_text": "A new tax break means more people will give this Giving Tuesday. Cases from hospitals, charity bingo, credit counseling, and a gambling addiction charity show why the word \"nonprofit\" is not a guarantee. NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Giving Tuesday arrives December 1, and this...",
+    "published": "2026-11-30T15:31:00+00:00",
+    "raw_text": "CHENGDU, China, Nov. 30, 2026 /PRNewswire/ -- On November 28–29, the 2026 KAILAS 9a Challenge Finals took place at Tianhe Sports Center in Guangzhou, bringing together elite international athletes and talented Chinese climbers for a weekend of high-level competition, interactive...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "A new tax break means more people will give this Giving Tuesday. Cases from hospitals, charity bingo, credit counseling, and a gambling addiction charity show why the word \"nonprofit\" is not a guarantee. NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Giving Tuesday arrives December 1, and this..."
+    "summary": "CHENGDU, China, Nov. 30, 2026 /PRNewswire/ -- On November 28–29, the 2026 KAILAS 9a Challenge Finals took place at Tianhe Sports Center in Guangzhou, bringing together elite international athletes and talented Chinese climbers for a weekend of high-level competition, interactive..."
   },
   {
-    "title": "NACCO INDUSTRIES TO PARTICIPATE IN THE SIDOTI VIRTUAL YEAR-END INVESTOR CONFERENCE",
-    "url": "https://www.prnewswire.com/news-releases/nacco-industries-to-participate-in-the-sidoti-virtual-year-end-investor-conference-302950895.html",
+    "title": "Medical Equipment Maintenance Market worth $112.69 billion by 2031 - Exclusive Report by MarketsandMarkets™",
+    "url": "https://www.prnewswire.com/news-releases/medical-equipment-maintenance-market-worth-112-69-billion-by-2031---exclusive-report-by-marketsandmarkets-302952441.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:30:00+00:00",
-    "raw_text": "CLEVELAND, Nov. 30, 2026 /PRNewswire/ -- NACCO Industries® (NYSE:NC) announced today that the Company will participate in the Sidoti Virtual Year-End Investor Conference to be held on December 9-10, 2026. Company participants will be J.C. Butler, Chief Executive Officer and Elizabeth...",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Medical Equipment Maintenance Market is projected to reach USD 112.69 billion by 2031 from USD 66.88 billion in 2026, at a CAGR of 11.0% during the forecast period. Browse 308 market data Tables and 68...",
     "categories": [
-      "Networks"
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "DELRAY BEACH, Fla., Nov. 30, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Medical Equipment Maintenance Market is projected to reach USD 112.69 billion by 2031 from USD 66.88 billion in 2026, at a CAGR of 11.0% during the forecast period. Browse 308 market data Tables and 68..."
+  },
+  {
+    "title": "CME Group to Launch World's First Basketball Futures on December 15",
+    "url": "https://www.prnewswire.com/news-releases/cme-group-to-launch-worlds-first-basketball-futures-on-december-15-302952538.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "Monthly and Weekly futures contracts benchmarked to official, real-time NBA statistics across all 30 teams CHICAGO, Nov. 30, 2026 /PRNewswire/ -- CME Group, the world's leading derivatives marketplace, today announced it will launch the world's first index-based basketball futures on...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Monthly and Weekly futures contracts benchmarked to official, real-time NBA statistics across all 30 teams CHICAGO, Nov. 30, 2026 /PRNewswire/ -- CME Group, the world's leading derivatives marketplace, today announced it will launch the world's first index-based basketball futures on..."
+  },
+  {
+    "title": "New Research: Americans Increasingly Support Expanding Social Security Benefits as Concerns About Program's Future Grow",
+    "url": "https://www.prnewswire.com/news-releases/new-research-americans-increasingly-support-expanding-social-security-benefits-as-concerns-about-programs-future-grow-302952727.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "National Institute on Retirement Security finds 76% worry about potential benefit cuts, while half of nonretired Americans lack confidence that current benefit levels will be sustained WASHINGTON, Nov. 30, 2026 /PRNewswire/ -- Americans increasingly support expanding Social Security...",
+    "categories": [
+      "Cybersecurity"
     ],
     "matched_keywords": {
-      "Networks": [
-        "lan"
+      "Cybersecurity": [
+        "security",
+        "soc"
       ]
     },
-    "summary": "CLEVELAND, Nov. 30, 2026 /PRNewswire/ -- NACCO Industries® (NYSE:NC) announced today that the Company will participate in the Sidoti Virtual Year-End Investor Conference to be held on December 9-10, 2026. Company participants will be J.C. Butler, Chief Executive Officer and Elizabeth..."
+    "summary": "National Institute on Retirement Security finds 76% worry about potential benefit cuts, while half of nonretired Americans lack confidence that current benefit levels will be sustained WASHINGTON, Nov. 30, 2026 /PRNewswire/ -- Americans increasingly support expanding Social Security..."
   },
   {
-    "title": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups",
-    "url": "https://www.prnewswire.com/news-releases/dots-raises-7m-to-rewrite-the-rules-of-it-logistics-for-fast-growing-startups-302952548.html",
+    "title": "King Risk Partners Appoints Erin Wendell as Chief Financial Officer to Support Continued Growth",
+    "url": "https://www.prnewswire.com/news-releases/king-risk-partners-appoints-erin-wendell-as-chief-financial-officer-to-support-continued-growth-302952758.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:19:00+00:00",
-    "raw_text": "After tackling IT logistics challenges for hundreds of fast-growing companies, Dots will use its $7M in funding to fix the IT asset lifecycle through agentic workflows, from employee onboarding to device recovery. NEWARK, Del., Nov. 30, 2026 /PRNewswire/ -- Dots, a platform that automates...",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "funding",
-        "raises"
-      ]
-    },
-    "summary": "After tackling IT logistics challenges for hundreds of fast-growing companies, Dots will use its $7M in funding to fix the IT asset lifecycle through agentic workflows, from employee onboarding to device recovery. NEWARK, Del., Nov. 30, 2026 /PRNewswire/ -- Dots, a platform that automates..."
-  },
-  {
-    "title": "Solución de Catalyx para la verificación de líneas, basada en IA, validada para entornos regulados GMP",
-    "url": "https://www.prnewswire.com/news-releases/solucion-de-catalyx-para-la-verificacion-de-lineas-basada-en-ia-validada-para-entornos-regulados-gmp-302951854.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:17:00+00:00",
-    "raw_text": "El hito traslada la inspección impulsada por IA de proyectos piloto a producción regulada diaria NEWTOWN, Pa., 30 de noviembre de 2026 /PRNewswire/ -- Catalyx ha anunciado hoy la validación exitosa de su sistema OpenLine LineClearance Assistant™ en un entorno de producción sujeto a...",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "GAINESVILLE, Fla., Nov. 30, 2026 /PRNewswire/ -- King Risk Partners, the 36th largest insurance brokerage in the United States, is pleased to announce the appointment of Erin Wendell as Chief Financial Officer. Wendell brings nearly 20 years of progressive finance leadership experience...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "El hito traslada la inspección impulsada por IA de proyectos piloto a producción regulada diaria NEWTOWN, Pa., 30 de noviembre de 2026 /PRNewswire/ -- Catalyx ha anunciado hoy la validación exitosa de su sistema OpenLine LineClearance Assistant™ en un entorno de producción sujeto a..."
+    "summary": "GAINESVILLE, Fla., Nov. 30, 2026 /PRNewswire/ -- King Risk Partners, the 36th largest insurance brokerage in the United States, is pleased to announce the appointment of Erin Wendell as Chief Financial Officer. Wendell brings nearly 20 years of progressive finance leadership experience..."
   },
   {
-    "title": "Solution de dégagement de lignes basée sur l'IA de Catalyx validée pour les environnements soumis aux BPF",
-    "url": "https://www.prnewswire.com/news-releases/solution-de-degagement-de-lignes-basee-sur-lia-de-catalyx-validee-pour-les-environnements-soumis-aux-bpf-302952070.html",
+    "title": "2027 TSA Canine Calendar unleashed, available for download",
+    "url": "https://www.prnewswire.com/news-releases/2027-tsa-canine-calendar-unleashed-available-for-download-302952757.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:17:00+00:00",
-    "raw_text": "Milestone fait passer l'inspection basée sur l'IA du stade des projets pilotes à celui de la production quotidienne soumise à une réglementation NEWTOWN, Pennsylvanie, 30 novembre 2026 /PRNewswire/ -- Catalyx a annoncé aujourd'hui la validation réussie de son assistant de dégagement de...",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "TSA honors agency's top dogs WASHINGTON, Nov. 30, 2026 /PRNewswire/ -- The Transportation Security Administration (TSA) today continued its annual tradition of honoring the agency's more than 1,000 explosives detection canines working at airports across the United States. TSA unleashed...",
     "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Milestone fait passer l'inspection basée sur l'IA du stade des projets pilotes à celui de la production quotidienne soumise à une réglementation NEWTOWN, Pennsylvanie, 30 novembre 2026 /PRNewswire/ -- Catalyx a annoncé aujourd'hui la validation réussie de son assistant de dégagement de..."
-  },
-  {
-    "title": "Catalyx AI-Powered Line Clearance Solution Validated for GMP-Regulated Environments",
-    "url": "https://www.prnewswire.com/news-releases/catalyx-ai-powered-line-clearance-solution-validated-for-gmp-regulated-environments-302951860.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:17:00+00:00",
-    "raw_text": "Milestone moves AI-powered inspection from pilot projects into everyday regulated production NEWTOWN, Pa., Nov. 30, 2026 /PRNewswire/ -- Catalyx today announced the successful validation of its OpenLine LineClearance Assistant™ in a GMP-regulated production environment. The milestone...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Milestone moves AI-powered inspection from pilot projects into everyday regulated production NEWTOWN, Pa., Nov. 30, 2026 /PRNewswire/ -- Catalyx today announced the successful validation of its OpenLine LineClearance Assistant™ in a GMP-regulated production environment. The milestone..."
-  },
-  {
-    "title": "Catalyx AI-Powered Line Clearance Solution, validiert für GMP-regulierte Umgebungen",
-    "url": "https://www.prnewswire.com/news-releases/catalyx-ai-powered-line-clearance-solution-validiert-fur-gmp-regulierte-umgebungen-302951862.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:17:00+00:00",
-    "raw_text": "Meilenstein: KI-gestützte Inspektion von Pilotprojekten in die alltägliche regulierte Produktion überführen NEWTOWN, Pa., 30. November 2026 /PRNewswire/ -- Catalyx today gab die erfolgreiche Validierung seines OpenLine LineClearance Assistant™ in einer GMP-regulierten Produktionsumgebung...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Meilenstein: KI-gestützte Inspektion von Pilotprojekten in die alltägliche regulierte Produktion überführen NEWTOWN, Pa., 30. November 2026 /PRNewswire/ -- Catalyx today gab die erfolgreiche Validierung seines OpenLine LineClearance Assistant™ in einer GMP-regulierten Produktionsumgebung..."
-  },
-  {
-    "title": "Belt and Road Energy Partnership Cooperation Network Launches Two New Working Groups on Think Tanks and AI + Energy",
-    "url": "https://www.prnewswire.com/news-releases/belt-and-road-energy-partnership-cooperation-network-launches-two-new-working-groups-on-think-tanks-and-ai--energy-302952545.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:17:00+00:00",
-    "raw_text": "BEIJING, Nov. 30, 2026 /PRNewswire/ -- On November 26, 2026, the Think Tanks Working Group and the \"AI + Energy\" Working Group were officially launched under the Belt and Road Energy Partnership (BREP) Cooperation Network. Wang Hongzhi, Administrator of China's National Energy...",
-    "categories": [
-      "Networks",
-      "Industry & Market",
+      "Cybersecurity",
       "GRC"
     ],
     "matched_keywords": {
-      "Networks": [
-        "network",
-        "wan"
+      "Cybersecurity": [
+        "security"
       ],
       "GRC": [
         "nist"
-      ],
-      "Industry & Market": [
-        "partnership",
-        "launches"
       ]
     },
-    "summary": "BEIJING, Nov. 30, 2026 /PRNewswire/ -- On November 26, 2026, the Think Tanks Working Group and the \"AI + Energy\" Working Group were officially launched under the Belt and Road Energy Partnership (BREP) Cooperation Network. Wang Hongzhi, Administrator of China's National Energy..."
+    "summary": "TSA honors agency's top dogs WASHINGTON, Nov. 30, 2026 /PRNewswire/ -- The Transportation Security Administration (TSA) today continued its annual tradition of honoring the agency's more than 1,000 explosives detection canines working at airports across the United States. TSA unleashed..."
   },
   {
-    "title": "Artprice by Artmarket.com: Im historischen KI-Schock skizziert der „Weltbuch\"-Dialog einen humanistischen Dritten Weg und warnt die jungen Generationen",
-    "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-im-historischen-ki-schock-skizziert-der-weltbuch-dialog-einen-humanistischen-dritten-weg-und-warnt-die-jungen-generationen-302952544.html",
+    "title": "Chip Index Jumps 4.7% Heading Into a Busy Stretch of Earnings",
+    "url": "https://www.prnewswire.com/news-releases/chip-index-jumps-4-7-heading-into-a-busy-stretch-of-earnings-302952754.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:15:00+00:00",
-    "raw_text": "SAINT-ROMAIN-AU-MONT-D'OR, Frankreich und NEW YORK, 30. November 2026 /PRNewswire/ -- Angesichts des größten durch die KI ausgelösten anthropologischen Schocks der Menschheitsgeschichte entwirft das „Weltbuch\" (Dialog zwischen einem Denker und der KI) einen humanistischen Dritten Weg und...",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "nist"
-      ]
-    },
-    "summary": "SAINT-ROMAIN-AU-MONT-D'OR, Frankreich und NEW YORK, 30. November 2026 /PRNewswire/ -- Angesichts des größten durch die KI ausgelösten anthropologischen Schocks der Menschheitsgeschichte entwirft das „Weltbuch\" (Dialog zwischen einem Denker und der KI) einen humanistischen Dritten Weg und..."
-  },
-  {
-    "title": "WuXi AppTec Begins Operations at Its Largest U.S. Pharmaceutical Manufacturing Facility in Delaware",
-    "url": "https://www.prnewswire.com/news-releases/wuxi-apptec-begins-operations-at-its-largest-us-pharmaceutical-manufacturing-facility-in-delaware-302952542.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:15:00+00:00",
-    "raw_text": "MIDDLETOWN, Del., Nov. 30, 2026 /PRNewswire/ -- WuXi AppTec, a leading global pharmaceutical CRDMO (Contract Research, Development, and Manufacturing Organization), today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware....",
+    "published": "2026-11-30T15:29:00+00:00",
+    "raw_text": "Chip Stocks News Commentary SAN JOSE, Calif., Nov. 30, 2026 /PRNewswire/ -- Chipmakers closed out November on a high note. The PHLX Semiconductor Index gained 411.84 points, or 4.69%, on Friday to finish at 9,186.71, and the sector now heads into a run of earnings reports and investor...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "MIDDLETOWN, Del., Nov. 30, 2026 /PRNewswire/ -- WuXi AppTec, a leading global pharmaceutical CRDMO (Contract Research, Development, and Manufacturing Organization), today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware...."
+    "summary": "Chip Stocks News Commentary SAN JOSE, Calif., Nov. 30, 2026 /PRNewswire/ -- Chipmakers closed out November on a high note. The PHLX Semiconductor Index gained 411.84 points, or 4.69%, on Friday to finish at 9,186.71, and the sector now heads into a run of earnings reports and investor..."
   },
   {
-    "title": "Xryma Plc Nominates Natasa Pilides as Independent Non-Executive Director",
-    "url": "https://www.prnewswire.com/news-releases/xryma-plc-nominates-natasa-pilides-as-independent-non-executive-director-302952541.html",
+    "title": "HelloNation Explains Truck Accident Claims With Multiple Insurance Companies Featuring Personal Injury Expert Missy Wigginton",
+    "url": "https://www.prnewswire.com/news-releases/hellonation-explains-truck-accident-claims-with-multiple-insurance-companies-featuring-personal-injury-expert-missy-wigginton-302947116.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:10:00+00:00",
-    "raw_text": "Former Minister of Energy, Commerce and Industry of the Republic of Cyprus to join the Board, subject to non-objection from the Central Bank of Cyprus NICOSIA, Cyprus, Nov. 30, 2026 /PRNewswire/ -- Xryma Plc (\"Xryma\", \"Company\"), a regulated banktech group providing cross-border open...",
+    "published": "2026-11-30T15:28:00+00:00",
+    "raw_text": "The article outlines how liability, coverage, and disputes shape compensation when several insurers are involved in a truck accident case. HUNTSVILLE, Ala., Nov. 30, 2026 /PRNewswire/ -- What happens when multiple insurance companies are involved in a truck accident claim? HelloNation has...",
     "categories": [
-      "GRC"
+      "Uncategorised"
     ],
-    "matched_keywords": {
-      "GRC": [
-        "nist"
-      ]
-    },
-    "summary": "Former Minister of Energy, Commerce and Industry of the Republic of Cyprus to join the Board, subject to non-objection from the Central Bank of Cyprus NICOSIA, Cyprus, Nov. 30, 2026 /PRNewswire/ -- Xryma Plc (\"Xryma\", \"Company\"), a regulated banktech group providing cross-border open..."
+    "matched_keywords": {},
+    "summary": "The article outlines how liability, coverage, and disputes shape compensation when several insurers are involved in a truck accident case. HUNTSVILLE, Ala., Nov. 30, 2026 /PRNewswire/ -- What happens when multiple insurance companies are involved in a truck accident claim? HelloNation has..."
   },
   {
-    "title": "/C O R R E C T I O N - Hoymiles Power Electronics Inc./",
-    "url": "https://www.prnewswire.com/news-releases/hoymiles-launches-hoyultra-522a-4-hour-ci-energy-storage-system-to-streamline-project-deployment-302952333.html",
+    "title": "Insurance Expert Jose Gomez of Chicago Shares How to Choose a Trusted Insurance Agent in New HelloNation Feature",
+    "url": "https://www.prnewswire.com/news-releases/insurance-expert-jose-gomez-of-chicago-shares-how-to-choose-a-trusted-insurance-agent-in-new-hellonation-feature-302946511.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-11-30T11:09:00+00:00",
-    "raw_text": "In the news release, Hoymiles Launches HoyUltra 522A 4-Hour C&I Energy Storage System to Streamline Project Deployment, issued 30-Nov-2026 by Hoymiles Power Electronics Inc. over PR Newswire, we are advised by the company that the image accompanying the release was incorrect. The complete...",
+    "published": "2026-11-30T15:27:00+00:00",
+    "raw_text": "CHICAGO, Nov. 30, 2026 /PRNewswire/ -- How do you choose an insurance agent who truly understands your needs? A HelloNation article explores that question and offers practical advice for choosing the right professional to guide you through complex insurance decisions. The article focuses...",
     "categories": [
-      "Industry & Market"
+      "Uncategorised"
     ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "launches"
-      ]
-    },
-    "summary": "In the news release, Hoymiles Launches HoyUltra 522A 4-Hour C&I Energy Storage System to Streamline Project Deployment, issued 30-Nov-2026 by Hoymiles Power Electronics Inc. over PR Newswire, we are advised by the company that the image accompanying the release was incorrect. The complete..."
+    "matched_keywords": {},
+    "summary": "CHICAGO, Nov. 30, 2026 /PRNewswire/ -- How do you choose an insurance agent who truly understands your needs? A HelloNation article explores that question and offers practical advice for choosing the right professional to guide you through complex insurance decisions. The article focuses..."
   },
   {
     "title": "RansomwareHelp co-founder charged with wire fraud by US authorities - TechGig",
@@ -1304,24 +1834,6 @@
     "summary": "RansomwareHelp co-founder charged with wire fraud by US authorities TechGig"
   },
   {
-    "title": "Timeline of Major 2026 Cyberattacks As Threats Surge - Newsweek",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRE5rRHdYZHV4MlV6a1pNUDVOQnlDaUJpa2JaRUtwSkRROGVIT1I5bFBDbzNzbnM4eUtNZGc3bS10ejM5TGQ0SkkteFBDbUR2a2gxQUJpTWlRd0x6X3YwMFBEZUh3MlJlT1B6RHVRRjU4WjJLVXZsemhlLVJVZWI5Mmtrdw?oc=5",
-    "source": "Google News: Cybersecurity",
-    "published": "2026-11-28T15:55:00+00:00",
-    "raw_text": "Timeline of Major 2026 Cyberattacks As Threats Surge Newsweek",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "cyberattack",
-        "threat",
-        "cyber"
-      ]
-    },
-    "summary": "Timeline of Major 2026 Cyberattacks As Threats Surge Newsweek"
-  },
-  {
     "title": "AI helps security engineer exploit Java vulnerability in days - TechGig",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzZTeGlIUEFRRG15aDhDTFFWOEx2cjdlYVl1RDA1SUMtaUs2YVRCU1pyaWF6TktfM2F0bHduOXZFUS1RN2o3THl2YXRCaHliWUZRT3VYMXNMVzd2VTJHYm9TdjR6dXpTa0tJaU50WW5zQXAyYjRwclg5d1dfZ0lsa3MweUE1bjg3XzhFeXlmVXRGUWJDNjY1UkdLeTAyeE9JM2o5SFZzaV9fTzZ4cC1n?oc=5",
     "source": "Google News: Cybersecurity",
@@ -1338,6 +1850,76 @@
       ]
     },
     "summary": "AI helps security engineer exploit Java vulnerability in days TechGig"
+  },
+  {
+    "title": "Cybersecurity M&A Roundup: CrowdStrike’s Record-Breaking Zscaler Acqui - Infosecurity Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazA0X3RsVEdYY1dKLWdHcUZvVllRa0J6aG5NWmdBV0RJZEYzb01xb3ZLVkg2Z3NKZ2MwUzJIVm5JQjMtb2dtQU1SWjVhXzloN0ZEd29UX1hDV1hIdlRVOVZzUDN6YmNiUWcwN29DbnRLN2lSWENtbHlyMTBWWW5XOW5UalAyVTlZOVE?oc=5",
+    "source": "Google News: Vendor Press Releases",
+    "published": "2026-11-30T12:00:00+00:00",
+    "raw_text": "Cybersecurity M&A Roundup: CrowdStrike’s Record-Breaking Zscaler Acqui Infosecurity Magazine",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security",
+        "cyber"
+      ]
+    },
+    "summary": "Cybersecurity M&A Roundup: CrowdStrike’s Record-Breaking Zscaler Acqui Infosecurity Magazine"
+  },
+  {
+    "title": "The Future of Work Is Flat, According to ServiceNow’s CEO - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcG9oWTBjVlNhNDJybTl2aDBuNTBELS1vTXNpc1dLN25XdGtGdTdGQUJpRTdXYUwtY1FabTYyWnJ3enQ4ejhKZ0kweXd2dkF0MXhOLXhUZjlscXVnLWZ4UUZyXy1LOUF6aU01M3RrLTlUZ002RVZjdGx1R3lnOU00VS1EVGFydmxqV3Bpd1VpWmk4MW5MV1E5LQ?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-30T10:55:00+00:00",
+    "raw_text": "The Future of Work Is Flat, According to ServiceNow’s CEO WSJ",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "The Future of Work Is Flat, According to ServiceNow’s CEO WSJ"
+  },
+  {
+    "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience - HR Dive",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVFjaUhJMElNLUtZZy10MnpmTU93UTcyaU1nTGIza0FsNkw4b2JFUER3RlFETm9iNllwV1lORFFoTmFmS1M0T1ktLVUweVFPaGQ2enFqU2FsZnRiRW5jVFBNeFhQekVRLVRwRE0tSm1qN3FBdVN3aUNXMVdDRElBT3g2NHlKeFYtZ3VKUk44SUdSMi1Hai04SGFoUld0YzJlS1JocVplTjBsWjF0eVA0?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-30T14:34:10+00:00",
+    "raw_text": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience HR Dive",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "employee experience"
+      ]
+    },
+    "summary": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience HR Dive"
+  },
+  {
+    "title": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot - theoptimist.news",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2t4czhydzJlem9ZT1RhVURfWk5fT3RTN1gxOWY0RWtjUE1RRE5zeTlvWC14VEJBaVBnU2M5UXotZVEyWGxKODFpQ21CUXJsUnJBdnBaajVhamFFS3cyMjJYZVlqU1Joa043MXlHTktMTzExY19LcGdDb01haVE0cU1B?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-30T14:59:05+00:00",
+    "raw_text": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot theoptimist.news",
+    "categories": [
+      "Digital Workplace",
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Digital Workplace": [
+        "microsoft 365",
+        "microsoft 365 copilot"
+      ]
+    },
+    "summary": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot theoptimist.news"
   },
   {
     "title": "Reimagining the Future of Work: Why AI Is Driving the Rise of the Fractional Organisation - www.entrepreneur.com",
@@ -1370,6 +1952,22 @@
       ]
     },
     "summary": "Rechargeable Desk Lamp Market To 2035: Hybrid Work Fuels Forward Growth - News and Statistics IndexBox"
+  },
+  {
+    "title": "GNTALKS: Matthew Whitehouse discusses financial resilience, future of work in UAE - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1padzI5ZlM2WVVPOGxORHBseUpsUW5CZ1VjSGNUbFR5RnRDY1VkWDJ1YnE4MExONzJ0V3RibUpobmdqY3BjTEMyeUkwSHh2dklmWDBnVGRCQ3FxakV6UFowbnhUNC1wcVVmYVV1SlNQRmVwYW8xT2VBdjlOQXZ3cFhKYmJsUUU1eko5YmQ0QUtobTNfcXZuYk5xOEJVRk5ZNnVCWjRjVm5tb1VtemNzSGd2UTJ2WFpwbFpOS0130gHOAUFVX3lxTE5lWUp4aGNzZVBKYzFQcW5KeGxDdmRTdnE4ZmhuMTZtR2JZTGszU3dueUdCd3lGMV8tT25JY0llWEl2OUNfaThWWFpRWVBDdWlMdHJrY3lVNThRa1N4QjJFTnRnNjlKMFk2VFhPbkdzaDg4UEliTHNqeDJSb3dQckMyU1FFQVdGRmR6eVRoclZvRlFqd3BsNS1SbDlwV2otNVB2U3hHSFZNVVpWOEl2NlRNRGdXUjFYU2llVmtaOEtwY2twd2ROTXRleERrd013?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-11-30T15:30:00+00:00",
+    "raw_text": "GNTALKS: Matthew Whitehouse discusses financial resilience, future of work in UAE Gulf News",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "GNTALKS: Matthew Whitehouse discusses financial resilience, future of work in UAE Gulf News"
   },
   {
     "title": "Laptop Stand Set Market To 2035: Hybrid Work Ergonomics Fuel Forward Growth - News and Statistics - IndexBox",
@@ -1509,8 +2107,24 @@
     "summary": "If you bought an AI PC a couple of years ago, Dell now admits it \"maybe was a little premature,\" and says it's \"more real than ever\" now Windows Latest"
   },
   {
+    "title": "Can HP Inc. (NYSE:HPQ) Build Momentum With Rising AI PC Demand? - Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFNiU3E5ZjJqdU9wS1o1R3g5NWFZdDRpVXhWN2NfbXFVMGJ4MTZuZENVZXoyaVp4NXZuOTAybko1Z2YxdmxhX2VtRXUxYkJTUXZjQURMcVVqcUw5NE4zaU81U3BCX1VZZml0aFpYRWFsbklZYlQwblJhRW90UVZsWUhKQm1kNTlQSk51VTg0Wm9DMzJ0aFU3NmVFTWZYVkVnRHlhX0lGRQ?oc=5",
+    "source": "Google News: End User Computing",
+    "published": "2026-11-30T14:21:00+00:00",
+    "raw_text": "Can HP Inc. (NYSE:HPQ) Build Momentum With Rising AI PC Demand? Kalkine Media",
+    "categories": [
+      "End User Computing"
+    ],
+    "matched_keywords": {
+      "End User Computing": [
+        "ai pc"
+      ]
+    },
+    "summary": "Can HP Inc. (NYSE:HPQ) Build Momentum With Rising AI PC Demand? Kalkine Media"
+  },
+  {
     "title": "Should AI PC Growth Require Action From HP (HPQ) Investors? - Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDBwcnRVb1hCb212OVFBRUo1SG1NYUxOZ1dOc0M5NWtIaHhnX0UzMjBEd0JudmF2VHBHREdWdXdGck0wMWRPd0RCWVNWTVc2aTVTMm81R3J1azFQQldRMzBkR0lNYmlydXNjbi1DQngwYm5YWS1aVWs2X0lFdFRyZGU3YUpnaTFzWTNHREhub05JVnRqZ05qbGJNY1Z0UkFSVUdDckRvemQ3SGhncjBGM0U5ZjPSAbQBQVVfeXFMTUwwcHJ0VW9YQm9tdjlRQUVKNUhtTWFMTmdXTnNDOTVrSGh4Z19FMzIwRHdCbnZhdlRwR0RHVnV3RnJNMDFkT3dEQllTVk1XNmk1UzJvNUdydWsxUEJXUTMwZEdJTWJpcnVzY24tQ0J4MGJuWFktWlVrNl9JRXRUcmRlN2FKZ2kxc1kzR0RIbm9OSVZ0amdOamxiTWNWdFJBUlVHQ3JEb3pkN0hoZ3IwRjNFOWYz?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDJPZVg3cTY4TkZrOUxqeVczQ0lwdXUtWlJoMzZVd1lNQWxab2NuSjRLOVpDTUtzckhHVWk5dlZaUEhVR2p6UmFFTVRmVEppSEgxQ0Q1ZWZFZUNtcUhNRU44Y2twTHFoWHhiZWRJMHhJRkpQdUFobXVjbkJWV3prcS05aEpYZnNpazV4RGxpdjYtTm42QzBRTDlnS2V1RlpoMnJzLWcwM042NVYwQUxZ0gG0AUFVX3lxTE1MMHBydFVvWEJvbXY5UUFFSjVIbU1hTE5nV05zQzk1a0hoeGdfRTMyMER3Qm52YXZUcEdER1Z1d0ZyTTAxZE93REJZU1ZNVzZpNVMybzVHcnVrMVBCV1EzMGRHSU1iaXJ1c2NuLUNCeDBiblhZLVpVazZfSUV0VHJkZTdhSmdpMXNZM0dESG5vTklWdGpnTmpsYk1jVnRSQVJVR0NyRG96ZDdIaGdyMEYzRTlmMw?oc=5",
     "source": "Google News: End User Computing",
     "published": "2026-11-29T14:09:05+00:00",
     "raw_text": "Should AI PC Growth Require Action From HP (HPQ) Investors? Simply Wall St",
@@ -1557,6 +2171,22 @@
     "summary": "VDI analyses February test for Cling HVAC systems Australasian Bus and Coach"
   },
   {
+    "title": "What is conversational AI? A 2026 CX guide - Zoom",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PX0d1TWhiMVNpaUtRNHFIVGhWQ2gxdURmVjI4Z1NFdHY0UmgzS0VURGZMeWlabFU5Q3pwUXU0VThjN0g0RUxERUtVeU1keFVzWHlkV2dhQkZrQlVfb1RKdlloY0kzUQ?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T14:45:00+00:00",
+    "raw_text": "What is conversational AI? A 2026 CX guide Zoom",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "conversational ai"
+      ]
+    },
+    "summary": "What is conversational AI? A 2026 CX guide Zoom"
+  },
+  {
     "title": "Conversational AI’s infrastructure gap: How to keep AI agents in front of customers - CIO Dive",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFplWVp1LWNBeGdtbV82bnRBX1hMYVFlbTkzT2lROVF3X1Z2LS14QXVEUUV5a2JuS1JPQVppN1NiWFhKaVFNeVAtYWhRRVVqSUdlTEhLclZseFd1MFJZeHdXRlh5MjVVWU1TMUFyNXlFZnlnUXMzaURHQ2ZoVEZONHNKS09nSlFlMnpfaF9LVVY0YWdkRXN1VWJjdlp1UXdqTVlZaDJGQkRJckJmdmwyMg?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -1571,6 +2201,78 @@
       ]
     },
     "summary": "Conversational AI’s infrastructure gap: How to keep AI agents in front of customers CIO Dive"
+  },
+  {
+    "title": "How AI Is Changing Contact Center Quality - CX Today",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sLWJxdnkwTjFfRnVIQVRCUUtsYS1BZjE5TjZrUlY3SEJ1Zlg1Q3QtREhJZE0tMVhoNVoyUVFheldUOG1BS21nOGZpbV9XU1pBLWEwVUg3c1ZOM21XVV91UGhNRDE2WXZia0s0dmN1a0NuanhoVTdleA?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T13:35:07+00:00",
+    "raw_text": "How AI Is Changing Contact Center Quality CX Today",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "contact center"
+      ]
+    },
+    "summary": "How AI Is Changing Contact Center Quality CX Today"
+  },
+  {
+    "title": "Walmart prioritizes delivery speed and low prices, while Target focuses on merchandise mix and customer experience - Retail Brew",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeTRJX3FKaUlRWVBLVHRtcHNWcnV5bC1DSFA0M25HcEFSWHpGOEZqcnFnS0doeDhOc1VpQnZPcVFKNW1rTUJobm9RSVkyWV9MSkVrMFVLdExrejJ6THAyRlBWTnEzc0xOYnlfVFQ3bkJLNXBZLXVZdkFqRE5hMnhaYlIxTUxMZXgyMWMyS1FhWGpRUlYzb1B0SnZ3cDREdDlwRnFYZjFZaUpNR2Y0QW5DNTdwY2xKT2lHSS1qZWxubFJJa0NhUjVlZHZ1T1RFVDlsLS1lWkoyS1lwRG9iVXJDTTBB?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T14:45:01+00:00",
+    "raw_text": "Walmart prioritizes delivery speed and low prices, while Target focuses on merchandise mix and customer experience Retail Brew",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Walmart prioritizes delivery speed and low prices, while Target focuses on merchandise mix and customer experience Retail Brew"
+  },
+  {
+    "title": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad - FinancialContent",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDN2aHJOOVJYbFFsNWROY003SnVQaWhGeS1zRE96aFlVUV80anFIak9vYUhMdXlyeWpwR3FMMEtjRkdWWWJ5Z0ZTU2FjRDBkOE9zSXhRQ0k0akR4ZWs4LU9JMzl0c3QyejZBOG1JZGdLQkJQb2lGM2xKbVpxaFNJTHFnbmJnZVpGdEtaS3VRQzd3ZUZESmdhZmp6NlItLTlfck5TajdFRTRTMEEyaG1iNHlCQldTQzJZeExreVlWWXlLMW9EeVJyV3loOUJ0dUF3THJ2anJzb3lQWFE?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T13:02:00+00:00",
+    "raw_text": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad FinancialContent",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "expands"
+      ],
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad FinancialContent"
+  },
+  {
+    "title": "The hidden vigilance tax of AI in customer experience - TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmNZdURBdTRtbFlLQnQxMS1XN2lXSG8xcmoxOGU2MFo2S0hFN0JaeExnN25mcG11YW1uVjFvZ1JkVFhCazdwaGZqNXdJSzFRWWowUWlTZ3BZeUp2Y1drcHdwN3dlVk9ab3A3TTI0M0xpdF9XRWNzWm5NUVluRktnb0xEQWhfZVhtdHZz?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T15:29:15+00:00",
+    "raw_text": "The hidden vigilance tax of AI in customer experience TechRadar",
+    "categories": [
+      "Networks",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "The hidden vigilance tax of AI in customer experience TechRadar"
   },
   {
     "title": "Indiana students tapping vending machine as business project - Retail Customer Experience",
@@ -1589,24 +2291,8 @@
     "summary": "Indiana students tapping vending machine as business project Retail Customer Experience"
   },
   {
-    "title": "Agentic AI Enters the Contact Center Operating Layer - CX Today",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0bTNaY2hxY2xvV2c5U1BTVlhjTHY5OUdYSEYyYzl4by1Cc1JTOHpzcXRoVFNxZnhWYUh5SkJUaUhaaDFTLVMxRXhURW5xYml0d2tUVGNpYU8zWnVrSmR2QndXbGs0VHhBdW1adEZhUHdLZW1EN0lsVkU2WjE?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-11-29T09:02:50+00:00",
-    "raw_text": "Agentic AI Enters the Contact Center Operating Layer CX Today",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "contact center"
-      ]
-    },
-    "summary": "Agentic AI Enters the Contact Center Operating Layer CX Today"
-  },
-  {
     "title": "Horton Park engages sports neuroscientist to enhance customer experience - Golf Business News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYU9wbUg2Q2ZQNHVueTd2MktmUkVpSEFwQmF2Y0FtczBMcVB4UEJlejZDVFA0blZKZ2pkUVdJajVPZkg3SnNrRm16V1VmRjIybzczanZzeDRpRU1kZjhFcmt2TktWdVJQem9LT2FST0xiVG5ScUNUUGFtazdocjJqQVc5SUxSMVBSQ2VyeHFpTnM5cG5OV2xxS3RIdGJIN0VOc2QxMTRmLU9EYnhXMnprRTkwYVhkeEp3XzBldzhoR3lwMGc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODBpSFpOT0Z3TlJnSldIckh6VkFHRUJKZFI1UGhTLXhFSENtTE1YdnlsTmRMMUxjUEZ3Y2VlWEZvdVB5QUZGd0IzWWRISlQ0NHI1UkZNblJLQ1dPdmJ1R1gxMzVyLVVtcVNYTDFINFhHYXFpR0ptYjZLVm5tMlpMa1FQd280TWhLTHRUNjgwcTFmN3F2dEN0NXJ0WDMyb2NBWkFiUzJUUm93UERyZ2kyRUI0YXdaRFZtbVc1b00tRGw1OHBKNThSNg?oc=5",
     "source": "Google News: Digital Customer Experience",
     "published": "2026-11-30T11:41:39+00:00",
     "raw_text": "Horton Park engages sports neuroscientist to enhance customer experience Golf Business News",
@@ -1631,6 +2317,22 @@
     ],
     "matched_keywords": {},
     "summary": "From AI Conversations to Intelligent Action: NiCE World 2026 Charts the Future of CX ET CIO"
+  },
+  {
+    "title": "Finavia is developing the customer experience at Kittilä Airport – A new lounge to open for the winter season - Airport Suppliers",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdElSVFd0V1dFYml6STNYeUNveEY2TXZ5Z2QtOEw1blNlcmFNQVpoY1pNMGxyRDVONzRHZ1VlSG5ucmZBQktXekRuZEtaRTNqZlNVbWFobG1seF9HTUlacVFQQUhoclNBZTNxTDZuenFacUxCRzZLU0NLVnJsU2xkRTZQWm13WWdyUXMtOTJ0c3VtRHZBNk9ZOVBuZHFra2dqZERFNjIwUDdzRU85OXE3dlNEakdLRW5XaWczLXRxeHNtMEtUbFAxYmxJc1k3WndXSEZzMlhRdS1NUQ?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T12:54:41+00:00",
+    "raw_text": "Finavia is developing the customer experience at Kittilä Airport – A new lounge to open for the winter season Airport Suppliers",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Finavia is developing the customer experience at Kittilä Airport – A new lounge to open for the winter season Airport Suppliers"
   },
   {
     "title": "GEO cannot repair a customer experience problem; it can help reveal that the problem is visible: Kartik Sharma, RankinLLM - MediaNews4U",
@@ -1673,6 +2375,22 @@
     "summary": "Wilson & Bradley modernises customer experience with SAP Commerce Cloud iTWire"
   },
   {
+    "title": "Travel platforms need better integration to improve customer experience - Indian Television Dot Com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdCeTR0M1d1YVFwd2c5MVAyODhxVWVpTEtVd3NqQklvR1p3dWo2T3JkeTMwVjlsdXVZSXJnTUhtbzFXR0oxMXI3dlQ3OGFvLWhraG9vZUFkTHdNejJvQVN4R0FSWlZpdUdHXzZFVnUtWW9jQjBGYWpPLTktSk40QXJfUXB4bkdxYmQ3ZTdZVzQyNktHUlhQUzlTaWZZZlQ4WWkxYjhUOGY?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T12:38:06+00:00",
+    "raw_text": "Travel platforms need better integration to improve customer experience Indian Television Dot Com",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Travel platforms need better integration to improve customer experience Indian Television Dot Com"
+  },
+  {
     "title": "Philadelphia airport swaps out entry kiosks with facial recognition - Retail Customer Experience",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZmNlV3VlQ3g1RkQwVHhyNjQyeGtWc2pHdV9velNKcTc3R19qVFNkTDVsOG9RM0FzcnMyNllhM1R3Mk85dmhlRmJNdUNlUHBLRFFCZEY1R3BpWFNfOERnamVBaWNoQXBDSFM1d1ZheEUwLU0ybV9wbkRXU2piQjRYRFZ1OTJhMUNVeHdlMXNyVEVnSy1pTk1lTVRaZlI4ZlZ1MmU4TVVRdWJwemFDY1BPZGVHR0E?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -1687,6 +2405,22 @@
       ]
     },
     "summary": "Philadelphia airport swaps out entry kiosks with facial recognition Retail Customer Experience"
+  },
+  {
+    "title": "Agentic AI Enters the Contact Center Operating Layer - CX Today",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0bTNaY2hxY2xvV2c5U1BTVlhjTHY5OUdYSEYyYzl4by1Cc1JTOHpzcXRoVFNxZnhWYUh5SkJUaUhaaDFTLVMxRXhURW5xYml0d2tUVGNpYU8zWnVrSmR2QndXbGs0VHhBdW1adEZhUHdLZW1EN0lsVkU2WjE?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-29T09:02:50+00:00",
+    "raw_text": "Agentic AI Enters the Contact Center Operating Layer CX Today",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "contact center"
+      ]
+    },
+    "summary": "Agentic AI Enters the Contact Center Operating Layer CX Today"
   },
   {
     "title": "83% of travel leaders prioritise customer experience, but only 36% feel tech-ready: Report - MediaNews4U",
@@ -1717,22 +2451,20 @@
     "summary": "The shift to predictive CX: How AI is changing enterprise operations ET CIO"
   },
   {
-    "title": "Scaling Omnichannel Customer Support for Cross-Border E-Commerce Platforms - iTWire",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUh0N09rOEVRUU5pTFlYSFU3MEQ2UlJvOXJtU0FQcGR6Mm1taUNVRDFMSHlvNXgzMWtlTExINTJpeVkwVDVsZzNaZjVRTHpJanBTOHk4V0ZlX09mRVNJd1pJRHo5ZTJMQ0RtLXc5TFRjaDAxZTZaY0t1RThYdDRoRVdjQmtSZXI0cEFmeTdnTjluVGxha2h4a2hHNXJHWHNweFE3dHZjUkZtRzNTY0Zial9VWC1IZmd5WkFoa05aVQ?oc=5",
+    "title": "Intouch Insight Ltd. (TSXV:INX) Slides as Market Focus Turns to Customer Experience Measurement And Analytics - kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaFl5VXR6V3otNThoM3VSbkxqdzlOTlAxRHljQkNKeWNRelhfajRGSE9LWEFvb05LcE9MS2NWWFlKTE1Bay1pX2VrWmYyb0poUFZlY3VqX1lHNHFfNG50S05VYWFVSHVWWHROTFY2eEx1eWNkZXhwbktabmc2ZkNVelZpUF8zSGtIM2hseDZhV0RuX3ozWWhGdWdnZlJUMmxGVWROUFA5ZllTWDRyYk1UOFFIRDNtUW96LXhpUEFrT2VGT1FlTjRhNUJxaHNIZ1lZb1hGOWQ3MA?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-11-29T05:03:54+00:00",
-    "raw_text": "Scaling Omnichannel Customer Support for Cross-Border E-Commerce Platforms iTWire",
+    "published": "2026-11-30T12:28:00+00:00",
+    "raw_text": "Intouch Insight Ltd. (TSXV:INX) Slides as Market Focus Turns to Customer Experience Measurement And Analytics kalkine.ca",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "customer support",
-        "omnichannel",
-        "e-commerce"
+        "customer experience"
       ]
     },
-    "summary": "Scaling Omnichannel Customer Support for Cross-Border E-Commerce Platforms iTWire"
+    "summary": "Intouch Insight Ltd. (TSXV:INX) Slides as Market Focus Turns to Customer Experience Measurement And Analytics kalkine.ca"
   },
   {
     "title": "Adobe Brings Customer Experience AI Into Microsoft Copilot - Small Business Trends",
@@ -1749,5 +2481,101 @@
       ]
     },
     "summary": "Adobe Brings Customer Experience AI Into Microsoft Copilot Small Business Trends"
+  },
+  {
+    "title": "Kapiva Expands Omnichannel Presence, Targets Rs 1,000 Cr Revenue - Indian Retailer",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXJ4SjcxM05FQjNDYmtDSXpHa0RnLU04Ri1VX0l4T3lFY0V3MmpweTZvT0FyaWgtekk3c0VvcHN2eW1faVV6WXRkWEp4T2dWa0JmaVZNVE12OEFPLURZZmNLZERFR2VIMzB4ZThuRlpWY2dVcWRKQTE2VmYwTWxldUh6dXU1RUhCZ2VhN1dpVGxNYWt2LUlvbWhoQy1fenM?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T12:33:09+00:00",
+    "raw_text": "Kapiva Expands Omnichannel Presence, Targets Rs 1,000 Cr Revenue Indian Retailer",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "expands"
+      ],
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "Kapiva Expands Omnichannel Presence, Targets Rs 1,000 Cr Revenue Indian Retailer"
+  },
+  {
+    "title": "Air New Zealand takes customer experience to new heights with Starlink Wi-Fi, new cabins and more choice - The National Tribune",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQUt5SXpHQkU4cXRkaFdUQWdfTTkyUlNvQ0VONkw5ZU1ZRk5kUUE1czlEN19TUHdqa2RhdExFSEJENGhFcjRyb2ZQZzdCWnUtYjRkeFFsM3FzcUk3SEg0cVg3MWN4dUZ1ck9RUWpoWkMwM0VXUTFCX3RfYUlXNlZjbWItalBYdHlVZnY4eHZYT1JkMlA4Y09ack1WbmJhdHE5SU5KSWJWcm1BbV9hMDJVMkR2OV9XX2ZkeFN2UUttdzRXSUx6TXhWbnpzQUEzQnRoYXJR?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-29T16:53:26+00:00",
+    "raw_text": "Air New Zealand takes customer experience to new heights with Starlink Wi-Fi, new cabins and more choice The National Tribune",
+    "categories": [
+      "Networks",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Air New Zealand takes customer experience to new heights with Starlink Wi-Fi, new cabins and more choice The National Tribune"
+  },
+  {
+    "title": "Kapiva Targets ₹1,000 Crore Revenue as Ayurveda Brand Scales Omnichannel Distribution - D2c Insider Pulse",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVRDRDlFcnJ1ZDlNaFhTeVg2cm4zR1E4MUVtQzBDaDcybVZrdHRHMVRnRjZuWHpjMFFxSENfVlJVVzN5ZWluV2k5SmktcHZYcUwzc3RCSktrdGFnZlhhVTU0cll2MUEtWW16Z25SOEluWFVRNTI1LWMzM01STi1ENU52UEpVLWt5RzRVT1ZuUmpfSEV6amFBUGZfeEhEVXVRS2V4S3lBQ2tRMUVONnVxY1J2ZnA0THVqUDE5ZUdCUQ?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T09:23:50+00:00",
+    "raw_text": "Kapiva Targets ₹1,000 Crore Revenue as Ayurveda Brand Scales Omnichannel Distribution D2c Insider Pulse",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "Kapiva Targets ₹1,000 Crore Revenue as Ayurveda Brand Scales Omnichannel Distribution D2c Insider Pulse"
+  },
+  {
+    "title": "Keyloop agrees to acquire AI customer experience provider StackCX - NationalWorld",
+    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOcTNVMGNmX0JaTkdwWU1BeThieENIWDFpVFNMM01RRFpOdnNIcHpZUjJIOGx1TXlCTVZCRTBlOGZQUUN4OER0VklCcklKSm9FdjNNNFlWRVlYdnZNbkMtWS1xeEhhS0k4VF9KaHQ2V2p0YzV0ZFNpYjFOQnB3aXNnVVJ0bHUzZ1pOMGlhM3JfaUJmMXBwNmpiaXhjWERqeU1fOWN3TDd4RnFTdUszVkdyaGhESE9vSVVlRHQzb2tmSTlwRGJyTVJLVTBDN25TelR5TWJ3OUtMMXdCWGZDbjhyVnpsN3pOTTlVb0ZuaGI4dlduOGZVZV91RUZFRUdQSDZiUjBtTzZ4VldVLW1VcS05Z2cybW1tYTl1QUxKaWNwS01hal9tZC1oYktYM0VCOS1qY3c?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T11:17:00+00:00",
+    "raw_text": "Keyloop agrees to acquire AI customer experience provider StackCX NationalWorld",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "ey"
+      ],
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Keyloop agrees to acquire AI customer experience provider StackCX NationalWorld"
+  },
+  {
+    "title": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad - openPR.com",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWpoQ0RTZ1F0UHdib2V4S0t6MXJwam9FZUVVdndqSS13LXN4VEtDbXBCYVhCQ2MtZTh4Vy15QmhwMjFYUjVCOFY2a1FSdENOb3dxV3ZFZmlmeE51eGJkRDRPa0g5cDRpVGFSUEpsVkhMTFhmZmZVOEVsS1gyUVdJSnNzT0F4TFI4V19lNXFBTWpIUVNPSWZ3?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-11-30T14:22:04+00:00",
+    "raw_text": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad openPR.com",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "expands"
+      ],
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "Lucira Expands Its Omnichannel Presence with First Store in Hyderabad openPR.com"
   }
 ]
