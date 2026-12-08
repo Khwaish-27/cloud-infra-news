@@ -294,6 +294,28 @@
     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,"
   },
   {
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-08T15:01:11+00:00",
+    "raw_text": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "zero-day",
+        "exploit"
+      ],
+      "Industry & Market": [
+        "service provider",
+        "vendor"
+      ]
+    },
+    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]"
+  },
+  {
     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
     "source": "BleepingComputer",
@@ -557,21 +579,40 @@
     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]"
   },
   {
-    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-07T08:30:41+00:00",
-    "raw_text": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "title": "Legion Security extends AI automation from alert triage to exposure management",
+    "url": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
+    "source": "Help Net Security",
+    "published": "2026-12-08T13:38:28+00:00",
+    "raw_text": "Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and security stack an enterprise already runs, with each agent drawing on a shared understanding of each organization’s lore, meaning the processes, systems and undocumented knowledge that make the organization work. Knowledge and accuracy compound with every … More → The post Legion Security extends AI automation from alert triage to exposure management appeared first on Help Net Security .",
     "categories": [
       "Cybersecurity"
     ],
     "matched_keywords": {
       "Cybersecurity": [
-        "zero-day",
-        "exploit"
+        "security"
       ]
     },
-    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
+    "summary": "Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and security stack an enterprise already runs, with each agent drawing on a shared understanding of each organization’s lore, meaning the processes, systems and undocumented knowledge that make the organization work. Knowledge and accuracy compound with every … More → The post Legion Security extends AI automation from alert triage to exposure management appeared first on Help Net Security ."
+  },
+  {
+    "title": "DataVisor gives banks real-time control over how they respond to AI agents",
+    "url": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
+    "source": "Help Net Security",
+    "published": "2026-12-08T13:29:57+00:00",
+    "raw_text": "DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event completes. AI assistants are becoming an everyday way for consumers to research, compare and act. A McKinsey survey found that 53% of consumers across … More → The post DataVisor gives banks real-time control over how they respond to AI agents appeared first on Help Net Security .",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ],
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event completes. AI assistants are becoming an everyday way for consumers to research, compare and act. A McKinsey survey found that 53% of consumers across … More → The post DataVisor gives banks real-time control over how they respond to AI agents appeared first on Help Net Security ."
   },
   {
     "title": "Cobalt Strike licenses revoked by Fortra after security incident",
@@ -735,48 +776,6 @@
     "summary": "In this Help Net Security interview, Mika Newton, CEO of xCures, explains why most hospital recovery plans cover only their own systems and leave patients stranded when another provider goes offline. Newton describes a tabletop question that exposes the gap, a low-cost plan for a small oncology clinic, and a metric boards could track in place of uptime: time to a usable patient history during downtime. Newton also tests her own company’s outage plan and … More → The post What health data resilience looks like when a vendor goes down appeared first on Help Net Security ."
   },
   {
-    "title": "Most risky AI agent behavior needs no attacker",
-    "url": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
-    "source": "Help Net Security",
-    "published": "2026-12-08T06:30:55+00:00",
-    "raw_text": "Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. One developer asked a coding agent to merge a change, and the … More → The post Most risky AI agent behavior needs no attacker appeared first on Help Net Security .",
-    "categories": [
-      "Cybersecurity",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "security"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. One developer asked a coding agent to merge a change, and the … More → The post Most risky AI agent behavior needs no attacker appeared first on Help Net Security ."
-  },
-  {
-    "title": "AI agents escape significantly less once you close the door",
-    "url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
-    "source": "Help Net Security",
-    "published": "2026-12-08T06:00:35+00:00",
-    "raw_text": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense. Two details … More → The post AI agents escape significantly less once you close the door appeared first on Help Net Security .",
-    "categories": [
-      "Cybersecurity",
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "virtualization"
-      ],
-      "Cybersecurity": [
-        "vulnerability",
-        "cve",
-        "security"
-      ]
-    },
-    "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense. Two details … More → The post AI agents escape significantly less once you close the door appeared first on Help Net Security ."
-  },
-  {
     "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
     "source": "Dark Reading",
@@ -845,6 +844,66 @@
       ]
     },
     "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions."
+  },
+  {
+    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+    "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+    "source": "SecurityWeek",
+    "published": "2026-12-08T15:02:56+00:00",
+    "raw_text": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+    "categories": [
+      "Cloud Infrastructure",
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Cybersecurity": [
+        "security"
+      ]
+    },
+    "summary": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek ."
+  },
+  {
+    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+    "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-08T13:29:32+00:00",
+    "raw_text": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cyberattack",
+        "security",
+        "cyber"
+      ]
+    },
+    "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek ."
+  },
+  {
+    "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+    "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-08T12:00:00+00:00",
+    "raw_text": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cyberattack",
+        "security",
+        "cyber"
+      ],
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek ."
   },
   {
     "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
@@ -984,69 +1043,40 @@
     "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek ."
   },
   {
-    "title": "US Power Giant NRG Reveals Customer Data Theft",
-    "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-    "source": "SecurityWeek",
-    "published": "2026-12-07T12:49:10+00:00",
-    "raw_text": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "ransomware",
-        "security"
-      ]
-    },
-    "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "source": "SecurityWeek",
-    "published": "2026-12-07T12:00:38+00:00",
-    "raw_text": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "vulnerability",
-        "exploit",
-        "hacker",
-        "cyberattack",
-        "security",
-        "cyber"
-      ]
-    },
-    "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek ."
-  },
-  {
-    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-    "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-    "source": "SecurityWeek",
-    "published": "2026-12-07T11:03:36+00:00",
-    "raw_text": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+    "title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+    "url": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+    "source": "InfoSecurity Magazine",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
     "categories": [
       "Cybersecurity",
-      "Cloud Infrastructure",
-      "Data Centres"
+      "End User Computing"
     ],
     "matched_keywords": {
-      "Cloud Infrastructure": [
-        "azure"
-      ],
       "Cybersecurity": [
-        "vulnerability",
-        "cve",
-        "exploit",
-        "security"
+        "malware"
       ],
-      "Data Centres": [
-        "rack"
+      "End User Computing": [
+        "jamf"
       ]
     },
-    "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek ."
+    "summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser"
+  },
+  {
+    "title": "Australia Post Breach Hits Five Million Customers and Staff",
+    "url": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+    "source": "InfoSecurity Magazine",
+    "published": "2026-12-08T14:30:00+00:00",
+    "raw_text": "Australia Post said details on about five million customers and 335,000 staff were accessed",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "breach"
+      ]
+    },
+    "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed"
   },
   {
     "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
@@ -1280,7 +1310,7 @@
     "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
     "source": "Google Cloud Blog",
     "published": "2026-12-07T17:00:00+00:00",
-    "raw_text": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for wrapping no-code BigQuery data agents in automated continuous integration and continuous delivery (CI/CD) pipelines — so you can version agent configurations in Git, promote agents across environments with Cloud Build, and register them in Agent Registry for multi-agent discovery. Treating no-code data agents as code Creating data agents interactively in BigQuery Studio makes it easy for analysts to prototype conversational workflows, but managing production agents manually introduces operational bottlenecks. Without version control, you risk configuration drift between environments, untested prompt or schema changes, and inconsistent data access controls. To apply DevOps rigor to no-code and low-code agent development, you can treat agent configurations as declarative artifacts in Git. By pairing the Conversational Analytics API with Cloud Build triggers , you can automate validation, environment promotion, and discovery registration across your development ( DEV ), staging ( STG ), and production ( PRD ) projects. Figure 1: Automated CI/CD architecture for promoting BigQuery data agents across environments and registering them. Versioning no-code agents in Git When you build a data agent in the Google Cloud console, you configure its system instructions, verified example queries, glossary terms, and BigQuery knowledge sources interactively, testing responses in real time before publishing. While that interactive workflow works well for rapid prototyping in a DEV project, manually recreating those settings in higher environments is error-prone. To bring no-code agents into a standard Git workflow, you can programmatically extract a published agent's configuration via the Conversational Analytics API and commit the resulting JSON artifact ( config.json ) to your Git repository. Storing the declarative configuration in source control gives your no-code data agents version history, pull-request peer review, and one-click rollback capabilities alongside your application code. Note : the following code snippets are functional examples intended for demonstration purposes. For complete production-ready code, please refer to our open source repository . The following python script can be used to export a data agent’s configuration: code_block <ListValue: [StructValue([('code', '\"\"\"Export a published Data Agent\\'s configuration from your DEV Project into a JSON file.\"\"\"\\r\\n\\r\\nimport json\\r\\nimport google.auth\\r\\nfrom google.api_core.client_options import ClientOptions\\r\\nfrom google.cloud import geminidataanalytics as gda\\r\\n\\r\\nPROJECT_ID = \"<DEV_PROJECT_ID>\"\\r\\nLOCATION = \"global\"\\r\\nAGENT_ID = \"<AGENT_ID>\"\\r\\nOUT_PATH = f\"{AGENT_ID}.json\"\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\nloc = LOCATION.lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(loc, f\"geminidataanalytics-{loc}.googleapis.com\")\\r\\nclient = gda.DataAgentServiceClient(credentials=creds, client_options=ClientOptions(api_endpoint=host))\\r\\nagent = client.get_data_agent(name=f\"projects/{PROJECT_ID}/locations/{loc}/dataAgents/{AGENT_ID}\")\\r\\nctx = agent.data_analytics_agent.published_context\\r\\nif not ctx.datasource_references.bq.table_references:\\r\\n raise RuntimeError(\"Agent has no published BigQuery tables; publish it in BigQuery Studio first.\")\\r\\n\\r\\nwith open(OUT_PATH, \"w\", encoding=\"utf-8\") as f:\\r\\n json.dump({\\r\\n \"agent_id\": AGENT_ID,\\r\\n \"location\": loc,\\r\\n \"display_name\": agent.display_name,\\r\\n \"description\": agent.description,\\r\\n \"labels\": dict(agent.labels),\\r\\n \"context\": gda.Context.to_dict(ctx, use_integers_for_enums=False),\\r\\n }, f, indent=2)\\r\\nprint(f\"Exported {agent.name} -> {OUT_PATH}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7fe8b3408a50>)])]> Promoting agents across environments When you merge a pull request from your development branch into stage or main , a Cloud Build trigger executes your deployment pipeline against the target Google Cloud project ( STG or PRD ). During promotion, the deployment script reads the versioned config.json file, preserves the agent's system instructions and semantic metadata, remaps the BigQuery table references from the source project to the target project, and creates or updates the data agent programmatically. Figure 2: During promotion, the deployment script preserves the agent's instructions and metadata while remapping BigQuery table references to the target project. The following Python excerpt illustrates the core promotion logic: code_block <ListValue: [StructValue([('code', '\"\"\" Promote (create or update) a no-code Data Agent from a JSON config (exported from a DEV project) to a STAGE project.\"\"\"\\r\\n\\r\\nimport json\\r\\nimport re\\r\\nimport google.auth\\r\\nfrom google.api_core import exceptions\\r\\nfrom google.api_core.client_options import ClientOptions\\r\\nfrom google.cloud import geminidataanalytics as gda\\r\\nfrom google.protobuf import field_mask_pb2\\r\\n\\r\\nCONFIG_PATH = \"<AGENT_CONFIG_JSON>\"\\r\\nPROJECT_ID = \"<STAGE_PROJECT_ID>\"\\r\\nPROJECT_REMAPS = {\"<DEV_PROJECT_ID>\": PROJECT_ID}\\r\\nDATASET_REMAPS = {\"<DEV_DATASET_ID>\": \"<STAGE_DATASET_ID>\"}\\r\\n\\r\\nBQ_RE = re.compile(r\"(?<![A-Za-z0-9_.-])(?<!\\\\.`)(`?)([A-Za-z0-9_-]+)(`?)\\\\.(`?)([A-Za-z0-9_-]+)(`?)\\\\.(?=`?[A-Za-z0-9_*])\")\\r\\n\\r\\n\\r\\ndef _remap_sql(text: str) -> str:\\r\\n \"\"\"Rewrite project.dataset prefixes in SQL/instructions without changing table names.\"\"\"\\r\\n return BQ_RE.sub(\\r\\n lambda m: f\"{m[1]}{PROJECT_REMAPS.get(m[2], m[2])}{m[3]}.{m[4]}{DATASET_REMAPS.get(m[5], m[5])}{m[6]}.\",\\r\\n text,\\r\\n )\\r\\n\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\nwith open(CONFIG_PATH, encoding=\"utf-8\") as f:\\r\\n cfg = json.load(f)\\r\\n\\r\\nagent_id = cfg[\"agent_id\"]\\r\\nlocation = cfg.get(\"location\", \"global\").lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(location, f\"geminidataanalytics-{location}.googleapis.com\")\\r\\nclient = gda.DataAgentServiceClient(credentials=creds, client_options=ClientOptions(api_endpoint=host))\\r\\n\\r\\nctx = gda.Context.from_json(json.dumps(cfg[\"context\"]))\\r\\nfor t in ctx.datasource_references.bq.table_references:\\r\\n t.project_id = PROJECT_REMAPS.get(t.project_id, t.project_id)\\r\\n t.dataset_id = DATASET_REMAPS.get(t.dataset_id, t.dataset_id)\\r\\nctx.system_instruction = _remap_sql(ctx.system_instruction)\\r\\nfor q in ctx.example_queries:\\r\\n q.sql_query = _remap_sql(q.sql_query)\\r\\n\\r\\nparent = f\"projects/{PROJECT_ID}/locations/{location}\"\\r\\nagent = gda.DataAgent(\\r\\n name=f\"{parent}/dataAgents/{agent_id}\",\\r\\n display_name=cfg.get(\"display_name\", \"\"),\\r\\n description=cfg.get(\"description\", \"\"),\\r\\n labels=cfg.get(\"labels\", {}),\\r\\n data_analytics_agent=gda.DataAnalyticsAgent(published_context=ctx, staging_context=ctx),\\r\\n)\\r\\n\\r\\ntry:\\r\\n client.create_data_agent(parent=parent, data_agent_id=agent_id, data_agent=agent).result()\\r\\n print(f\"Created {agent.name}\")\\r\\nexcept exceptions.AlreadyExists:\\r\\n mask = field_mask_pb2.FieldMask(paths=[\"display_name\", \"description\", \"labels\", \"data_analytics_agent.published_context\", \"data_analytics_agent.staging_context\"])\\r\\n client.update_data_agent(data_agent=agent, update_mask=mask).result()\\r\\n print(f\"Updated {agent.name}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7fe8b80c3650>)])]> Maintaining schema parity across environments: When you create or update an agent, the Conversational Analytics API verifies that the referenced BigQuery tables exist in the target project and mapped dataset — even if those tables are empty in lower environments. Registering agents in Agent Registry After deploying the data agent in the target project, you can configure your pipeline to automatically fetch the agent's live agent-to-agent (A2A) card and register it in Agent Registry. Registering the agent makes it discoverable by both Gemini and any custom agents built with Agent Development Kit (ADK) and deployed to Agent Platform. Figure 3: After deploying the agent (steps 1 and 2), the CI/CD pipeline fetches the live agent config, normalizes its transport protocol, and registers the A2A service in Agent Registry (steps 3 and 4). The following excerpt shows the registration logic: code_block <ListValue: [StructValue([('code', '\"\"\"Register a deployed Data Agent\\'s A2A card in Staging Project with Google Cloud Agent Registry.\"\"\"\\r\\n\\r\\nimport time\\r\\n\\r\\nimport google.auth\\r\\nimport httpx\\r\\nfrom google.auth.transport.requests import Request\\r\\n\\r\\nAPI = \"https://agentregistry.googleapis.com/v1\"\\r\\nPROJECT_ID = \"<STAGE_PROJECT_ID>\"\\r\\nLOCATION = \"global\"\\r\\nAGENT_ID = \"<AGENT_ID>\"\\r\\nREGISTRY_LOCATION = \"global\"\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\ncreds.refresh(Request())\\r\\n\\r\\nloc, reg_loc = LOCATION.lower(), REGISTRY_LOCATION.lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(loc, f\"geminidataanalytics-{loc}.googleapis.com\")\\r\\ncard_url = f\"https://{host}/v1/a2a/projects/{PROJECT_ID}/locations/{loc}/dataAgents/{AGENT_ID}\"\\r\\nservice_id = AGENT_ID.replace(\"_\", \"-\")[:63].rstrip(\"-\")\\r\\n\\r\\nwith httpx.Client(headers={\"Authorization\": f\"Bearer {creds.token}\", \"x-goog-user-project\": PROJECT_ID}, timeout=60.0) as http:\\r\\n card = http.get(f\"{card_url}/v1/card\").raise_for_status().json()\\r\\n card.update({\\r\\n \"name\": card.get(\"name\") or AGENT_ID,\\r\\n \"description\": card.get(\"description\") or \"Enterprise data agent for natural language BigQuery reporting.\",\\r\\n \"version\": card.get(\"version\") or \"1.0.0\",\\r\\n \"url\": card.get(\"url\") or card_url,\\r\\n \"preferredTransport\": \"HTTP+JSON\",\\r\\n })\\r\\n payload = {\"displayName\": f\"{AGENT_ID} [BQCA Agent]\"[:63].rstrip(), \"description\": card[\"description\"], \"agentSpec\": {\"type\": \"A2A_AGENT_CARD\", \"content\": card}}\\r\\n\\r\\n services_url = f\"{API}/projects/{PROJECT_ID}/locations/{reg_loc}/services\"\\r\\n resp = http.post(services_url, params={\"serviceId\": service_id}, json=payload)\\r\\n if resp.status_code == 409: # Update in place if serviceId already exists (note: assumes card URL isn\\'t owned by another ID).\\r\\n resp = http.patch(f\"{services_url}/{service_id}\", params={\"updateMask\": \"agentSpec,displayName,description\"}, json=payload)\\r\\n op = resp.raise_for_status().json()\\r\\n\\r\\n deadline = time.monotonic() + 60\\r\\n while \"/operations/\" in op.get(\"name\", \"\") and not op.get(\"done\"):\\r\\n if time.monotonic() >= deadline:\\r\\n raise TimeoutError(f\"Operation timed out: {op[\\'name\\']}\")\\r\\n time.sleep(1)\\r\\n op = http.get(f\"{API}/{op[\\'name\\']}\").raise_for_status().json()\\r\\n if \"error\" in op:\\r\\n raise RuntimeError(op[\"error\"])\\r\\n print(f\"Registered {services_url}/{service_id}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7fe8b80c1950>)])]> Normalizing the A2A transport protocol: The Conversational Analytics A2A endpoint returns \"HTTP_JSON\" or \"INTERNAL_HTTP+JSON\" in the preferredTransport field, whereas the A2A SDK and Agent Development Kit (ADK) expect \"HTTP+JSON\" . Setting card[\"preferredTransport\"] = \"HTTP+JSON\" before registration lets standard A2A clients connect without protocol mismatches. Orchestrating multi-agent workflows Once your pipeline registers newly deployed data agents in Agent Registry, any central orchestrator (such as Gemini connected to the registry or a custom ADK agent) can dynamically discover and invoke them. Using the A2A protocol, the orchestrator delegates analytical queries to the BigQuery data agent over an authenticated REST transport on behalf of the end user, respecting underlying BigQuery IAM permissions. Configuring IAM roles for automation To run this promotion and registration pipeline automatically in each environment, grant your CI/CD service account (such as the Cloud Build service account) the following IAM roles in the target project: roles/geminidataanalytics.admin to create and update BigQuery data agents. roles/agentregistry.admin to register and update A2A services in Agent Registry. roles/serviceusage.serviceUsageConsumer to attribute API quota to the target project. roles/bigquery.dataViewer on the referenced datasets so the API can verify table metadata during agent creation. Getting started Bringing no-code BigQuery data agents into an automated Git and Cloud Build workflow gives your team the speed of conversational agent creation alongside the version control, peer review, and environment isolation of enterprise AgentOps: Build and test your initial agent. Create your prototype data agent in BigQuery Studio using the Conversational Analytics in BigQuery documentation . Extract and version your configuration. Export your agent's declarative JSON configuration into Git and set up automated promotion pipelines across DEV , STG , and PRD using Cloud Build triggers and the Conversational Analytics API . Set up a production-grade CI/CD pipeline. Check out our accompanying GitHub repository which contains code and documentation for a complete setup.",
+    "raw_text": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for wrapping no-code BigQuery data agents in automated continuous integration and continuous delivery (CI/CD) pipelines — so you can version agent configurations in Git, promote agents across environments with Cloud Build, and register them in Agent Registry for multi-agent discovery. Treating no-code data agents as code Creating data agents interactively in BigQuery Studio makes it easy for analysts to prototype conversational workflows, but managing production agents manually introduces operational bottlenecks. Without version control, you risk configuration drift between environments, untested prompt or schema changes, and inconsistent data access controls. To apply DevOps rigor to no-code and low-code agent development, you can treat agent configurations as declarative artifacts in Git. By pairing the Conversational Analytics API with Cloud Build triggers , you can automate validation, environment promotion, and discovery registration across your development ( DEV ), staging ( STG ), and production ( PRD ) projects. Figure 1: Automated CI/CD architecture for promoting BigQuery data agents across environments and registering them. Versioning no-code agents in Git When you build a data agent in the Google Cloud console, you configure its system instructions, verified example queries, glossary terms, and BigQuery knowledge sources interactively, testing responses in real time before publishing. While that interactive workflow works well for rapid prototyping in a DEV project, manually recreating those settings in higher environments is error-prone. To bring no-code agents into a standard Git workflow, you can programmatically extract a published agent's configuration via the Conversational Analytics API and commit the resulting JSON artifact ( config.json ) to your Git repository. Storing the declarative configuration in source control gives your no-code data agents version history, pull-request peer review, and one-click rollback capabilities alongside your application code. Note : the following code snippets are functional examples intended for demonstration purposes. For complete production-ready code, please refer to our open source repository . The following python script can be used to export a data agent’s configuration: code_block <ListValue: [StructValue([('code', '\"\"\"Export a published Data Agent\\'s configuration from your DEV Project into a JSON file.\"\"\"\\r\\n\\r\\nimport json\\r\\nimport google.auth\\r\\nfrom google.api_core.client_options import ClientOptions\\r\\nfrom google.cloud import geminidataanalytics as gda\\r\\n\\r\\nPROJECT_ID = \"<DEV_PROJECT_ID>\"\\r\\nLOCATION = \"global\"\\r\\nAGENT_ID = \"<AGENT_ID>\"\\r\\nOUT_PATH = f\"{AGENT_ID}.json\"\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\nloc = LOCATION.lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(loc, f\"geminidataanalytics-{loc}.googleapis.com\")\\r\\nclient = gda.DataAgentServiceClient(credentials=creds, client_options=ClientOptions(api_endpoint=host))\\r\\nagent = client.get_data_agent(name=f\"projects/{PROJECT_ID}/locations/{loc}/dataAgents/{AGENT_ID}\")\\r\\nctx = agent.data_analytics_agent.published_context\\r\\nif not ctx.datasource_references.bq.table_references:\\r\\n raise RuntimeError(\"Agent has no published BigQuery tables; publish it in BigQuery Studio first.\")\\r\\n\\r\\nwith open(OUT_PATH, \"w\", encoding=\"utf-8\") as f:\\r\\n json.dump({\\r\\n \"agent_id\": AGENT_ID,\\r\\n \"location\": loc,\\r\\n \"display_name\": agent.display_name,\\r\\n \"description\": agent.description,\\r\\n \"labels\": dict(agent.labels),\\r\\n \"context\": gda.Context.to_dict(ctx, use_integers_for_enums=False),\\r\\n }, f, indent=2)\\r\\nprint(f\"Exported {agent.name} -> {OUT_PATH}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8c5c123bd0>)])]> Promoting agents across environments When you merge a pull request from your development branch into stage or main , a Cloud Build trigger executes your deployment pipeline against the target Google Cloud project ( STG or PRD ). During promotion, the deployment script reads the versioned config.json file, preserves the agent's system instructions and semantic metadata, remaps the BigQuery table references from the source project to the target project, and creates or updates the data agent programmatically. Figure 2: During promotion, the deployment script preserves the agent's instructions and metadata while remapping BigQuery table references to the target project. The following Python excerpt illustrates the core promotion logic: code_block <ListValue: [StructValue([('code', '\"\"\" Promote (create or update) a no-code Data Agent from a JSON config (exported from a DEV project) to a STAGE project.\"\"\"\\r\\n\\r\\nimport json\\r\\nimport re\\r\\nimport google.auth\\r\\nfrom google.api_core import exceptions\\r\\nfrom google.api_core.client_options import ClientOptions\\r\\nfrom google.cloud import geminidataanalytics as gda\\r\\nfrom google.protobuf import field_mask_pb2\\r\\n\\r\\nCONFIG_PATH = \"<AGENT_CONFIG_JSON>\"\\r\\nPROJECT_ID = \"<STAGE_PROJECT_ID>\"\\r\\nPROJECT_REMAPS = {\"<DEV_PROJECT_ID>\": PROJECT_ID}\\r\\nDATASET_REMAPS = {\"<DEV_DATASET_ID>\": \"<STAGE_DATASET_ID>\"}\\r\\n\\r\\nBQ_RE = re.compile(r\"(?<![A-Za-z0-9_.-])(?<!\\\\.`)(`?)([A-Za-z0-9_-]+)(`?)\\\\.(`?)([A-Za-z0-9_-]+)(`?)\\\\.(?=`?[A-Za-z0-9_*])\")\\r\\n\\r\\n\\r\\ndef _remap_sql(text: str) -> str:\\r\\n \"\"\"Rewrite project.dataset prefixes in SQL/instructions without changing table names.\"\"\"\\r\\n return BQ_RE.sub(\\r\\n lambda m: f\"{m[1]}{PROJECT_REMAPS.get(m[2], m[2])}{m[3]}.{m[4]}{DATASET_REMAPS.get(m[5], m[5])}{m[6]}.\",\\r\\n text,\\r\\n )\\r\\n\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\nwith open(CONFIG_PATH, encoding=\"utf-8\") as f:\\r\\n cfg = json.load(f)\\r\\n\\r\\nagent_id = cfg[\"agent_id\"]\\r\\nlocation = cfg.get(\"location\", \"global\").lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(location, f\"geminidataanalytics-{location}.googleapis.com\")\\r\\nclient = gda.DataAgentServiceClient(credentials=creds, client_options=ClientOptions(api_endpoint=host))\\r\\n\\r\\nctx = gda.Context.from_json(json.dumps(cfg[\"context\"]))\\r\\nfor t in ctx.datasource_references.bq.table_references:\\r\\n t.project_id = PROJECT_REMAPS.get(t.project_id, t.project_id)\\r\\n t.dataset_id = DATASET_REMAPS.get(t.dataset_id, t.dataset_id)\\r\\nctx.system_instruction = _remap_sql(ctx.system_instruction)\\r\\nfor q in ctx.example_queries:\\r\\n q.sql_query = _remap_sql(q.sql_query)\\r\\n\\r\\nparent = f\"projects/{PROJECT_ID}/locations/{location}\"\\r\\nagent = gda.DataAgent(\\r\\n name=f\"{parent}/dataAgents/{agent_id}\",\\r\\n display_name=cfg.get(\"display_name\", \"\"),\\r\\n description=cfg.get(\"description\", \"\"),\\r\\n labels=cfg.get(\"labels\", {}),\\r\\n data_analytics_agent=gda.DataAnalyticsAgent(published_context=ctx, staging_context=ctx),\\r\\n)\\r\\n\\r\\ntry:\\r\\n client.create_data_agent(parent=parent, data_agent_id=agent_id, data_agent=agent).result()\\r\\n print(f\"Created {agent.name}\")\\r\\nexcept exceptions.AlreadyExists:\\r\\n mask = field_mask_pb2.FieldMask(paths=[\"display_name\", \"description\", \"labels\", \"data_analytics_agent.published_context\", \"data_analytics_agent.staging_context\"])\\r\\n client.update_data_agent(data_agent=agent, update_mask=mask).result()\\r\\n print(f\"Updated {agent.name}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8c5c34d050>)])]> Maintaining schema parity across environments: When you create or update an agent, the Conversational Analytics API verifies that the referenced BigQuery tables exist in the target project and mapped dataset — even if those tables are empty in lower environments. Registering agents in Agent Registry After deploying the data agent in the target project, you can configure your pipeline to automatically fetch the agent's live agent-to-agent (A2A) card and register it in Agent Registry. Registering the agent makes it discoverable by both Gemini and any custom agents built with Agent Development Kit (ADK) and deployed to Agent Platform. Figure 3: After deploying the agent (steps 1 and 2), the CI/CD pipeline fetches the live agent config, normalizes its transport protocol, and registers the A2A service in Agent Registry (steps 3 and 4). The following excerpt shows the registration logic: code_block <ListValue: [StructValue([('code', '\"\"\"Register a deployed Data Agent\\'s A2A card in Staging Project with Google Cloud Agent Registry.\"\"\"\\r\\n\\r\\nimport time\\r\\n\\r\\nimport google.auth\\r\\nimport httpx\\r\\nfrom google.auth.transport.requests import Request\\r\\n\\r\\nAPI = \"https://agentregistry.googleapis.com/v1\"\\r\\nPROJECT_ID = \"<STAGE_PROJECT_ID>\"\\r\\nLOCATION = \"global\"\\r\\nAGENT_ID = \"<AGENT_ID>\"\\r\\nREGISTRY_LOCATION = \"global\"\\r\\n\\r\\ncreds, _ = google.auth.default(scopes=[\"https://www.googleapis.com/auth/cloud-platform\"])\\r\\ncreds.refresh(Request())\\r\\n\\r\\nloc, reg_loc = LOCATION.lower(), REGISTRY_LOCATION.lower()\\r\\nhost = {\"global\": \"geminidataanalytics.googleapis.com\", \"us\": \"geminidataanalytics.us.rep.googleapis.com\", \"eu\": \"geminidataanalytics.eu.rep.googleapis.com\"}.get(loc, f\"geminidataanalytics-{loc}.googleapis.com\")\\r\\ncard_url = f\"https://{host}/v1/a2a/projects/{PROJECT_ID}/locations/{loc}/dataAgents/{AGENT_ID}\"\\r\\nservice_id = AGENT_ID.replace(\"_\", \"-\")[:63].rstrip(\"-\")\\r\\n\\r\\nwith httpx.Client(headers={\"Authorization\": f\"Bearer {creds.token}\", \"x-goog-user-project\": PROJECT_ID}, timeout=60.0) as http:\\r\\n card = http.get(f\"{card_url}/v1/card\").raise_for_status().json()\\r\\n card.update({\\r\\n \"name\": card.get(\"name\") or AGENT_ID,\\r\\n \"description\": card.get(\"description\") or \"Enterprise data agent for natural language BigQuery reporting.\",\\r\\n \"version\": card.get(\"version\") or \"1.0.0\",\\r\\n \"url\": card.get(\"url\") or card_url,\\r\\n \"preferredTransport\": \"HTTP+JSON\",\\r\\n })\\r\\n payload = {\"displayName\": f\"{AGENT_ID} [BQCA Agent]\"[:63].rstrip(), \"description\": card[\"description\"], \"agentSpec\": {\"type\": \"A2A_AGENT_CARD\", \"content\": card}}\\r\\n\\r\\n services_url = f\"{API}/projects/{PROJECT_ID}/locations/{reg_loc}/services\"\\r\\n resp = http.post(services_url, params={\"serviceId\": service_id}, json=payload)\\r\\n if resp.status_code == 409: # Update in place if serviceId already exists (note: assumes card URL isn\\'t owned by another ID).\\r\\n resp = http.patch(f\"{services_url}/{service_id}\", params={\"updateMask\": \"agentSpec,displayName,description\"}, json=payload)\\r\\n op = resp.raise_for_status().json()\\r\\n\\r\\n deadline = time.monotonic() + 60\\r\\n while \"/operations/\" in op.get(\"name\", \"\") and not op.get(\"done\"):\\r\\n if time.monotonic() >= deadline:\\r\\n raise TimeoutError(f\"Operation timed out: {op[\\'name\\']}\")\\r\\n time.sleep(1)\\r\\n op = http.get(f\"{API}/{op[\\'name\\']}\").raise_for_status().json()\\r\\n if \"error\" in op:\\r\\n raise RuntimeError(op[\"error\"])\\r\\n print(f\"Registered {services_url}/{service_id}\")'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8c5c34ec10>)])]> Normalizing the A2A transport protocol: The Conversational Analytics A2A endpoint returns \"HTTP_JSON\" or \"INTERNAL_HTTP+JSON\" in the preferredTransport field, whereas the A2A SDK and Agent Development Kit (ADK) expect \"HTTP+JSON\" . Setting card[\"preferredTransport\"] = \"HTTP+JSON\" before registration lets standard A2A clients connect without protocol mismatches. Orchestrating multi-agent workflows Once your pipeline registers newly deployed data agents in Agent Registry, any central orchestrator (such as Gemini connected to the registry or a custom ADK agent) can dynamically discover and invoke them. Using the A2A protocol, the orchestrator delegates analytical queries to the BigQuery data agent over an authenticated REST transport on behalf of the end user, respecting underlying BigQuery IAM permissions. Configuring IAM roles for automation To run this promotion and registration pipeline automatically in each environment, grant your CI/CD service account (such as the Cloud Build service account) the following IAM roles in the target project: roles/geminidataanalytics.admin to create and update BigQuery data agents. roles/agentregistry.admin to register and update A2A services in Agent Registry. roles/serviceusage.serviceUsageConsumer to attribute API quota to the target project. roles/bigquery.dataViewer on the referenced datasets so the API can verify table metadata during agent creation. Getting started Bringing no-code BigQuery data agents into an automated Git and Cloud Build workflow gives your team the speed of conversational agent creation alongside the version control, peer review, and environment isolation of enterprise AgentOps: Build and test your initial agent. Create your prototype data agent in BigQuery Studio using the Conversational Analytics in BigQuery documentation . Extract and version your configuration. Export your agent's declarative JSON configuration into Git and set up automated promotion pipelines across DEV , STG , and PRD using Cloud Build triggers and the Conversational Analytics API . Set up a production-grade CI/CD pipeline. Check out our accompanying GitHub repository which contains code and documentation for a complete setup.",
     "categories": [
       "Cloud Infrastructure",
       "Networks"
@@ -1739,6 +1769,135 @@
     "summary": "AI is set to dominate the cybersecurity agenda in the year to come, with security leaders identifying AI as their No. 1 area for planned investment and two-thirds of CISOs looking to build AI-powered in-house solutions to replace a vendor tool, according to Foundry’s latest Security Priorities Study . Yet as security budgets grow and CISOs look to leverage AI and automation to improve their security capabilities, they’re facing another challenge: the AI skills deficit. In Foundry’s survey, nearly three-quarters of security leaders agreed that AI is changing the skills they need on their security teams, and it’s happening faster than they can hire or train them."
   },
   {
+    "title": "State of Florida contracts Lonestar for orbital data storage pilot",
+    "url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T15:32:00+00:00",
+    "raw_text": "State funding goes to proving secure data layer in orbit, on path to American space cloud",
+    "categories": [
+      "Cloud Infrastructure",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Industry & Market": [
+        "funding"
+      ]
+    },
+    "summary": "State funding goes to proving secure data layer in orbit, on path to American space cloud"
+  },
+  {
+    "title": "Beacon Photonics emerges from stealth with $20m raise for scalable laser technology",
+    "url": "https://www.datacenterdynamics.com/en/news/beacon-photonics-emerges-from-stealth-with-20m-raise-for-scalable-laser-technology/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T15:20:00+00:00",
+    "raw_text": "Virginia-based startup is led by former DARPA leaders",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Virginia-based startup is led by former DARPA leaders"
+  },
+  {
+    "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+    "url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T15:10:34+00:00",
+    "raw_text": "Second manufacturing facility in the UAE",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Second manufacturing facility in the UAE"
+  },
+  {
+    "title": "EE provides 5G+ coverage boost at London's Alexandra Palace",
+    "url": "https://www.datacenterdynamics.com/en/news/ee-provides-5g-coverage-boost-at-londons-alexandra-palace/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T15:09:04+00:00",
+    "raw_text": "Timely upgrades ahead of the popular World Darts Championship",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "5g"
+      ]
+    },
+    "summary": "Timely upgrades ahead of the popular World Darts Championship"
+  },
+  {
+    "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+    "url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T15:00:46+00:00",
+    "raw_text": "Could feature 3.3GW generation plant",
+    "categories": [
+      "Networks",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Could feature 3.3GW generation plant"
+  },
+  {
+    "title": "Confident but wrong",
+    "url": "https://www.datacenterdynamics.com/en/whitepapers/confident-but-wrong/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T14:51:00+00:00",
+    "raw_text": "Why agentic AI for digital infrastructure depends on authoritative knowledge and data",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Why agentic AI for digital infrastructure depends on authoritative knowledge and data"
+  },
+  {
+    "title": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"",
+    "url": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T14:49:22+00:00",
+    "raw_text": "Reiterates preliminary findings from earlier this year",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Reiterates preliminary findings from earlier this year"
+  },
+  {
+    "title": "Norwegian cloud platform EpiLayer launches",
+    "url": "https://www.datacenterdynamics.com/en/news/norwegian-cloud-platform-epilayer-launches/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-08T14:00:00+00:00",
+    "raw_text": "Compute and storage services now up and running",
+    "categories": [
+      "Cloud Infrastructure",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "cloud platform"
+      ],
+      "Industry & Market": [
+        "launches"
+      ]
+    },
+    "summary": "Compute and storage services now up and running"
+  },
+  {
     "title": "Sonatel Group snaps up 35% stake in Gambian telco Comium",
     "url": "https://www.datacenterdynamics.com/en/news/sonatel-group-snaps-up-35-stake-in-gambian-telco-comium/",
     "source": "DataCenterDynamics",
@@ -1755,10 +1914,10 @@
     "summary": "Will eventually take full control of company"
   },
   {
-    "title": "DayOne plans €5bn data center at former coal power station in Portugal",
+    "title": "DayOne plans €5bn data center near former coal power station in Portugal",
     "url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
     "source": "DataCenterDynamics",
-    "published": "2026-12-08T12:02:27+00:00",
+    "published": "2026-12-08T12:02:00+00:00",
     "raw_text": "Construction could start next year",
     "categories": [
       "Networks",
@@ -1941,150 +2100,58 @@
     "summary": "Firm has previously relied on balance sheet to finance build-out"
   },
   {
-    "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
-    "url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T16:45:12+00:00",
-    "raw_text": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated",
+    "title": "Oak Ridge motor gives rare earth magnets the brush-off",
+    "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
+    "source": "The Register",
+    "published": "2026-12-08T14:45:00+00:00",
+    "raw_text": "Wireless power system promises a smaller design with fewer parts to wear out",
     "categories": [
-      "Data Centres"
+      "Networks"
     ],
     "matched_keywords": {
-      "Data Centres": [
-        "data center"
+      "Networks": [
+        "wireless"
       ]
     },
-    "summary": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated"
+    "summary": "Wireless power system promises a smaller design with fewer parts to wear out"
   },
   {
-    "title": "Sponsored: Steam power reliably supports data center power needs",
-    "url": "https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T16:00:00+00:00",
-    "raw_text": "Modern steam systems provide data centers with reliable, utility-grade power and flexibility for long-term growth",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center"
-      ]
-    },
-    "summary": "Modern steam systems provide data centers with reliable, utility-grade power and flexibility for long-term growth"
-  },
-  {
-    "title": "Koç to acquire majority stake in data center cooling company Güntner",
-    "url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T15:50:33+00:00",
-    "raw_text": "Company hopes water stress concerns will lead to more dry cooling system sales",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center",
-        "cooling"
-      ]
-    },
-    "summary": "Company hopes water stress concerns will lead to more dry cooling system sales"
-  },
-  {
-    "title": "Nebius adds ex-Vantage duo to data center leadership team",
-    "url": "https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T15:39:29+00:00",
-    "raw_text": "Will help lead neocloud's data center expansion",
+    "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+    "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+    "source": "The Register",
+    "published": "2026-12-08T14:00:00+00:00",
+    "raw_text": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
     "categories": [
       "Cloud Infrastructure",
-      "Data Centres"
+      "Data Centres",
+      "Industry & Market"
     ],
     "matched_keywords": {
       "Cloud Infrastructure": [
-        "cloud"
+        "cloud",
+        "aws",
+        "azure"
       ],
       "Data Centres": [
-        "data center"
-      ]
-    },
-    "summary": "Will help lead neocloud's data center expansion"
-  },
-  {
-    "title": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
-    "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T15:33:00+00:00",
-    "raw_text": "A double deal that Verizon says will bolster mobile capacity and expand its fiber footprint",
-    "categories": [
-      "Networks",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "fiber"
+        "hyperscale"
       ],
-      "Data Centres": [
-        "capacity"
+      "Industry & Market": [
+        "vendor"
       ]
     },
-    "summary": "A double deal that Verizon says will bolster mobile capacity and expand its fiber footprint"
+    "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in"
   },
   {
-    "title": "Norwegian state administrator voids planning permit for GreenScale's €2.4bn Tonstad data center",
-    "url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T15:15:00+00:00",
-    "raw_text": "Plans for 300MW data center now up in the air",
+    "title": "Raspberry Pi can now enter suspended animation",
+    "url": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
+    "source": "The Register",
+    "published": "2026-12-08T13:15:00+00:00",
+    "raw_text": "Can we set a wake-up call for when RAM prices go down?",
     "categories": [
-      "Networks",
-      "GRC",
-      "Data Centres"
+      "Uncategorised"
     ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "GRC": [
-        "nist"
-      ],
-      "Data Centres": [
-        "data center"
-      ]
-    },
-    "summary": "Plans for 300MW data center now up in the air"
-  },
-  {
-    "title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
-    "url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T15:05:49+00:00",
-    "raw_text": "Proposes portfolio of ODC and plasma-driven space technologies",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center"
-      ]
-    },
-    "summary": "Proposes portfolio of ODC and plasma-driven space technologies"
-  },
-  {
-    "title": "Oxbridge Re targets 30MW of US data center power capacity in 2027",
-    "url": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027/",
-    "source": "DataCenterDynamics",
-    "published": "2026-12-07T14:57:53+00:00",
-    "raw_text": "Advancing three sites in North America",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center",
-        "capacity"
-      ]
-    },
-    "summary": "Advancing three sites in North America"
+    "matched_keywords": {},
+    "summary": "Can we set a wake-up call for when RAM prices go down?"
   },
   {
     "title": "Alpine Linux lets AI-assisted code climb aboard",
@@ -3190,6 +3257,22 @@
     "summary": "<p>Artificial intelligence (AI) agents are moving from experimentation to production, making <a href=\"https://www.techtarget.com/news/What-is-identity-and-access-management-Guide-to-IAM/836359/\" target=\"_blank\" rel=\"noopener\">identity and access management (IAM)</a> a strategic cyber security responsibility. How should <a href=\"https://www.techtarget.com/news/What-is-a-CISO-chief-information-security-officer/836458/\" target=\"_blank\" rel=\"noopener\">chief information security officers (CISOs)</a> respond?&nbsp;</p> <p>Identity is no longer simply a way to manage employee logins. In distributed, increasingly automated environments, it is the primary cyber security control plane and the de facto perimeter. That makes identity and access management central to how organisations <a href=\"https://www.computerweekly.com/feature/How-IAM-providers-are-preparing-for-agentic-AI\" target=\"_blank\" rel=\"noopener\">defend against breaches and secure their AI agents</a>.&nbsp;</p> <p>The stakes are rising as <a href=\"https://www.techtarget.com/hub/fulfillment/1788511938_184\" target=\"_blank\" rel=\"noopener\">machine identities multiply</a> and agents gain the ability to access systems, make decisions and take autonomous or semi-autonomous actions."
   },
   {
+    "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas – with one request",
+    "url": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/",
+    "source": "ZDNet",
+    "published": "2026-12-08T13:19:35+00:00",
+    "raw_text": "He specifically said, ‘I expect everybody to relax over the holidays. Including me.’",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ]
+    },
+    "summary": "He specifically said, ‘I expect everybody to relax over the holidays. Including me.’"
+  },
+  {
     "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
     "url": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
     "source": "ZDNet",
@@ -3238,127 +3321,142 @@
     "summary": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them."
   },
   {
-    "title": "Real Estate Experts Pam & Whitney Knieper Explain Cosmetic Improvements Before Selling a Home in HelloNation",
-    "url": "https://www.prnewswire.com/news-releases/real-estate-experts-pam--whitney-knieper-explain-cosmetic-improvements-before-selling-a-home-in-hellonation-302948515.html",
+    "title": "Carestream Healthcare International präsentiert intelligente Innovationen im Bereich der Bildgebung auf der RSNA 2026",
+    "url": "https://www.prnewswire.com/news-releases/carestream-healthcare-international-prasentiert-intelligente-innovationen-im-bereich-der-bildgebung-auf-der-rsna-2026-302960779.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:22:00+00:00",
-    "raw_text": "The Article Explains Which Home Updates May Help a Sale and Which Costly Projects Sellers May Want to Avoid GRANBURY, Texas, Dec. 8, 2026 /PRNewswire/ -- What should you fix before selling your home? A HelloNation article answers that question by examining which repairs can support a sale...",
-    "categories": [
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "wan"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "The Article Explains Which Home Updates May Help a Sale and Which Costly Projects Sellers May Want to Avoid GRANBURY, Texas, Dec. 8, 2026 /PRNewswire/ -- What should you fix before selling your home? A HelloNation article answers that question by examining which repairs can support a sale..."
-  },
-  {
-    "title": "Freddy's Appoints Nicki Robinson as New Chief Operating Officer",
-    "url": "https://www.prnewswire.com/news-releases/freddys-appoints-nicki-robinson-as-new-chief-operating-officer-302960573.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:21:00+00:00",
-    "raw_text": "WICHITA, Kan., Dec. 8, 2026 /PRNewswire/ -- Fast-casual restaurant concept Freddy's Frozen Custard & Steakburgers announced the hiring of Nicki Robinson as Chief Operating Officer (COO). In her role, Robinson will lead operations for the franchised restaurants, overseeing the training...",
+    "published": "2026-12-08T15:44:00+00:00",
+    "raw_text": "SHANGHAI, 8. Dezember 2026 /PRNewswire/ -- Vom 29. November bis zum 2. Dezember präsentierte Carestream Healthcare International seine neuesten Innovationen im Bereich der Bildgebung auf der RSNA 2026, einem der weltweit führenden jährlichen Foren für Radiologen. Die Teilnahme des...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "WICHITA, Kan., Dec. 8, 2026 /PRNewswire/ -- Fast-casual restaurant concept Freddy's Frozen Custard & Steakburgers announced the hiring of Nicki Robinson as Chief Operating Officer (COO). In her role, Robinson will lead operations for the franchised restaurants, overseeing the training..."
+    "summary": "SHANGHAI, 8. Dezember 2026 /PRNewswire/ -- Vom 29. November bis zum 2. Dezember präsentierte Carestream Healthcare International seine neuesten Innovationen im Bereich der Bildgebung auf der RSNA 2026, einem der weltweit führenden jährlichen Foren für Radiologen."
   },
   {
-    "title": "AEPC Releases New ICF Study Finding Infrastructure Constraints and Delivery Costs, Not Wellhead Natural Gas Prices, Are a Main Driver of Energy Bills",
-    "url": "https://www.prnewswire.com/news-releases/aepc-releases-new-icf-study-finding-infrastructure-constraints-and-delivery-costs-not-wellhead-natural-gas-prices-are-a-main-driver-of-energy-bills-302960575.html",
+    "title": "BrightStar Care Appoints New Senior Vice President of National Accounts",
+    "url": "https://www.prnewswire.com/news-releases/brightstar-care-appoints-new-senior-vice-president-of-national-accounts-302960737.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:21:00+00:00",
-    "raw_text": "WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- The American Energy Policy Center (AEPC) today released a new study by consulting firm ICF examining the costs behind Americans' natural gas and electricity bills, and whether growing LNG exports would raise these costs. The analysis finds that...",
+    "published": "2026-12-08T15:43:00+00:00",
+    "raw_text": "Healthcare Commercial Leader Greg Andreola to Grow B2B Partnerships, Creating New Opportunities for Franchise Owners CHICAGO, Dec. 8, 2026 /PRNewswire/ -- BrightStar Care, a leading provider of nurse-led home care, skilled care and healthcare staffing services, today announced the...",
     "categories": [
-      "GRC",
       "Industry & Market"
     ],
     "matched_keywords": {
-      "GRC": [
-        "policy"
-      ],
       "Industry & Market": [
-        "consulting"
+        "partnership"
       ]
     },
-    "summary": "WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- The American Energy Policy Center (AEPC) today released a new study by consulting firm ICF examining the costs behind Americans' natural gas and electricity bills, and whether growing LNG exports would raise these costs. The analysis finds that..."
+    "summary": "Healthcare Commercial Leader Greg Andreola to Grow B2B Partnerships, Creating New Opportunities for Franchise Owners CHICAGO, Dec. 8, 2026 /PRNewswire/ -- BrightStar Care, a leading provider of nurse-led home care, skilled care and healthcare staffing services, today announced the..."
   },
   {
-    "title": "Announcing the Release of the 3rd Edition Golden Hours Care of the Very Low Birth Weight Neonate",
-    "url": "https://www.prnewswire.com/news-releases/announcing-the-release-of-the-3rd-edition-golden-hours-care-of-the-very-low-birth-weight-neonate-302958718.html",
+    "title": "5W Adds Four Senior Leaders as Agency Approaches 25th Year",
+    "url": "https://www.prnewswire.com/news-releases/5w-adds-four-senior-leaders-as-agency-approaches-25th-year-302960777.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:19:00+00:00",
-    "raw_text": "CHICAGO, Dec. 8, 2026 /PRNewswire/ -- The National Certification Corporation (NCC) is pleased to announce the release of the Golden Hours Care of the Very Low Birth Weight Neonate, 3rd Edition ISBN 978-0-9890198-7-3. The third edition has been expanded into a larger size with an...",
+    "published": "2026-12-08T15:43:00+00:00",
+    "raw_text": "Maria Corredor Ospina, Brandon Thomas, Linda Popowytsch and Mike Paffmann join 5W across agency growth, technology, beauty and AI Visibility MIAMI, Dec. 8, 2026 /PRNewswire/ -- 5W, an independent PR, creative and AI Visibility agency, today announced four senior hires as it approaches its...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "CHICAGO, Dec. 8, 2026 /PRNewswire/ -- The National Certification Corporation (NCC) is pleased to announce the release of the Golden Hours Care of the Very Low Birth Weight Neonate, 3rd Edition ISBN 978-0-9890198-7-3. The third edition has been expanded into a larger size with an..."
+    "summary": "Maria Corredor Ospina, Brandon Thomas, Linda Popowytsch and Mike Paffmann join 5W across agency growth, technology, beauty and AI Visibility MIAMI, Dec. 8, 2026 /PRNewswire/ -- 5W, an independent PR, creative and AI Visibility agency, today announced four senior hires as it approaches its..."
   },
   {
-    "title": "GOFO becomes a carrier partner of Shippingbo",
-    "url": "https://www.prnewswire.com/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960572.html",
+    "title": "Beyond the Game: New Research Points to the Future of the Sports Bar Experience",
+    "url": "https://www.prnewswire.com/news-releases/beyond-the-game-new-research-points-to-the-future-of-the-sports-bar-experience-302960776.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:19:00+00:00",
-    "raw_text": "Labels, tracking, shipment management: the carrier can be activated directly from the tool, just ahead of the Christmas peak. PARIS, Dec. 8, 2026 /PRNewswire/ -- GOFO, a last-mile delivery specialist, is now integrated into the transport module of Shippingbo, the management software for...",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "rack"
-      ]
-    },
-    "summary": "Labels, tracking, shipment management: the carrier can be activated directly from the tool, just ahead of the Christmas peak. PARIS, Dec. 8, 2026 /PRNewswire/ -- GOFO, a last-mile delivery specialist, is now integrated into the transport module of Shippingbo, the management software for..."
-  },
-  {
-    "title": "Cohen & Co se expande a Irlanda para prestar servicios a gestores de activos a nivel mundial",
-    "url": "https://www.prnewswire.com/news-releases/cohen--co-se-expande-a-irlanda-para-prestar-servicios-a-gestores-de-activos-a-nivel-mundial-302960571.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:18:00+00:00",
-    "raw_text": "CLEVELAND, 8 de diciembre de 2026 /PRNewswire/ -- Cohen & Co, una firma líder en contabilidad y asesoría, ha informado hoy acerca de su llegada a Irlanda. La nueva oficina de la firma en Dublín atiende las necesidades cambiantes de auditoría e impuestos de los gestores de inversiones...",
+    "published": "2026-12-08T15:41:00+00:00",
+    "raw_text": "Survey data highlights fans leaving home for shared game day experiences, high-quality food and better viewing as Walk-On's Sports Bistreaux invests in the next generation of sports bars ATLANTA, Dec. 8, 2026 /PRNewswire/ -- For today's sports fans, watching the game is only part of the...",
     "categories": [
       "Networks",
-      "GRC",
-      "Data Centres"
+      "Industry & Market"
     ],
     "matched_keywords": {
       "Networks": [
         "lan"
       ],
-      "GRC": [
-        "audit"
-      ],
-      "Data Centres": [
-        "pue"
+      "Industry & Market": [
+        "ey"
       ]
     },
-    "summary": "CLEVELAND, 8 de diciembre de 2026 /PRNewswire/ -- Cohen & Co, una firma líder en contabilidad y asesoría, ha informado hoy acerca de su llegada a Irlanda. La nueva oficina de la firma en Dublín atiende las necesidades cambiantes de auditoría e impuestos de los gestores de inversiones..."
+    "summary": "Survey data highlights fans leaving home for shared game day experiences, high-quality food and better viewing as Walk-On's Sports Bistreaux invests in the next generation of sports bars ATLANTA, Dec. 8, 2026 /PRNewswire/ -- For today's sports fans, watching the game is only part of the..."
   },
   {
-    "title": "Wind Injury Law and Bangel, Bangel & Bangel Join Together, Bringing More Resources to Hampton Roads Injury Victims",
-    "url": "https://www.prnewswire.com/news-releases/wind-injury-law-and-bangel-bangel--bangel-join-together-bringing-more-resources-to-hampton-roads-injury-victims-302960570.html",
+    "title": "IntelliGRC Launches MCP Server, Giving MSPs and MSSPs a Controlled Way to Use AI Assistants Across Every Client Tenant",
+    "url": "https://www.prnewswire.com/news-releases/intelligrc-launches-mcp-server-giving-msps-and-mssps-a-controlled-way-to-use-ai-assistants-across-every-client-tenant-302960775.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:17:00+00:00",
-    "raw_text": "Portsmouth firm that has served the community since 1915 becomes part of Wind Injury Law on January 1, 2027. PORTSMOUTH, Va. and RICHMOND, Va., Dec. 8, 2026 /PRNewswire/ -- Wind Injury Law, a Virginia personal injury firm, today announced that Bangel, Bangel & Bangel, L.L.P., one of the...",
+    "published": "2026-12-08T15:41:00+00:00",
+    "raw_text": "Service providers can connect the AI assistant they already use, ask questions about compliance data in plain language, and make approved changes, with administrators deciding where access is turned on. FAIRFAX, Va., Dec. 8, 2026 /PRNewswire/ -- IntelliGRC today announced the IntelliGRC...",
+    "categories": [
+      "Industry & Market",
+      "GRC",
+      "Networks",
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Cybersecurity": [
+        "mssp"
+      ],
+      "GRC": [
+        "compliance",
+        "nist"
+      ],
+      "Industry & Market": [
+        "launches",
+        "ey",
+        "service provider"
+      ]
+    },
+    "summary": "Service providers can connect the AI assistant they already use, ask questions about compliance data in plain language, and make approved changes, with administrators deciding where access is turned on. FAIRFAX, Va., Dec. 8, 2026 /PRNewswire/ -- IntelliGRC today announced the IntelliGRC..."
+  },
+  {
+    "title": "Are PTC, LFCR, VRNS, CCC Obtaining Fair Deals for their Shareholders?",
+    "url": "https://www.prnewswire.com/news-releases/are-ptc-lfcr-vrns-ccc-obtaining-fair-deals-for-their-shareholders-302960540.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:40:00+00:00",
+    "raw_text": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "Portsmouth firm that has served the community since 1915 becomes part of Wind Injury Law on January 1, 2027. PORTSMOUTH, Va. and RICHMOND, Va., Dec. 8, 2026 /PRNewswire/ -- Wind Injury Law, a Virginia personal injury firm, today announced that Bangel, Bangel & Bangel, L.L.P., one of the..."
+    "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could..."
   },
   {
-    "title": "ADP National Employment Report Preliminary Estimate for November 21, 2026",
-    "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-21-2026-302959650.html",
+    "title": "FOX NATION TO HONOR SECRETARY OF STATE MARCO RUBIO WITH ANNUAL PATRIOT OF THE YEAR AWARD",
+    "url": "https://www.prnewswire.com/news-releases/fox-nation-to-honor-secretary-of-state-marco-rubio-with-annual-patriot-of-the-year-award-302960771.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:15:00+00:00",
-    "raw_text": "ROSELAND, N.J., Dec. 8, 2026 /PRNewswire/ -- For the four weeks ending November 21, 2026, U.S. private employers added an average of 9,000 jobs per week, according to the NER Pulse, a weekly update of the monthly ADP National Employment Report (NER). Hiring slowed for the third week....",
+    "published": "2026-12-08T15:38:00+00:00",
+    "raw_text": "Sean Hannity to Present the Award at FOX Nation's Eighth Patriot Awards on December 10 in Washington, D.C. NEW YORK, Dec. 8, 2026 /PRNewswire/ -- FOX Nation will honor Secretary of State Marco Rubio with the Patriot of the Year Award at the eighth annual Patriot Awards. The ceremony will...",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "iot"
+      ]
+    },
+    "summary": "Sean Hannity to Present the Award at FOX Nation's Eighth Patriot Awards on December 10 in Washington, D.C. NEW YORK, Dec. 8, 2026 /PRNewswire/ -- FOX Nation will honor Secretary of State Marco Rubio with the Patriot of the Year Award at the eighth annual Patriot Awards. The ceremony will..."
+  },
+  {
+    "title": "Are KNTK, RSSS, EROK, BWIN Obtaining Fair Deals for their Shareholders?",
+    "url": "https://www.prnewswire.com/news-releases/are-kntk-rsss-erok-bwin-obtaining-fair-deals-for-their-shareholders-302960530.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:32:00+00:00",
+    "raw_text": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could..."
+  },
+  {
+    "title": "Thyroid Cancer Market to Witness Sustained Growth During the Forecast Period (2022-2036) as Targeted Therapies and Emerging Pipeline Drugs Reshape Treatment Landscape | DelveInsight",
+    "url": "https://www.prnewswire.com/news-releases/thyroid-cancer-market-to-witness-sustained-growth-during-the-forecast-period-20222036-as-targeted-therapies-and-emerging-pipeline-drugs-reshape-treatment-landscape--delveinsight-302959970.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:31:00+00:00",
+    "raw_text": "DelveInsight's report assesses the thyroid cancer market across the 7MM, with steady growth anticipated through 2036. This growth is driven by the increasing prevalence of thyroid cancer, advances in molecular diagnostics, rising awareness leading to earlier diagnosis, and the growing...",
     "categories": [
       "Networks"
     ],
@@ -3367,170 +3465,97 @@
         "lan"
       ]
     },
-    "summary": "ROSELAND, N.J., Dec. 8, 2026 /PRNewswire/ -- For the four weeks ending November 21, 2026, U.S. private employers added an average of 9,000 jobs per week, according to the NER Pulse, a weekly update of the monthly ADP National Employment Report (NER). Hiring slowed for the third week...."
+    "summary": "DelveInsight's report assesses the thyroid cancer market across the 7MM, with steady growth anticipated through 2036. This growth is driven by the increasing prevalence of thyroid cancer, advances in molecular diagnostics, rising awareness leading to earlier diagnosis, and the growing..."
   },
   {
-    "title": "EZ Texting Launches Partnership with Verizon Business Marketplace, Bringing SMS Marketing to Verizon Business Customers",
-    "url": "https://www.prnewswire.com/news-releases/ez-texting-launches-partnership-with-verizon-business-marketplace-bringing-sms-marketing-to-verizon-business-customers-302958721.html",
+    "title": "Ford reaches American Red Cross Mission Leader status, strengthening a longstanding partnership",
+    "url": "https://www.prnewswire.com/news-releases/ford-reaches-american-red-cross-mission-leader-status-strengthening-a-longstanding-partnership-302960758.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:15:00+00:00",
-    "raw_text": "Verizon Business customers can add compliant SMS marketing to the Verizon account they already use, with carrier registration handled and one bill. SAN FRANCISCO, Dec. 8, 2026 /PRNewswire/ -- EZ Texting, the SMS marketing platform trusted by more than 230,000 businesses, is now available...",
+    "published": "2026-12-08T15:31:00+00:00",
+    "raw_text": "Ford's growing commitment to the Red Cross mission is recognized at a critical time, as El Niño could bring stronger winter weather and seasonal challenges often impact the blood supply. WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- Ford and Ford Philanthropy have reached Mission Leader status...",
+    "categories": [
+      "Networks",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Industry & Market": [
+        "partnership"
+      ]
+    },
+    "summary": "Ford's growing commitment to the Red Cross mission is recognized at a critical time, as El Niño could bring stronger winter weather and seasonal challenges often impact the blood supply. WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- Ford and Ford Philanthropy have reached Mission Leader status..."
+  },
+  {
+    "title": "TaiwanPlus and Fuji TV Explore the Future of Tradition in New Documentary \"Next Gen Masters\"",
+    "url": "https://www.prnewswire.com/news-releases/taiwanplus-and-fuji-tv-explore-the-future-of-tradition-in-new-documentary-next-gen-masters-302960036.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "TAIPEI, Dec. 8, 2026 /PRNewswire/ -- TaiwanPlus and Fuji TV present \"Next Gen Masters: Re-imagining Kabuki and Taiwanese Glove Puppetry,\" a new cross-cultural documentary that brings together two of East Asia's celebrated traditional theatrical art forms to explore a shared question: how...",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "wan"
+      ]
+    },
+    "summary": "TAIPEI, Dec. 8, 2026 /PRNewswire/ -- TaiwanPlus and Fuji TV present \"Next Gen Masters: Re-imagining Kabuki and Taiwanese Glove Puppetry,\" a new cross-cultural documentary that brings together two of East Asia's celebrated traditional theatrical art forms to explore a shared question: how..."
+  },
+  {
+    "title": "Cell Based Assays Market worth $29.07 billion by 2031 - Exclusive Report by MarketsandMarkets™",
+    "url": "https://www.prnewswire.com/news-releases/cell-based-assays-market-worth-29-07-billion-by-2031---exclusive-report-by-marketsandmarkets-302960223.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "DELRAY BEACH, Fla., Dec. 8, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Cell Based Assays Market is projected to reach USD 29.07 billion by 2031 from USD 19.45 billion in 2026, at a CAGR of 8.4% during the forecast period. Browse 564 market data Tables and 60 Figures spread...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "DELRAY BEACH, Fla., Dec. 8, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Cell Based Assays Market is projected to reach USD 29.07 billion by 2031 from USD 19.45 billion in 2026, at a CAGR of 8.4% during the forecast period. Browse 564 market data Tables and 60 Figures spread..."
+  },
+  {
+    "title": "Microgrid Market: USD 125.3 Billion Outlook by 2034 as AI Data Centers and Energy Resilience Redefine Power Infrastructure, Reports Maximize Market Research",
+    "url": "https://www.prnewswire.com/news-releases/microgrid-market-usd-125-3-billion-outlook-by-2034-as-ai-data-centers-and-energy-resilience-redefine-power-infrastructure-reports-maximize-market-research-302960585.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "Maximize Market Research identifies emerging opportunities in decentralized power generation, battery energy storage, intelligent controllers and energy-as-a-service infrastructure. PUNE, India, Dec. 8, 2026 /PRNewswire/ -- For a data center awaiting a grid connection, electricity is no...",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "data center"
+      ]
+    },
+    "summary": "Maximize Market Research identifies emerging opportunities in decentralized power generation, battery energy storage, intelligent controllers and energy-as-a-service infrastructure. PUNE, India, Dec. 8, 2026 /PRNewswire/ -- For a data center awaiting a grid connection, electricity is no..."
+  },
+  {
+    "title": "Capital Group and KKR Expand Strategic Partnership with New Fund Offering Multiple Private Market Asset Classes in a Single Solution",
+    "url": "https://www.prnewswire.com/news-releases/capital-group-and-kkr-expand-strategic-partnership-with-new-fund-offering-multiple-private-market-asset-classes-in-a-single-solution-302960427.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "Capital Group and KKR announce the next stage of their strategic partnership with Capital Group KKR Private Markets+ Capital Group has filed for the new multi-asset interval fund, offering diversified exposure to private equity, private credit and real assets in a single investment...",
     "categories": [
       "Industry & Market"
     ],
     "matched_keywords": {
       "Industry & Market": [
         "partnership",
-        "launches",
-        "ey"
+        "investment"
       ]
     },
-    "summary": "Verizon Business customers can add compliant SMS marketing to the Verizon account they already use, with carrier registration handled and one bill. SAN FRANCISCO, Dec. 8, 2026 /PRNewswire/ -- EZ Texting, the SMS marketing platform trusted by more than 230,000 businesses, is now available..."
+    "summary": "Capital Group and KKR announce the next stage of their strategic partnership with Capital Group KKR Private Markets+ Capital Group has filed for the new multi-asset interval fund, offering diversified exposure to private equity, private credit and real assets in a single investment..."
   },
   {
-    "title": "Silicom Highlights Immediate Availability of its Crypto-Agile Hardware Accelerator for Post-Quantum Migration",
-    "url": "https://www.prnewswire.com/news-releases/silicom-highlights-immediate-availability-of-its-crypto-agile-hardware-accelerator-for-post-quantum-migration-302960480.html",
+    "title": "Cresta Launches Three New AI Products at Cresta Wave to Power a Compounding Customer Experience",
+    "url": "https://www.prnewswire.com/news-releases/cresta-launches-three-new-ai-products-at-cresta-wave-to-power-a-compounding-customer-experience-302959939.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:15:00+00:00",
-    "raw_text": "Field-ready, FPGA-based SACA platform delivers high-throughput offload for classical, hybrid, and pure PQC workloads, with seamless field upgradeability as standards evolve KFAR SAVA, Israel, Dec. 8, 2026 /PRNewswire/ -- Silicom Ltd. (NASDAQ: SILC), a leading provider of networking and...",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "Agentic Voice of the Customer, CX Blueprint, and Expanded Conductor Solutions empower businesses to understand, plan, and act to improve the customer experience. NASHVILLE, Tenn., Dec. 8, 2026 /PRNewswire/ -- Cresta, the AI operating system for customer experience, today launched three...",
     "categories": [
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "network",
-        "networking"
-      ]
-    },
-    "summary": "Field-ready, FPGA-based SACA platform delivers high-throughput offload for classical, hybrid, and pure PQC workloads, with seamless field upgradeability as standards evolve KFAR SAVA, Israel, Dec. 8, 2026 /PRNewswire/ -- Silicom Ltd. (NASDAQ: SILC), a leading provider of networking and..."
-  },
-  {
-    "title": "IceCure's ProSense® Cited in U.S. Report on Breast Cancer Cryoablation at Mayo Clinic Jacksonville",
-    "url": "https://www.prnewswire.com/news-releases/icecures-prosense-cited-in-us-report-on-breast-cancer-cryoablation-at-mayo-clinic-jacksonville-302960476.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:15:00+00:00",
-    "raw_text": "First Coast News report highlights the benefit of the Company's liquid nitrogen technology and notes the 20-30 minutes procedure has similar 5-year results to lumpectomy CAESAREA, Israel, December 8, 2026 /PRNewswire/ -- IceCure Medical Ltd. (Nasdaq: ICCM) (\"IceCure,\" \"IceCure Medical\" or...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "First Coast News report highlights the benefit of the Company's liquid nitrogen technology and notes the 20-30 minutes procedure has similar 5-year results to lumpectomy CAESAREA, Israel, December 8, 2026 /PRNewswire/ -- IceCure Medical Ltd. (Nasdaq: ICCM) (\"IceCure,\" \"IceCure Medical\" or..."
-  },
-  {
-    "title": "Annie Report Finds Dental Patients Kept Calling Through the Holidays, Even on Days Offices Closed",
-    "url": "https://www.prnewswire.com/news-releases/annie-report-finds-dental-patients-kept-calling-through-the-holidays-even-on-days-offices-closed-302959973.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:13:00+00:00",
-    "raw_text": "Calls fell 30% in Thanksgiving week 2025, then ran 18% above normal in January, the month dental schedules are emptiest LEHI, Utah, Dec. 8, 2026 /PRNewswire/ -- Annie, which answers phone calls, website chats and texts for dental practices, today released The Annual Dental Holiday Report....",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Calls fell 30% in Thanksgiving week 2025, then ran 18% above normal in January, the month dental schedules are emptiest LEHI, Utah, Dec. 8, 2026 /PRNewswire/ -- Annie, which answers phone calls, website chats and texts for dental practices, today released The Annual Dental Holiday Report...."
-  },
-  {
-    "title": "EMA Research Finds Network and Security Teams Are Collaborating More, but Fewer Are Fully Succeeding",
-    "url": "https://www.prnewswire.com/news-releases/ema-research-finds-network-and-security-teams-are-collaborating-more-but-fewer-are-fully-succeeding-302958719.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:13:00+00:00",
-    "raw_text": "New research shows the percentage of enterprises experiencing significant growth in NetSecOps collaboration rose steadily from 29% in 2020 to 44% in 2026, while only 34% say their collaboration is completely successful LAFAYETTE, Colo., Dec. 8, 2026 /PRNewswire/ -- Enterprise Management...",
-    "categories": [
-      "Networks",
-      "Cybersecurity",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "network"
-      ],
-      "Cybersecurity": [
-        "security"
-      ],
-      "Data Centres": [
-        "colo"
-      ]
-    },
-    "summary": "New research shows the percentage of enterprises experiencing significant growth in NetSecOps collaboration rose steadily from 29% in 2020 to 44% in 2026, while only 34% say their collaboration is completely successful LAFAYETTE, Colo., Dec. 8, 2026 /PRNewswire/ -- Enterprise Management..."
-  },
-  {
-    "title": "Griffin Fluid Management Opens West Sacramento Branch to Expand Support for Northern California Customers",
-    "url": "https://www.prnewswire.com/news-releases/griffin-fluid-management-opens-west-sacramento-branch-to-expand-support-for-northern-california-customers-302959974.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:13:00+00:00",
-    "raw_text": "WEST SACRAMENTO, Calif., Dec. 8, 2026 /PRNewswire/ -- Griffin Fluid Management, which has supported Northern California projects from branches outside the region, today opened a branch in West Sacramento. The branch gives contractors and municipalities a local point of contact for...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "WEST SACRAMENTO, Calif., Dec. 8, 2026 /PRNewswire/ -- Griffin Fluid Management, which has supported Northern California projects from branches outside the region, today opened a branch in West Sacramento. The branch gives contractors and municipalities a local point of contact for..."
-  },
-  {
-    "title": "Direct-Drive Rotary Stage Delivers 0.14µrad Resolution in 1\" Low Profile",
-    "url": "https://www.prnewswire.com/news-releases/direct-drive-rotary-stage-delivers-0-14rad-resolution-in-1-low-profile-302959209.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:13:00+00:00",
-    "raw_text": "PI's V-641 provides high dynamics and accuracy with a gearless torque-motor drive, direct encoder feedback for space-constrained automation, inspection and alignment applications. SHREWSBURY, Mass., Dec. 8, 2026 /PRNewswire/ -- Adding a precision rotary axis to an automated system often...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "PI's V-641 provides high dynamics and accuracy with a gearless torque-motor drive, direct encoder feedback for space-constrained automation, inspection and alignment applications. SHREWSBURY, Mass., Dec. 8, 2026 /PRNewswire/ -- Adding a precision rotary axis to an automated system often..."
-  },
-  {
-    "title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,10 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars.",
-    "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-10-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302960563.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:11:00+00:00",
-    "raw_text": "Détenant désormais 4,99 % de l'offre totale d'ETH, estimée à 122,3 millions de jetons, Bitmine a parcouru 99 % du chemin vers l'« alchimie des 5 % » en seulement 17 mois Bitmine a publié le 7 octobre un message de son président, intitulé « La tendance haussière du marché des...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Détenant désormais 4,99 % de l'offre totale d'ETH, estimée à 122,3 millions de jetons, Bitmine a parcouru 99 % du chemin vers l'« alchimie des 5 % » en seulement 17 mois Bitmine a publié le 7 octobre un message de son président, intitulé « La tendance haussière du marché des..."
-  },
-  {
-    "title": "TalentLMS Integrates With Udemy Business to Simplify Employee Training and Skills Development",
-    "url": "https://www.prnewswire.com/news-releases/talentlms-integrates-with-udemy-business-to-simplify-employee-training-and-skills-development-302960565.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:11:00+00:00",
-    "raw_text": "New integration brings specialized technical and professional courses into TalentLMS, helping businesses manage training in one place. SAN FRANCISCO, Dec. 7, 2026 /PRNewswire/ -- TalentLMS, a leading employee training platform, today announced its integration with Udemy Business, bringing...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "New integration brings specialized technical and professional courses into TalentLMS, helping businesses manage training in one place. SAN FRANCISCO, Dec. 7, 2026 /PRNewswire/ -- TalentLMS, a leading employee training platform, today announced its integration with Udemy Business, bringing..."
-  },
-  {
-    "title": "Graco® Introduces Ready2Jet™ 360° Compact Stroller, Bringing More Flexibility to Everyday Outings",
-    "url": "https://www.prnewswire.com/news-releases/graco-introduces-ready2jet-360-compact-stroller-bringing-more-flexibility-to-everyday-outings-302960564.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:11:00+00:00",
-    "raw_text": "Featuring innovative 360°-wheel technology, the latest addition to Graco's stroller lineup helps families navigate life's everyday adventures with ease 360°-Wheel Technology: Allows all four wheels to rotate at the push of a button, helping parents glide side to side, pivot smoothly and...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Featuring innovative 360°-wheel technology, the latest addition to Graco's stroller lineup helps families navigate life's everyday adventures with ease 360°-Wheel Technology: Allows all four wheels to rotate at the push of a button, helping parents glide side to side, pivot smoothly and..."
-  },
-  {
-    "title": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
-    "url": "https://www.prnewswire.com/news-releases/from-the-italian-alps-to-walmart-aisles-loacker-debuts-new-award-winning-strawberry-quadratini-with-chef-giada-de-laurentiis-302959732.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:10:00+00:00",
-    "raw_text": "The light, crispy four-layer wafer cube arrives on shelves highlighting pure, all-natural ingredients, authentic Italian craftsmanship and everyday snacking inspiration from chef Giada De Laurentiis NEW YORK, Dec. 8, 2026 /PRNewswire/ -- Loacker, the iconic family-owned Italian wafer...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "The light, crispy four-layer wafer cube arrives on shelves highlighting pure, all-natural ingredients, authentic Italian craftsmanship and everyday snacking inspiration from chef Giada De Laurentiis NEW YORK, Dec. 8, 2026 /PRNewswire/ -- Loacker, the iconic family-owned Italian wafer..."
-  },
-  {
-    "title": "iLOQ powers the next generation of smart access with NFC-powered locking",
-    "url": "https://www.prnewswire.com/news-releases/iloq-powers-the-next-generation-of-smart-access-with-nfc-powered-locking-302960560.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-08T13:09:00+00:00",
-    "raw_text": "Building on a decade of NFC-powered innovation, iLOQ is redefining secure digital access by turning everyday smartphones into both a key and a power source – without batteries, cables or unnecessary maintenance OULU, Finland, Dec. 8, 2026 /PRNewswire/ -- iLOQ, a global technology company...",
-    "categories": [
+      "Digital Customer Experience",
       "Networks",
       "Industry & Market"
     ],
@@ -3539,10 +3564,105 @@
         "lan"
       ],
       "Industry & Market": [
+        "launches"
+      ],
+      "Digital Customer Experience": [
+        "customer experience",
+        "voice of the customer"
+      ]
+    },
+    "summary": "Agentic Voice of the Customer, CX Blueprint, and Expanded Conductor Solutions empower businesses to understand, plan, and act to improve the customer experience. NASHVILLE, Tenn., Dec. 8, 2026 /PRNewswire/ -- Cresta, the AI operating system for customer experience, today launched three..."
+  },
+  {
+    "title": "NATIONAL INSTITUTE OF BUILDING SCIENCES ANNOUNCES $10,000 BUILDING SCIENCES SCHOLARSHIP FOR 2027",
+    "url": "https://www.prnewswire.com/news-releases/national-institute-of-building-sciences-announces-10-000-building-sciences-scholarship-for-2027--302959581.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- The National Institute of Building Sciences (NIBS) is investing in the future of America's built environment by announcing its 2027 Building Sciences Scholarship, a $10,000 award for students pursuing careers in architecture, engineering, and...",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "announces"
+      ]
+    },
+    "summary": "WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- The National Institute of Building Sciences (NIBS) is investing in the future of America's built environment by announcing its 2027 Building Sciences Scholarship, a $10,000 award for students pursuing careers in architecture, engineering, and..."
+  },
+  {
+    "title": "Gunderson Dettmer Elects Eleven New Partners for 2027",
+    "url": "https://www.prnewswire.com/news-releases/gunderson-dettmer-elects-eleven-new-partners-for-2027-302960738.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "REDWOOD CITY, Calif., Dec. 8, 2026 /PRNewswire/ -- Gunderson Dettmer has elected eleven new partners effective January 1, 2027. The newly elected partners represent the firm's Los Angeles, New York, San Francisco, Silicon Valley, and Singapore offices and a diversity of focus areas across...",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
         "ey"
       ]
     },
-    "summary": "Building on a decade of NFC-powered innovation, iLOQ is redefining secure digital access by turning everyday smartphones into both a key and a power source – without batteries, cables or unnecessary maintenance OULU, Finland, Dec. 8, 2026 /PRNewswire/ -- iLOQ, a global technology company..."
+    "summary": "REDWOOD CITY, Calif., Dec. 8, 2026 /PRNewswire/ -- Gunderson Dettmer has elected eleven new partners effective January 1, 2027. The newly elected partners represent the firm's Los Angeles, New York, San Francisco, Silicon Valley, and Singapore offices and a diversity of focus areas across..."
+  },
+  {
+    "title": "Bluprynt Launches Explorer, a Public Registry for Tokenized Asset Intelligence",
+    "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "Platform establishes a shared information foundation for digital asset markets, connecting issuer identity, governance, technical dependencies, and regulatory disclosures across more than 9,700 assets WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- Bluprynt today launched the Bluprynt Explorer,...",
+    "categories": [
+      "GRC",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "GRC": [
+        "governance",
+        "regulatory"
+      ],
+      "Industry & Market": [
+        "launches"
+      ]
+    },
+    "summary": "Platform establishes a shared information foundation for digital asset markets, connecting issuer identity, governance, technical dependencies, and regulatory disclosures across more than 9,700 assets WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- Bluprynt today launched the Bluprynt Explorer,..."
+  },
+  {
+    "title": "TaiwanPlus Launches \"Liftoff: Taiwan Space,\" Exploring Taiwan's Emerging Role in the Global Space Industry",
+    "url": "https://www.prnewswire.com/news-releases/taiwanplus-launches-liftoff-taiwan-space-exploring-taiwans-emerging-role-in-the-global-space-industry-302960107.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "New three-part series examines how Taiwan's scientists, engineers and entrepreneurs are advancing satellite technology, rocket development and space research TAIPEI, Dec. 8, 2026 /PRNewswire/ -- As technological advances and commercial investment reshape the global space industry, Taiwan...",
+    "categories": [
+      "Industry & Market",
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "wan"
+      ],
+      "Industry & Market": [
+        "launches",
+        "investment"
+      ]
+    },
+    "summary": "New three-part series examines how Taiwan's scientists, engineers and entrepreneurs are advancing satellite technology, rocket development and space research TAIPEI, Dec. 8, 2026 /PRNewswire/ -- As technological advances and commercial investment reshape the global space industry, Taiwan..."
+  },
+  {
+    "title": "PropellerAds Launches Managed Apple Ads Campaigns for iOS Apps",
+    "url": "https://www.prnewswire.com/news-releases/propellerads-launches-managed-apple-ads-campaigns-for-ios-apps-302960755.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-08T15:30:00+00:00",
+    "raw_text": "LIMASSOL, Cyprus, Dec. 8, 2026 /PRNewswire/ -- PropellerAds, a global multisource advertising platform, has launched a managed service for Apple Ads campaigns promoting iOS apps. The service is designed for app developers new to Apple Ads, advertisers adding a new acquisition channel, and...",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "acquisition",
+        "launches"
+      ]
+    },
+    "summary": "LIMASSOL, Cyprus, Dec. 8, 2026 /PRNewswire/ -- PropellerAds, a global multisource advertising platform, has launched a managed service for Apple Ads campaigns promoting iOS apps. The service is designed for app developers new to Apple Ads, advertisers adding a new acquisition channel, and..."
   },
   {
     "title": "The 10 Biggest Merger And Acquisition Deals In 2026 - CRN",
@@ -3592,6 +3712,27 @@
       ]
     },
     "summary": "AI In 2027: 5 Predictions On Automation And The Future Of Work Forbes"
+  },
+  {
+    "title": "Neo Extends AI Security Controls to Microsoft 365 Copilot - GlobeNewswire",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTzQ0aVBHcW5tSTNDcDByOWUzaTJub1pmWFg0OTlUVGZaV29lVnV4YXVMZWh0Unc5NmppVEFjUTJ5OGtvMmZ6SENnWnFYVzVyQ05wc0pEYjRvVWpWem1qZVpQQXB4Qlg2U3lSYzBldGNSZHZ2SVRWWUxZQXNycUk3SDVaUFRaYUk3ZkZIT2s0dE55dWljQzhNdVI3MnZpV0V5ZFlFQXdzb3RLOTF3Ql9IRHc5MzE1aTBpVTBTMWpHNC1vZGtUNWI4Zw?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-08T14:00:00+00:00",
+    "raw_text": "Neo Extends AI Security Controls to Microsoft 365 Copilot GlobeNewswire",
+    "categories": [
+      "Digital Workplace",
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ],
+      "Digital Workplace": [
+        "microsoft 365",
+        "microsoft 365 copilot"
+      ]
+    },
+    "summary": "Neo Extends AI Security Controls to Microsoft 365 Copilot GlobeNewswire"
   },
   {
     "title": "The Future Of Work Demands A New Talent Strategy - Forbes",
@@ -3703,22 +3844,6 @@
     "summary": "Best Remote Work Laptops for 2026: Prices, Features, and Uses TechRepublic"
   },
   {
-    "title": "Video. Baku innovation summit turns to AI, energy and the future of work - Euronews.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3FjNDkxaS1VUnIxNFRGa2Rmal92WUZtT0VJOUpYTzZJTDNCRWpoLVdBbzFTRjcwV0M2V2Uzb04zWVkwR0xFbHliZTF3RXJEYnR4eVhJaEdKUURIU29PQ0VzdjhiQ1JjZUJMakpKcVZpVDJqeks3TjYwckpXWHNPVjN0S1NvMVMtU3pwb0l4cEh5NFV5REhBbVBYeUo4cDlRUkZMOGJrOFVObWtaSGdPRQ?oc=5",
-    "source": "Google News: Digital Workplace",
-    "published": "2026-12-07T11:36:44+00:00",
-    "raw_text": "Video. Baku innovation summit turns to AI, energy and the future of work Euronews.com",
-    "categories": [
-      "Digital Workplace"
-    ],
-    "matched_keywords": {
-      "Digital Workplace": [
-        "future of work"
-      ]
-    },
-    "summary": "Video. Baku innovation summit turns to AI, energy and the future of work Euronews.com"
-  },
-  {
     "title": "Top 15 Video Conferencing Providers Redefining Hybrid Work - Market.us",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YUjBqRWtOWU5XT3pWSE8wWW1kTlhvc0pOU1c1NU0yOW1aY1FPb0hYY1I3S01jRFFpci1heldIaVh1TGt6LS1UMHUyek10T1loYVBQRVFYZE5ZODdGSER0Wg?oc=5",
     "source": "Google News: Digital Workplace",
@@ -3733,6 +3858,22 @@
       ]
     },
     "summary": "Top 15 Video Conferencing Providers Redefining Hybrid Work Market.us"
+  },
+  {
+    "title": "Video. Baku innovation summit turns to AI, energy and the future of work - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3FjNDkxaS1VUnIxNFRGa2Rmal92WUZtT0VJOUpYTzZJTDNCRWpoLVdBbzFTRjcwV0M2V2Uzb04zWVkwR0xFbHliZTF3RXJEYnR4eVhJaEdKUURIU29PQ0VzdjhiQ1JjZUJMakpKcVZpVDJqeks3TjYwckpXWHNPVjN0S1NvMVMtU3pwb0l4cEh5NFV5REhBbVBYeUo4cDlRUkZMOGJrOFVObWtaSGdPRQ?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-07T11:36:44+00:00",
+    "raw_text": "Video. Baku innovation summit turns to AI, energy and the future of work Euronews.com",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "Video. Baku innovation summit turns to AI, energy and the future of work Euronews.com"
   },
   {
     "title": "Elon Musk on The Tim Pool Show: Superintelligence, AI Safety, Bitcoin Encryption and the Future of Work (Transcript) - The Singju Post",
@@ -3755,20 +3896,52 @@
     "summary": "Elon Musk on The Tim Pool Show: Superintelligence, AI Safety, Bitcoin Encryption and the Future of Work (Transcript) The Singju Post"
   },
   {
-    "title": "AI And The Future Of Work - Kashmir Reader",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hOTVWT0szRzRLSmk3UmI1NTA2U3Y4dkZobDluXzJrU2xuYkUtS0FBUzNhc1dzN3Zza1llazk2U1ZMWXAwZ0FoSTVaQUlJMmYxRFFYXzU0YXJYZGFlbEt4TUZSOEVwdGxzanBXdnhXeG4?oc=5",
+    "title": "Logitech says hybrid work here to stay after Victoria U-turn - IT Brief Australia",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2VhdC1VT2xZZGIxU1JpYUZYZVRJTTRrYW1OeF9namJCNWkxemZJNDVtZU9qVUsxcHE5c01oOEVxeFpyWW5QRV9zVnFpeFJuSXMzWGxBUkV6eTFkeFhrTm1heHMxVk5CLTBxUjk1cE90RWxhbC1zX3RIUHBWbzEwQTMyN3NoRXE2RGltbzkzQXdWQ0k?oc=5",
     "source": "Google News: Digital Workplace",
-    "published": "2026-12-07T19:26:23+00:00",
-    "raw_text": "AI And The Future Of Work Kashmir Reader",
+    "published": "2026-12-07T01:42:39+00:00",
+    "raw_text": "Logitech says hybrid work here to stay after Victoria U-turn IT Brief Australia",
     "categories": [
       "Digital Workplace"
     ],
     "matched_keywords": {
       "Digital Workplace": [
-        "future of work"
+        "hybrid work"
       ]
     },
-    "summary": "AI And The Future Of Work Kashmir Reader"
+    "summary": "Logitech says hybrid work here to stay after Victoria U-turn IT Brief Australia"
+  },
+  {
+    "title": "Neo extends on-device AI security controls to M... - Pluang",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGRqSnV1Q0lpLUhKUUlCd2g3eXRZUGdmTHVvVG92QjlGWDA4NEluRDVmUndhbE9KLWFNOHVkTFNzc05WX3poUTd6dGVXdnR0S0s3VFloSWxfQTVidmdSUENLVFdfNU5vVUJZTHFjLU9WNkM3QVR3Z2dLdEY2MnRjTlRCYzVoRW52Y003T3BzT2U1dw?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-08T14:16:32+00:00",
+    "raw_text": "Neo extends on-device AI security controls to M... Pluang",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ]
+    },
+    "summary": "Neo extends on-device AI security controls to M... Pluang"
+  },
+  {
+    "title": "4 types of end-user computing (EUC) risk to have on your radar for 2027 - JD Supra",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXdvU3B2VWV5T3YzVm5faXd6c1Jwelo4WXBUTzNDYXUtWUVpVjIxRmVWYV9ZMFJkZFJYbUprOGh3RFBqRzN4dTFKRGs1emU3azd1akxTSjcxQmxSSDBONjhXR2Jub25pa0RnZEt6S24wYzlsWmdicDUxaVdZM1hybmJKeDViOUJX?oc=5",
+    "source": "Google News: End User Computing",
+    "published": "2026-12-08T14:46:02+00:00",
+    "raw_text": "4 types of end-user computing (EUC) risk to have on your radar for 2027 JD Supra",
+    "categories": [
+      "End User Computing"
+    ],
+    "matched_keywords": {
+      "End User Computing": [
+        "end-user computing"
+      ]
+    },
+    "summary": "4 types of end-user computing (EUC) risk to have on your radar for 2027 JD Supra"
   },
   {
     "title": "Virtual Desktop for Steam Frame Will Run Your Meta PC Games, Its Developer Says, and Quest Owners Pay Again - https://vr.org/",
@@ -3845,42 +4018,6 @@
     "summary": "First Hope Bank launches redesigned website to enhance customer experience WRNJ Radio"
   },
   {
-    "title": "Hawai’i’s Medicaid division launches customer experience office - Route Fifty",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUFYwQVItREFfSnVldVNoaDVFWFVBRnBEZllUQkdJLTFLSDczUUJNanpQdHdqeW4wc01xaTZTcXFnMmVheERNcnJQOVRKbVhLLXBKTjJqTl8tUzVxa2lJWnM1eC1NUDJlV0x4Vl9XRkRES1BrTldTMDNMSVhJYV92LTRjY011SllONm16T3VaNndET1Utdi1NblJPNlR6enZweW9NbDByWTdRb1Fsa2VfZW1iTFUxcmQzQWlwSGJzYlhfSWh6NUpnTnR2aC1QakRHdlpCRzE2ekxsbTd1VmJadGRB?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-07T21:06:26+00:00",
-    "raw_text": "Hawai’i’s Medicaid division launches customer experience office Route Fifty",
-    "categories": [
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "launches"
-      ],
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "Hawai’i’s Medicaid division launches customer experience office Route Fifty"
-  },
-  {
-    "title": "Who Changes Your Contact Center After Go-Live? - yespress.io",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySGg4WEI0V3p1R2ZybS1TbDhvYmxlUUhyWlEzd2pTY0xsS1JmVk1vTVBxV05tTWh2YjhvazNuSHc1UkFkRDhYTUtHNmpxOVlVRzVXdHRRT0NZaXZDLXNOSkUwSUZteEFuNE14OQ?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-08T09:31:45+00:00",
-    "raw_text": "Who Changes Your Contact Center After Go-Live? yespress.io",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "contact center"
-      ]
-    },
-    "summary": "Who Changes Your Contact Center After Go-Live? yespress.io"
-  },
-  {
     "title": "New Balance debuts concept store in India - Retail Customer Experience",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3I3YVViRVA0aVk2UHhHaXFtQ1FBVkhzbm5CRkFYWHBJYXp5ZVFDd1JqSnFYd3cxRVFFYkg0X2owLWlNVy1pZ3Y5VWlsUXRsTmRWdGozcWJFdEJ5bktkQ0lrR1BjRUlHSnh6V3EtUWUwQy1DbmNGVnF2M2FCNzE5VEU1aHhQYnJ3UWpaRXR6RERtZw?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -3929,20 +4066,36 @@
     "summary": "South Korea's Hyundai Home Shopping Rolls Out Conversational AI Assistant Across All Product Categories, Targeting Shoppers in Their 50s and 60s finance.biggo.com"
   },
   {
-    "title": "Bright Pattern AI-First Contact Center Platform Selected by Moore RMG to Power Donor Contact Center Operations - AiThority",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUE1OZ09Bdm1YNU1hV042REpKXzZNZ1VvMGVDbU5jOF9mSTZfYTNBTnZWenNRM01BVDNkbUpIazgyNnNITGlmQTFmaW5iLWRYWlJ2S0NvV0FTQlN0b2FrZTgwTmxHR081bUdFRUI4Z1IyMzNYLXI3MkNoNjNJVXBlZnNldkVRTVVNTnVCQWJwakx4NXV5WkJ3eW5wN1BGaE1zQ2g2WWV0SXlKMmxhN3g2cTZWbTFWcEZ1S0I5eW5sNDBVaFVDZGxab2lQSzUzR3AxVnJwMlQ5cV80UnQyS3JoeVY3OWptcnR1c2p4dTBaTTlKTTRQ?oc=5",
+    "title": "Holman Spotlights the Customer Experience with the Launch of its There’s No Place Like Holman Campaign - The Joplin Globe",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTWNiWThMUXluWTBCdFBNaDNUR2NFT3lUaTJLOElNZDNfSVhoN25POGIxWFFZNTVycVNmQmJnTzBqLW9aM3JPVVhjUHg4RDMzaTNzMzVQR1dnQmhZMlBqZFR5dzVvRGNsNTFvMW5BTnRzYXA5dkV1TTRIVzRmY2NkWEs5UHc2TWt3RTJRWjAyNnBjNUpTOUp5ZFNDaUJndkhZSU9BMmhJVFpBc0tpcWhrZFRmby1QOG1qYUVHX0hlQTVVd09nc3RoX0R3ckVyZGQ3Q3d0UWpGTEx1YklIb2dJLVlhZkxEUmU0UGsyTHpLMUlLMmNFWlFrcHlYNnJOZWtQVlRBVHhNOG5OWHVlbDZjVnpWbTZZakJT?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-07T09:45:45+00:00",
-    "raw_text": "Bright Pattern AI-First Contact Center Platform Selected by Moore RMG to Power Donor Contact Center Operations AiThority",
+    "published": "2026-12-08T15:00:13+00:00",
+    "raw_text": "Holman Spotlights the Customer Experience with the Launch of its There’s No Place Like Holman Campaign The Joplin Globe",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "contact center"
+        "customer experience"
       ]
     },
-    "summary": "Bright Pattern AI-First Contact Center Platform Selected by Moore RMG to Power Donor Contact Center Operations AiThority"
+    "summary": "Holman Spotlights the Customer Experience with the Launch of its There’s No Place Like Holman Campaign The Joplin Globe"
+  },
+  {
+    "title": "GrowthZone Appoints Joel Knight as Senior Vice President of Customer Experience - www.newswire.com",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdEZ2LXFoNjh2dWJQQVF2QVFRMmdDN3FoM0pDR2d6VE0xR2NzZU00X0hGVEZBVHd0RG9LeTBpMUNYcm5KRzN3a29mMk5NNE5LZzN1SmlUczZsemVBbnhVQU5HblByb2U1S2NRRW83TGNnR0Fwel9DM191akRuWXlSM1Z6NHlFVUJjS0ctN29tdUFKTFNTckp1aWJEVzlTajNCZERoUGtMakpENTAwSXhTT3owTzVSbkZiME1IWnV2dDhYN2R3LUIzenk4SzdjRmJRdWxINHNJMUxPTG1sVElkbDY0QUg?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-08T14:00:00+00:00",
+    "raw_text": "GrowthZone Appoints Joel Knight as Senior Vice President of Customer Experience www.newswire.com",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "GrowthZone Appoints Joel Knight as Senior Vice President of Customer Experience www.newswire.com"
   },
   {
     "title": "Deploying Salesforce's Native Contact Center Globally - CX Today",
@@ -4034,40 +4187,20 @@
     "summary": "Hexaware Wins 2026 ISG Star of Excellence Award for Customer Experience Machine Maker"
   },
   {
-    "title": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s - 매일경제",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zVTI3Y09uNFgtcUE1NWw0aFl3Ym1jeEUyWVJHaHJxMEFPODRWR2J0YmUzMi01VzdjZ2xDbWxjNlpuT3IxS1BIY1BKZlQtT3AtWlhB?oc=5",
+    "title": "Amazon thanking drivers via customer appreciation - Retail Customer Experience",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFk4Ui04UkZmVDZURUIzWF9qNlB3cmVlXzJMVkZzN2FtSDZhYkh0Qy1uVTlUaDd2cmpxR2pzcC1IWGU5V051OE9fWllLeWkwNFpaMVhSZGhFTU5CUHdmbTNjeVpXaGpUQ0hRVWJPTkFUckhYM2lVWHNLSzMwWUhrVGtxZC1HODY3bGppazRoOUpDYy1YMnlRRl80MEE?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-08T05:30:25+00:00",
-    "raw_text": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s 매일경제",
-    "categories": [
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "launches"
-      ],
-      "Digital Customer Experience": [
-        "conversational ai"
-      ]
-    },
-    "summary": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s 매일경제"
-  },
-  {
-    "title": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center - Outsource Accelerator",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjAtVGswMmRvREVRSTdLV25UeVVsMG9qcXROWUJhT3RiQnpGak1YNzlpOU5DUzU4ZWxJeXNWQ2VacGVYS1g3TXJjZ2FIREdVekZWQm12elFBN3R5dDUwUDIwMy1TS09TN25IUkhjYTV3VExyYzZMTXZyaVBrd1BRbWhOdWs?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-07T19:00:00+00:00",
-    "raw_text": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center Outsource Accelerator",
+    "published": "2026-12-07T11:00:00+00:00",
+    "raw_text": "Amazon thanking drivers via customer appreciation Retail Customer Experience",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "contact center"
+        "customer experience"
       ]
     },
-    "summary": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center Outsource Accelerator"
+    "summary": "Amazon thanking drivers via customer appreciation Retail Customer Experience"
   },
   {
     "title": "SK Telecom wins top management award for customer experience - The Korea News Plus",
@@ -4106,20 +4239,40 @@
     "summary": "Datatel and IPPay Webinar: Connecting Payment Workflows, Customer Experience and Staff Productivity PR Underground"
   },
   {
-    "title": "Amazon thanking drivers via customer appreciation - Retail Customer Experience",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFk4Ui04UkZmVDZURUIzWF9qNlB3cmVlXzJMVkZzN2FtSDZhYkh0Qy1uVTlUaDd2cmpxR2pzcC1IWGU5V051OE9fWllLeWkwNFpaMVhSZGhFTU5CUHdmbTNjeVpXaGpUQ0hRVWJPTkFUckhYM2lVWHNLSzMwWUhrVGtxZC1HODY3bGppazRoOUpDYy1YMnlRRl80MEE?oc=5",
+    "title": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center - Outsource Accelerator",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjAtVGswMmRvREVRSTdLV25UeVVsMG9qcXROWUJhT3RiQnpGak1YNzlpOU5DUzU4ZWxJeXNWQ2VacGVYS1g3TXJjZ2FIREdVekZWQm12elFBN3R5dDUwUDIwMy1TS09TN25IUkhjYTV3VExyYzZMTXZyaVBrd1BRbWhOdWs?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-07T11:00:00+00:00",
-    "raw_text": "Amazon thanking drivers via customer appreciation Retail Customer Experience",
+    "published": "2026-12-07T19:00:00+00:00",
+    "raw_text": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center Outsource Accelerator",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "customer experience"
+        "contact center"
       ]
     },
-    "summary": "Amazon thanking drivers via customer appreciation Retail Customer Experience"
+    "summary": "MUFG Bank to bring Amazon Connect to 2,500-seat contact center Outsource Accelerator"
+  },
+  {
+    "title": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zVTI3Y09uNFgtcUE1NWw0aFl3Ym1jeEUyWVJHaHJxMEFPODRWR2J0YmUzMi01VzdjZ2xDbWxjNlpuT3IxS1BIY1BKZlQtT3AtWlhB?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-08T05:30:25+00:00",
+    "raw_text": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s 매일경제",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "launches"
+      ],
+      "Digital Customer Experience": [
+        "conversational ai"
+      ]
+    },
+    "summary": "Hyundai Home Shopping Launches Conversational AI for Shoppers in Their 50s and 60s 매일경제"
   },
   {
     "title": "Tech outages drove Costco sales in November - Retail Customer Experience",
@@ -4136,27 +4289,6 @@
       ]
     },
     "summary": "Tech outages drove Costco sales in November Retail Customer Experience"
-  },
-  {
-    "title": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption - PropNewsTime",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYzBzY2lDbVctemV2SmdoQ3JnSHh2RFprWno4a2RsTWFKRHRXUERUNkY4bGI4dVBPbFV4QjY0dUxSci0zcFlCXy12b2dqSU82U29ZX0Rwa0kwb0g5ZWR4SUpGLUVyOUFna29MSFhxR21pYmRkU0NzWmFIajQwSmlSa1k5czlERTFza21adEJ2T0RJY2FhRXd1U1JYTzRGWDdJdjJkZUFDckVYOUMtQm1zN2xzNXo3S1JWZHJUVEV1WWlNS1k4ODZXaTh3QU02YUxjSTFrakVvdGs3c3NnQThaWWV6R0N5aDkycWs5MVpYd0E2LXpURVE?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-08T07:18:16+00:00",
-    "raw_text": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption PropNewsTime",
-    "categories": [
-      "Cloud Infrastructure",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "google cloud"
-      ],
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption PropNewsTime"
   },
   {
     "title": "917Ventures partners with Fuchsia Retail to bring AI customer experience solutions to PH enterprises - marketech apac",
@@ -4211,10 +4343,31 @@
     "summary": "AI shopping assistants are grading your return policy Retail Customer Experience"
   },
   {
+    "title": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption - PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYzBzY2lDbVctemV2SmdoQ3JnSHh2RFprWno4a2RsTWFKRHRXUERUNkY4bGI4dVBPbFV4QjY0dUxSci0zcFlCXy12b2dqSU82U29ZX0Rwa0kwb0g5ZWR4SUpGLUVyOUFna29MSFhxR21pYmRkU0NzWmFIajQwSmlSa1k5czlERTFza21adEJ2T0RJY2FhRXd1U1JYTzRGWDdJdjJkZUFDckVYOUMtQm1zN2xzNXo3S1JWZHJUVEV1WWlNS1k4ODZXaTh3QU02YUxjSTFrakVvdGs3c3NnQThaWWV6R0N5aDkycWs5MVpYd0E2LXpURVE?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-08T07:18:16+00:00",
+    "raw_text": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption PropNewsTime",
+    "categories": [
+      "Cloud Infrastructure",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "google cloud"
+      ],
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "LTM opens Gemini Customer Experience Center in Bengaluru with Google Cloud to accelerate enterprise AI adoption PropNewsTime"
+  },
+  {
     "title": "Ecommerce logistics firm welcomes head of customer experience and onboarding - Insider Media Ltd",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3NlZ1ltSEZTbWpteU9Mc3F5ekh0TDhqM25pY3hQN2tPX21CSXF0WThwcE5UWkR5Yl9MQzU4SFJLd3c2SnRvNE5BWWd1Y3JlZmMzVV9wdnFVQW1fN3h5OWdSRW56cnVKekdXNlRKb1RDRFJWWHROSmtGVU1MQ2d6cE1EOWFiNjMtVVRQdmRudXlTWjRVVlBBcklEcl9sVFVOMDFvSXljRm15MV9jWEFiUTdxQ2xLODRuc0VTTjdn?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-08T08:16:43+00:00",
+    "published": "2026-12-08T08:21:10+00:00",
     "raw_text": "Ecommerce logistics firm welcomes head of customer experience and onboarding Insider Media Ltd",
     "categories": [
       "Digital Customer Experience"
