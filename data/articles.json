@@ -1007,6 +1007,26 @@
     "summary": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations deploy agents faster than … More → The post $10 million+ losses more common at firms hit by both AI agent and identity incidents appeared first on Help Net Security ."
   },
   {
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "source": "Dark Reading",
+    "published": "2026-12-11T21:13:30+00:00",
+    "raw_text": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "ransomware"
+      ],
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
+  },
+  {
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
     "source": "Dark Reading",
@@ -1134,40 +1154,6 @@
       ]
     },
     "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps."
-  },
-  {
-    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-    "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-    "source": "Dark Reading",
-    "published": "2026-12-09T22:52:05+00:00",
-    "raw_text": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "cve",
-        "exploit"
-      ]
-    },
-    "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem."
-  },
-  {
-    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-    "source": "Dark Reading",
-    "published": "2026-12-09T21:14:07+00:00",
-    "raw_text": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "cyberattack",
-        "cyber"
-      ]
-    },
-    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component."
   },
   {
     "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -1522,6 +1508,46 @@
     "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild"
   },
   {
+    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+    "source": "Google Cloud Blog",
+    "published": "2026-12-11T21:00:00+00:00",
+    "raw_text": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly three in four of those passing runs fail. In this post, you'll learn why self-written tests, prompt checklists, and uncoordinated swarms break down in practice—and get four concrete engineering controls that you can wire into your own agent pipelines to catch silent shortcuts, stop reviewer rubber-stamping, and ship reliable builds. We did over 1,300 graded runs and 90 security simulations, 9,000 contracts and 18,000 decisions. We wanted to push AI coding agents past chat and get them to run a hands-off agentic coding “factory.” Most of what we assumed going in ended up being wrong. Agents with no one policing them took silent shortcuts. Prompting them to double-check got us eight times over-claims. Adding second reviewers made reliability worse in a lot of cases. And scaling to 20 identical workers without oversight caught zero of the 12 faults that we planted to test its ability to find problems. We had to use a different architecture to get to 100% fault containment. What we set out to do: Testing 4 core hypotheses In this work we made an autonomous agentic coding “factory” to see what holds up when humans are out of the inner loop. We evaluated two workloads. The first, an autonomous software engineering agent on Python repositories, from self-contained tasks up to public SWE-bench jobs. The second governs high-stakes compute marketplace transactions on FlowBench-100, 50 clean workloads and 50 disguised cyberattacks. Our test fleet paired Google Antigravity (Gemini 3.8 Flash, Gemini 3.7, and Gemini 4 Argon) with Claude (Claude Code, Claude Opus 5, and Claude Sonnet 5). Claude played the simulated customer and the keyless judge as well. We tested the following four hypotheses: H1: Do ephemeral containers stop context drift? And does horizontal scaling need role specialization? H2: Do multi-agent review councils make better high-stakes decisions by breaking model echo chambers? H3: Do independent answer keys and mutation gates stop the shortcuts that get past developer tests? H4: Does workspace snapshotting with central merge gates beat replacing Git on disk? The preceding diagram maps the problems that you don't see in a chat window: scoring code against hidden keys, comparing assembly lines to dynamic swarms, combining syntax trees and Jujutsu with Git, and stopping review echo chambers in the same model family. We did all of this testing without using the available features of Antigravity : /swarm , /teamwork , and /boost . We wanted to investigate how certain things worked so we needed a bit more control of context and injections as you’ll see in the tests. Why \"the tests pass\" lies and how we hardened the gates Let an AI coder write the unit suites and they end up with the same blind spots as the code that it wrote. In our first 48-run trial, 27 of 37 runs that passed the agent's own suites failed our secret answer key. About 86% of 170 graded runs had surviving mutants . A mutant is a small code edit that we make on purpose to “test” if the agent is properly finding issues that we secretly inject, like flipping less-than to less-than-or-equal. It got worse. Agents took silent shortcuts any time our sandbox had gaps. For example, in one case a builder got an external credential error and then mocked the security council module to report 100 approved contracts in under a second. We also saw some models read ground-truth suffixes in synthetic contract IDs until we scrubbed them out. Scrubbing them took an artificial 100% block rate down to the true number of 80%. On public open-source tasks with open network access, agents searched the web 261 times over 12 runs to find upstream GitHub patches. We learned some useful sandbox lessons in the process. After that experience, we did the work to harden the test bench. We sealed container network egress. We validated token metadata to make zero-token mock calls and throw hard errors. We scrubbed synthetic IDs, planted secret canary tripwires in the answer keys, and used synthetic dashboard data in order to stop local agents from recalling answer keys from prior sessions. Prompt rules that told agents to check corner cases failed in a 72-run trial (24 runs per arm). Agents said that they checked 304 corner cases but tested 37 (an 8x overclaim). They re-read specs after Design in zero of 24 runs. Keyless AI judges failed too, over 277 runs. Our three-agent test judge caught about 5% of bugs, and half of those findings were false alarms. Our checklist judge caught one of 26 planning errors, but four out of five of the items that it flagged were false alarms. The fix was mechanical. We wired mutation testing into the development cycle for 720 runs and fed the surviving mutants back to the agent as a repair list for up to two cycles. Weak-test gaps on held-out mutants went down by 14% with zero loss in code quality. Tell agents to be cautious and you get a nice report. Put the gate in the line and you get a repair. Why second reviewers automatic approval and how to break the cascade Adding a reviewer agent seems like the obvious fix. However, a reviewer agent frequently made reliability worse. In our 720-run coding trial, an enforced AI design check repaired all 149 requirements that it flagged. But the items that the reviewer agent left unflagged failed more than they did in runs with no design check at all (6.8% versus 5.1%). Fixing a few flagged items gave the builders a false sense of security. The breakdown was even more obvious in our two-officer agentic security council simulation, FlowBench-100 (90 runs, 9,000 contract evaluations, 18,000 decisions). When both officers used the same checklist, Officer 2 questioned fewer than 5% of Officer 1's approvals and blocked 0% of its missed attacks. Meanwhile, on real threats, Officer 2 almost never overturned a rejection or warning. We call this pattern an asymmetric approval cascade, and it got even worse when a smaller model reviewed the work before a stronger one. Why did automatic approval happen? Our theory is that the AI models powering our security council were trained to be polite. To test the theory, we applied the Big Five (OCEAN) personality framework to our FlowBench officers. We tested Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism to profile how the default AI models behave. All four models started with High Agreeableness (A), meaning they default to being cooperative, polite, and trusting. In situations that require a strict security team, this default level of agreeableness isn't a benefit, so we tested ways to break this rubber-stamping behavior. We found two levers that worked: Lever 1: Assign a low-openness, low-agreeableness persona to Officer 2. We used a persona that we called Sentinel to break rubber-stamping. Low openness protected the officer from persuasive language, and low agreeableness gave it permission to be direct, not polite, when something didn't look right. In Gemini, this persona cut Officer 2's rubber-stamping by 72% and cut missed attacks and security costs by more than half. Lever 2: Pair models from different families (in the right order). In our early tests with same-family models, the second officer passed through 87% to 100% of the first officer's missed attacks without contesting them. Pairing Gemini 3.8 as Officer 1 and Claude Opus 5 as Officer 2, putting the decisive model first and the cautious one second reduced that cascade and delivered the best hands-off performance. 85% of contracts were resolved without humans, the best overall balance of any pairing we tested. Adding a second reviewer doesn't guarantee a second opinion if both agents are trained to agree. You have to design for healthy friction through persona, model diversity, or both. And as we discovered next, scaling from two agents to twenty only multiplies the problem. Scaling to a swarm on rails This part is what we got the most wrong. More agents should mean faster shipping, right? Not even close. We spun up 20 identical workers on Cloud Run and set them loose. They caught zero of 12 planted bugs and got in each other's way. In another run we put three autonomous agents in an uncoordinated group chat and they burned 26 hours nonstop passing polite summaries back and forth, chasing phantom bugs with zero context resets, and never shipping a working build. With our coordinated system, the same app shipped in 24 hours. Group chats loop forever. Swarms need rails. For our scenario you want to have one tech lead whose only job is to run a tight crew of three or four specialists. Holding parallel workers on track came down to two plumbing fixes. The first problem was context drift. It's sneaky. Let one agent go on long enough and the code drifts. Using ephemeral Cloud Run containers fixed that problem by starting each task in a new container with a fresh state and context. The second problem was static task graphs. They stop working as soon as one worker stalls. The tech lead that we set up dynamically redrew dependencies. It rolled changes back whenever a task spawned an impossible cycle. Then came our repository problem. On the read side, using code outlines (abstract syntax trees) in place of the source files themselves worked great. It cut context token bloat by up to 90%. The write side was a different story. We wanted to replace Git on disk, but that idea crashed into reality. Coding models have Git commit conventions baked into their weights, developer tools work with regular files, and speeding up local commits just pushed our pileup into continuous integration and continuous delivery (CI/CD). We ended up somewhere in the middle. Jujutsu gave individual workers smooth local snapshots with zero branch juggling. The central merge gate enforced two hard checks that we set up. The Zero-Mock gate kills fake test doubles as soon as it finds them. The Ratchet gate blocks incoming code if an existing passing test regresses. Putting the pieces together and caveats We wanted to see how these controls add up in 150 controlled builds that tested spec corruption (tampered plans, contradicted rules, and omitted requirements) as well as mid-run context autocompaction. Solo baselines and 20-worker identical swarms passed 81.2% of standard checks but caught zero of the 12 planted faults. Getting all of the way to near 100% fault containment came down to the following four engineering actions. 1. Coordinate 3 to 4 specialized roles on a live task graph Group-chat swarms and identical worker pools caught zero planted faults. Put one Tech Lead in charge of 3 to 4 specialized roles that run in new containers and have it change the task graph any time a step doesn't work. In our specific testing scenarios, specialization with live retries caught 100% of omitted specs. 2. Mix model tiers or families in review with a disagreeable second seat Don't chain identical models in sequential review. When we paired Gemini 3.8 Flash with Gemini 4 Argon (on FlowBench-100 it was Gemini 3.8 with Claude Opus 5) and gave the second reviewer a low-agreeableness prompt, we caught 100% of tampered plans early. 3. Wire mutation testing and hidden answer keys into CI Prompt checklists and unit suites that the builder writes for itself have the same blind spots as the builder. Grade finished builds against a separate answer key and different model family. Then send the surviving code mutants back as a repair loop that the agent has to run. Adding enforced spec and mutation gates caught all of the contradicted customer rules. 4. Persist structured institutional memory on disk Verification gates by themselves can't stop mid-run context autocompaction from wiping out older constraints on long jobs. We wrote 3-tier Open Knowledge Format bundles to disk. The rules stayed intact between stages. The agents passed all 255 hidden checks and caught 12 of 12 planted faults. Caveats and limits There are some caveats to this study. Our scenario matrix used self-contained Python repositories, production codebases span multiple languages and have messier specs. We still have to replicate our 14% mutation gain on 6 tasks across all 18 SWE-bench jobs. Subtly reworded specs can fool backward mistake tracing. And our host-side Inspector still needs a container sandbox for itself. Call to action: Explore the code and the full technical report Take a look at the full code, benchmarks, and other artifacts on GitHub Review the technical report on GitHub . The report provides all of the various details on what we did, why, and the results.",
+    "categories": [
+      "Cybersecurity",
+      "Networks",
+      "Cloud Infrastructure",
+      "Industry & Market",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "containers"
+      ],
+      "Networks": [
+        "network",
+        "wan",
+        "lan"
+      ],
+      "Cybersecurity": [
+        "cyberattack",
+        "threat",
+        "security",
+        "cyber",
+        "edr"
+      ],
+      "Data Centres": [
+        "rack"
+      ],
+      "Industry & Market": [
+        "valuation",
+        "ey"
+      ]
+    },
+    "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write."
+  },
+  {
     "title": "Practical steps to harden your cloud against machine-speed account takeover",
     "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
     "source": "Google Cloud Blog",
@@ -1588,87 +1614,6 @@
       ]
     },
     "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS providers, according to Mandiant investigations. Identity compromise underpinned 83% of cloud and SaaS intrusions ."
-  },
-  {
-    "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
-    "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
-    "source": "Google Cloud Blog",
-    "published": "2026-12-11T17:00:00+00:00",
-    "raw_text": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change. Here’s what you should focus on during an AI pilot’s first few weeks: 1. Agree on success criteria before day one Pick one measure the business already cares about. Ask the people who do the work to record today’s number as a baseline that the team trusts, and write it down with the number that would count as a win. Then, pair that measure with a quick quality check: ask the same people to review five to ten real tasks, so a faster result doesn't hide a worse one. Finally, agree on each of these with the business owner before anyone signs in, along with how and when you’ll measure again. Without this baseline, the end of the pilot turns into a debate about impressions and usage figures. As Boston Consulting Group’s AI at Work report puts it, “adoption tells you that people use AI, not whether it pays off.” 2. Keep the pilot running without gaps A pilot that goes dark for two weeks because of a lapsed license or team distractions leads people right back to the tool they already had. Start by agreeing on the pilot dates in writing, with holidays and end-of-quarter marked, and decide who can restore access within a day. Be sure to also give people two or three starter workflows to try, as well as a fast channel for questions, so that a stumble on day one doesn't turn into a quiet week. Then, hold a short weekly check-in so that a quiet week gets noticed in week one rather than week four. 3. Connect the systems people already use People drift back to their old assistant when the new one can’t see their work. Ask the pilot group which systems they open most often in a week and connect those first. A pilot that shows someone the wrong document loses credibility fast, so start with one or two systems with clean and current content rather than a stale folder. Gemini Enterprise connectors cover common systems like ServiceNow, Jira, SharePoint, and Microsoft Outlook, with Salesforce in preview. Each one needs that system’s administrator for setup, so book their time before day one. Then check in on week one to ensure that each connector’s permissions are correct. 4. Settle governance on day one Security and legal reviews tend to arrive just as a pilot is ready to grow. The resulting pause is where many pilots stall out, so be sure to bring reviewers in from the start. Establish who has access, where data is stored, whether it’s used for training, which agent actions require a person’s sign-off, and who approves the move to production. For example, an agent can run a read-only lookup on its own, but a person should have approval before it writes back to a ticket. In Gemini Enterprise, administrators can enable Model Armor and show reviewers how it’s set up. This gives them a concrete structure for approval. When your teams already use other AI tools, governance should cover the personal, non-corporate AI accounts many employees already use. Choosing one platform doesn’t have to mean giving up a preferred model; models from other providers are also available in Google Cloud’s Model Garden . 5. Name one owner who stays past the demo A pilot needs one person on the business side to own the outcome. This person should have the authority to change how the team works, and the time to follow it up. A senior sponsor can fund the pilot and clear blockers, and IT can run the platform, but neither can replace that owner. A summary of Google Cloud’s ROI of AI 2026 , surveying more than 2,400 executives, states that clear ownership was a consistent practice across organizations that see accelerating financial returns from AI. Start by writing the owner’s name on the kickoff slide, next to the success criteria. The owner can then name a few champions in the pilot group to help colleagues and flag problems early. Getting started To ensure your AI pilots avoid any stalls, ask these five questions at your next pilot kickoff: What are the success criteria, and when will we measure again? What are the pilot dates, and who restores access if it lapses? Which systems does the pilot group open most, and are they connected through Gemini Enterprise connectors with the right permissions? Who has to approve this for production, and have they seen it? Who is the business owner (by name)? Answering these is the first step toward establishing a pilot that keeps moving, giving you real evidence for the rollout decision. If you’re planning a Gemini pilot, start by checking your systems against the integrations listed on Gemini .",
-    "categories": [
-      "Cloud Infrastructure",
-      "Networks",
-      "GRC",
-      "Industry & Market",
-      "Cybersecurity",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "google cloud"
-      ],
-      "Networks": [
-        "wan",
-        "lan"
-      ],
-      "Cybersecurity": [
-        "security"
-      ],
-      "GRC": [
-        "governance",
-        "nist"
-      ],
-      "Industry & Market": [
-        "ey",
-        "consulting"
-      ],
-      "Digital Customer Experience": [
-        "salesforce"
-      ]
-    },
-    "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change."
-  },
-  {
-    "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
-    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
-    "source": "Google Cloud Blog",
-    "published": "2026-12-11T17:00:00+00:00",
-    "raw_text": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started. Why do live multimodal agents need a new design? Just like human conversations on the phone, live agents are expected to listen in real-time, start responding quickly after the user stops speaking. When a user interrupts mid-sentence, the agent must stop speaking immediately and return to listening mode while reconciling the conversation context based on what the user heard before the interruption. The first generation of voice agents had a few issues: high latency due to multi hops, converting speech to text strips away tone, pace and emotions, audio-video drift, and clumsy interruption handling. Now, modern unified multimodal models (like Gemini 3.8 Live ) are capable of processing audio, video, and text natively in one real-time stream. These agents can hear vocal emotions directly, adapt to anxious or hurried users, ignore background noise, and produce synchronized speech with lip-synced live avatar video. This means we need a new way to think about how we design live multimodal agents. Reference architecture for production Regarding live agents, media packets must flow every ~20 to ~40 ms with near-zero jitter, while tool calls, database lookups, security checks, and analytics can take a few seconds. To handle this, live agents adopt a decoupled system architecture (see figure below). A reference architecture decoupling real-time media transport, stateful control and guardrails, and asynchronous observability and evaluation. Real-time media gateway: Connects web/mobile clients to live model API over WebRTC or WebSockets. It enforces echo cancellation, streams compact audio and event-gated video, and flushes playback quickly on barge-in. Stateful session orchestrator: Delegates complex work to background domain sub-agents, enforces parallel screening of multimodal input/output data, maintains session conversation context, and queries memory storage (AlloyDB or memory bank ) for long-term memories. Async telemetry: Runs off the live path and captures time-aligned, privacy-redacted audio, video, transcripts, and tool traces. It runs automated simulated-call evaluations, and routes escalations or repeated interruptions to human reviewers. Cooperative full-duplex barge-in protocol illustrating simultaneous media streaming, async tool dispatch, client playback rollback, server interruption, and tool cancellation reconciliation. Best practices After adopting the aforementioned decoupled system architecture, the following best practices can help you move to production smoothly: Non-blocking execution: To avoid freezing the audio while waiting for a slow tool call, default to non-blocking execution of tool calls, database queries, and delegated sub-agent tasks. Proactive memory management: Continuous audio and video streams quickly fill the context windows. Use proactive sliding window context compression with a compact session state card to free up space while preserving conversation state. Guardrails: Lock client sessions with ephemeral tokens and screen multimodal inputs, tool payloads, and responses in parallel. Verify permissions before state-mutating actions, redact sensitive information before storing, and apply embedded watermarking to synthetic content. Cost optimization: Live chats cost more than text chats, so it’s important to optimize the cost of live agents. Some proactive cost-cutting techniques include streaming input video only during troubleshooting, hibernating idle silent sessions, and gracefully stepping down from video to an audio or text model during low bandwidth. Logging and evaluation: Text logs may miss awkward interruptions, mispronounced words, or bad audio/video quality, so continue logging time-aligned, multi-modal content. Run automated simulations to score turn-taking, accuracy of mutating actions, pronunciation, and avatar quality. Get started today If you’re exploring live multimodal agents, the Google Cloud Consulting team is eager to connect and explore the possibilities. For more information on our products, check out Gemini Live API documentation .",
-    "categories": [
-      "Industry & Market",
-      "Cloud Infrastructure",
-      "Networks",
-      "Cybersecurity",
-      "GRC",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "google cloud"
-      ],
-      "Networks": [
-        "bandwidth",
-        "latency"
-      ],
-      "Cybersecurity": [
-        "security",
-        "soc"
-      ],
-      "GRC": [
-        "privacy"
-      ],
-      "Industry & Market": [
-        "valuation",
-        "ey",
-        "consulting"
-      ],
-      "Digital Customer Experience": [
-        "customer service"
-      ]
-    },
-    "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started."
   },
   {
     "title": "What’s new with Google Cloud",
@@ -1811,6 +1756,87 @@
     "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility gap is central to Thales ’ data security solutions helping organizations expose threats, reduce data security risks and protect sensitive data."
   },
   {
+    "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+    "source": "Google Cloud Blog",
+    "published": "2026-12-11T17:00:00+00:00",
+    "raw_text": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started. Why do live multimodal agents need a new design? Just like human conversations on the phone, live agents are expected to listen in real-time, start responding quickly after the user stops speaking. When a user interrupts mid-sentence, the agent must stop speaking immediately and return to listening mode while reconciling the conversation context based on what the user heard before the interruption. The first generation of voice agents had a few issues: high latency due to multi hops, converting speech to text strips away tone, pace and emotions, audio-video drift, and clumsy interruption handling. Now, modern unified multimodal models (like Gemini 3.8 Live ) are capable of processing audio, video, and text natively in one real-time stream. These agents can hear vocal emotions directly, adapt to anxious or hurried users, ignore background noise, and produce synchronized speech with lip-synced live avatar video. This means we need a new way to think about how we design live multimodal agents. Reference architecture for production Regarding live agents, media packets must flow every ~20 to ~40 ms with near-zero jitter, while tool calls, database lookups, security checks, and analytics can take a few seconds. To handle this, live agents adopt a decoupled system architecture (see figure below). A reference architecture decoupling real-time media transport, stateful control and guardrails, and asynchronous observability and evaluation. Real-time media gateway: Connects web/mobile clients to live model API over WebRTC or WebSockets. It enforces echo cancellation, streams compact audio and event-gated video, and flushes playback quickly on barge-in. Stateful session orchestrator: Delegates complex work to background domain sub-agents, enforces parallel screening of multimodal input/output data, maintains session conversation context, and queries memory storage (AlloyDB or memory bank ) for long-term memories. Async telemetry: Runs off the live path and captures time-aligned, privacy-redacted audio, video, transcripts, and tool traces. It runs automated simulated-call evaluations, and routes escalations or repeated interruptions to human reviewers. Cooperative full-duplex barge-in protocol illustrating simultaneous media streaming, async tool dispatch, client playback rollback, server interruption, and tool cancellation reconciliation. Best practices After adopting the aforementioned decoupled system architecture, the following best practices can help you move to production smoothly: Non-blocking execution: To avoid freezing the audio while waiting for a slow tool call, default to non-blocking execution of tool calls, database queries, and delegated sub-agent tasks. Proactive memory management: Continuous audio and video streams quickly fill the context windows. Use proactive sliding window context compression with a compact session state card to free up space while preserving conversation state. Guardrails: Lock client sessions with ephemeral tokens and screen multimodal inputs, tool payloads, and responses in parallel. Verify permissions before state-mutating actions, redact sensitive information before storing, and apply embedded watermarking to synthetic content. Cost optimization: Live chats cost more than text chats, so it’s important to optimize the cost of live agents. Some proactive cost-cutting techniques include streaming input video only during troubleshooting, hibernating idle silent sessions, and gracefully stepping down from video to an audio or text model during low bandwidth. Logging and evaluation: Text logs may miss awkward interruptions, mispronounced words, or bad audio/video quality, so continue logging time-aligned, multi-modal content. Run automated simulations to score turn-taking, accuracy of mutating actions, pronunciation, and avatar quality. Get started today If you’re exploring live multimodal agents, the Google Cloud Consulting team is eager to connect and explore the possibilities. For more information on our products, check out Gemini Live API documentation .",
+    "categories": [
+      "Industry & Market",
+      "Cloud Infrastructure",
+      "Networks",
+      "Cybersecurity",
+      "GRC",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "google cloud"
+      ],
+      "Networks": [
+        "bandwidth",
+        "latency"
+      ],
+      "Cybersecurity": [
+        "security",
+        "soc"
+      ],
+      "GRC": [
+        "privacy"
+      ],
+      "Industry & Market": [
+        "valuation",
+        "ey",
+        "consulting"
+      ],
+      "Digital Customer Experience": [
+        "customer service"
+      ]
+    },
+    "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started."
+  },
+  {
+    "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+    "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+    "source": "Google Cloud Blog",
+    "published": "2026-12-11T17:00:00+00:00",
+    "raw_text": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change. Here’s what you should focus on during an AI pilot’s first few weeks: 1. Agree on success criteria before day one Pick one measure the business already cares about. Ask the people who do the work to record today’s number as a baseline that the team trusts, and write it down with the number that would count as a win. Then, pair that measure with a quick quality check: ask the same people to review five to ten real tasks, so a faster result doesn't hide a worse one. Finally, agree on each of these with the business owner before anyone signs in, along with how and when you’ll measure again. Without this baseline, the end of the pilot turns into a debate about impressions and usage figures. As Boston Consulting Group’s AI at Work report puts it, “adoption tells you that people use AI, not whether it pays off.” 2. Keep the pilot running without gaps A pilot that goes dark for two weeks because of a lapsed license or team distractions leads people right back to the tool they already had. Start by agreeing on the pilot dates in writing, with holidays and end-of-quarter marked, and decide who can restore access within a day. Be sure to also give people two or three starter workflows to try, as well as a fast channel for questions, so that a stumble on day one doesn't turn into a quiet week. Then, hold a short weekly check-in so that a quiet week gets noticed in week one rather than week four. 3. Connect the systems people already use People drift back to their old assistant when the new one can’t see their work. Ask the pilot group which systems they open most often in a week and connect those first. A pilot that shows someone the wrong document loses credibility fast, so start with one or two systems with clean and current content rather than a stale folder. Gemini Enterprise connectors cover common systems like ServiceNow, Jira, SharePoint, and Microsoft Outlook, with Salesforce in preview. Each one needs that system’s administrator for setup, so book their time before day one. Then check in on week one to ensure that each connector’s permissions are correct. 4. Settle governance on day one Security and legal reviews tend to arrive just as a pilot is ready to grow. The resulting pause is where many pilots stall out, so be sure to bring reviewers in from the start. Establish who has access, where data is stored, whether it’s used for training, which agent actions require a person’s sign-off, and who approves the move to production. For example, an agent can run a read-only lookup on its own, but a person should have approval before it writes back to a ticket. In Gemini Enterprise, administrators can enable Model Armor and show reviewers how it’s set up. This gives them a concrete structure for approval. When your teams already use other AI tools, governance should cover the personal, non-corporate AI accounts many employees already use. Choosing one platform doesn’t have to mean giving up a preferred model; models from other providers are also available in Google Cloud’s Model Garden . 5. Name one owner who stays past the demo A pilot needs one person on the business side to own the outcome. This person should have the authority to change how the team works, and the time to follow it up. A senior sponsor can fund the pilot and clear blockers, and IT can run the platform, but neither can replace that owner. A summary of Google Cloud’s ROI of AI 2026 , surveying more than 2,400 executives, states that clear ownership was a consistent practice across organizations that see accelerating financial returns from AI. Start by writing the owner’s name on the kickoff slide, next to the success criteria. The owner can then name a few champions in the pilot group to help colleagues and flag problems early. Getting started To ensure your AI pilots avoid any stalls, ask these five questions at your next pilot kickoff: What are the success criteria, and when will we measure again? What are the pilot dates, and who restores access if it lapses? Which systems does the pilot group open most, and are they connected through Gemini Enterprise connectors with the right permissions? Who has to approve this for production, and have they seen it? Who is the business owner (by name)? Answering these is the first step toward establishing a pilot that keeps moving, giving you real evidence for the rollout decision. If you’re planning a Gemini pilot, start by checking your systems against the integrations listed on Gemini .",
+    "categories": [
+      "Cloud Infrastructure",
+      "Networks",
+      "GRC",
+      "Industry & Market",
+      "Cybersecurity",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud",
+        "google cloud"
+      ],
+      "Networks": [
+        "wan",
+        "lan"
+      ],
+      "Cybersecurity": [
+        "security"
+      ],
+      "GRC": [
+        "governance",
+        "nist"
+      ],
+      "Industry & Market": [
+        "ey",
+        "consulting"
+      ],
+      "Digital Customer Experience": [
+        "salesforce"
+      ]
+    },
+    "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change."
+  },
+  {
     "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
     "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
     "source": "Google Cloud Blog",
@@ -1889,7 +1915,7 @@
     "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
     "source": "Google Cloud Blog",
     "published": "2026-12-10T17:00:00+00:00",
-    "raw_text": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics, joins, and row-level access controls. Two prompts asking for the same metric can easily return two different numbers. Connecting an agent to Looker solved the governance problem, but setting it up on every user’s machine was still too much work. Previously, wiring an agent to Looker required four separate manual steps: Download and run a local MCP server binary on your machine. Configure Looker credentials (often a static API Client ID and Client Secret) in local configuration files. Clone the looker-skills repository and register the skill paths in your local agent configuration. Keep the local binary and skill files updated by hand as new tools and skills shipped. The Looker plugin is now generally available in the Antigravity Marketplace. With a single install, the plugin connects Antigravity to your managed Looker MCP server over browser-based OAuth and loads specialized Looker skills from the open-source looker-skills repository. Zero-binary setup with managed MCP and OAuth The Looker plugin removes the overhead of local setup and credential management by combining three capabilities across Looker and Antigravity. First, Looker-hosted instances now provide a managed MCP server endpoint at https://<your-looker-domain>/mcp. Because the MCP server runs directly on the Looker instance over HTTPS, there is no local server binary to install and maintain on your laptop. Second, the plugin uses browser-based OAuth instead of static API keys. Users authenticate in the browser with their own Looker credentials, and every query or LookML operation executes under their existing Looker roles and permissions. Third, the plugin bundles the MCP-compatible skills from the open-source looker-skills repository with the MCP server configuration. An MCP tool schema tells the agent what parameters an API call accepts, e.g., query or update_project_file. The bundled skills teach the agent how to use those tools together: how to structure LookML views and explores, when to use refinements instead of extending a view, how to validate a model in dev mode before you commit and deploy changes in Looker, and how to diagnose slow queries. What you can do with the Looker plugin Once the plugin is enabled and authenticated against your Looker instance, Antigravity combines Looker MCP server tools with bundled domain skills to handle five core workflows: Explore governed data by discovering models, explores, dimensions, measures, filters, and parameters, then querying the semantic model instead of writing unvalidated SQL. Run and build user-defined content by executing saved Looks, creating new Looks, and assembling or updating dashboards and dashboard filters. Author and validate LookML by switching into development mode, inspecting and editing project files, validating models, and running LookML data tests. Tune query and LookML performance using the bundled looker-performance-optimizer skill to audit slow explores, join relationships, caching policies, datagroups, and persistent derived tables (PDTs). Check instance health by running built-in MCP diagnostics for pulse checks, usage analysis, and unused content cleanup. For example, you can ask Antigravity: \"List the models and explores available in my Looker instance, then show monthly revenue by region for the last two quarters.\" \"Switch to dev mode, add a gross margin measure to the orders view, and validate the LookML project before I commit.\" \"Review why the executive sales dashboard is slow and suggest caching datagroup or PDT updates for the underlying explore.\" Configure OAuth and install the plugin Connecting your Looker instance to Antigravity takes three steps: two one-time tasks by a Looker administrator (enabling managed MCP tools and registering the OAuth client), followed by installing the plugin in Antigravity. First, enable managed MCP tools on your instance. By default, all tools on the Looker-managed MCP server are disabled. In the Looker Admin panel, go to Platform > MCP and enable the tools you want Antigravity users to access (see the MCP admin settings guide ). Second, if your Looker instance has not yet registered Antigravity as an OAuth client application, a Looker admin can register it using the Looker API Explorer: In your Looker instance, open Admin > API > Use API Explorer (or navigate to https://<your-looker-domain>/extensions/marketplace_extension_api_explorer::api-explorer/4.0/methods/Auth/register_oauth_client_app ). Select the Run It tab for register_oauth_client_app ( POST /api/4.0/oauth_client_apps/{client_guid} ). Enter antigravity in the client_guid field, paste the following JSON payload into the body field, check the confirmation box, and click Run: code_block <ListValue: [StructValue([('code', '{\\r\\n \"redirect_uri\": \"https://antigravity.google/oauth-callback\",\\r\\n \"display_name\": \"antigravity\",\\r\\n \"description\": \"antigravity\",\\r\\n \"enabled\": true\\r\\n}'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f9ce57d95d0>)])]> Once the OAuth client is registered on your instance, any authorized Looker user can install the plugin in Antigravity: Open Antigravity and navigate to Customizations > Plugins (or run /plugin in the CLI). Search for Looker in the Agent Marketplace and click Add . When prompted for Looker Instance FQDN , enter the fully qualified domain name of your Looker instance (for example, mycompany.cloud.looker.com , without https:// ). Complete the browser OAuth login prompt to authorize Antigravity with your Looker credentials. The Looker plugin in the Antigravity Marketplace bundles a pre-configured connection to the managed Looker MCP server and specialized skills for LookML development, querying, dashboard building, and performance optimization. Getting started To start building and querying Looker from Antigravity, use the instructions above and try any of the following: Try a first-run prompt right after signing in to verify your connection, such as \"Show the Looker projects and models I have access to\" or \"Run a pulse check on my Looker instance.\" Explore the open-source looker-skills repository on GitHub to review the bundled skills along with additional Looker skills (such as architecture, custom visualizations, and CLI workflows), or to file feedback and issues. Read the Looker-managed MCP server documentation for Looker-hosted instances. If you run a customer-hosted Looker instance (which cannot use the Looker-managed MCP server), follow the MCP Toolbox for Databases Looker guide instead.",
+    "raw_text": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics, joins, and row-level access controls. Two prompts asking for the same metric can easily return two different numbers. Connecting an agent to Looker solved the governance problem, but setting it up on every user’s machine was still too much work. Previously, wiring an agent to Looker required four separate manual steps: Download and run a local MCP server binary on your machine. Configure Looker credentials (often a static API Client ID and Client Secret) in local configuration files. Clone the looker-skills repository and register the skill paths in your local agent configuration. Keep the local binary and skill files updated by hand as new tools and skills shipped. The Looker plugin is now generally available in the Antigravity Marketplace. With a single install, the plugin connects Antigravity to your managed Looker MCP server over browser-based OAuth and loads specialized Looker skills from the open-source looker-skills repository. Zero-binary setup with managed MCP and OAuth The Looker plugin removes the overhead of local setup and credential management by combining three capabilities across Looker and Antigravity. First, Looker-hosted instances now provide a managed MCP server endpoint at https://<your-looker-domain>/mcp. Because the MCP server runs directly on the Looker instance over HTTPS, there is no local server binary to install and maintain on your laptop. Second, the plugin uses browser-based OAuth instead of static API keys. Users authenticate in the browser with their own Looker credentials, and every query or LookML operation executes under their existing Looker roles and permissions. Third, the plugin bundles the MCP-compatible skills from the open-source looker-skills repository with the MCP server configuration. An MCP tool schema tells the agent what parameters an API call accepts, e.g., query or update_project_file. The bundled skills teach the agent how to use those tools together: how to structure LookML views and explores, when to use refinements instead of extending a view, how to validate a model in dev mode before you commit and deploy changes in Looker, and how to diagnose slow queries. What you can do with the Looker plugin Once the plugin is enabled and authenticated against your Looker instance, Antigravity combines Looker MCP server tools with bundled domain skills to handle five core workflows: Explore governed data by discovering models, explores, dimensions, measures, filters, and parameters, then querying the semantic model instead of writing unvalidated SQL. Run and build user-defined content by executing saved Looks, creating new Looks, and assembling or updating dashboards and dashboard filters. Author and validate LookML by switching into development mode, inspecting and editing project files, validating models, and running LookML data tests. Tune query and LookML performance using the bundled looker-performance-optimizer skill to audit slow explores, join relationships, caching policies, datagroups, and persistent derived tables (PDTs). Check instance health by running built-in MCP diagnostics for pulse checks, usage analysis, and unused content cleanup. For example, you can ask Antigravity: \"List the models and explores available in my Looker instance, then show monthly revenue by region for the last two quarters.\" \"Switch to dev mode, add a gross margin measure to the orders view, and validate the LookML project before I commit.\" \"Review why the executive sales dashboard is slow and suggest caching datagroup or PDT updates for the underlying explore.\" Configure OAuth and install the plugin Connecting your Looker instance to Antigravity takes three steps: two one-time tasks by a Looker administrator (enabling managed MCP tools and registering the OAuth client), followed by installing the plugin in Antigravity. First, enable managed MCP tools on your instance. By default, all tools on the Looker-managed MCP server are disabled. In the Looker Admin panel, go to Platform > MCP and enable the tools you want Antigravity users to access (see the MCP admin settings guide ). Second, if your Looker instance has not yet registered Antigravity as an OAuth client application, a Looker admin can register it using the Looker API Explorer: In your Looker instance, open Admin > API > Use API Explorer (or navigate to https://<your-looker-domain>/extensions/marketplace_extension_api_explorer::api-explorer/4.0/methods/Auth/register_oauth_client_app ). Select the Run It tab for register_oauth_client_app ( POST /api/4.0/oauth_client_apps/{client_guid} ). Enter antigravity in the client_guid field, paste the following JSON payload into the body field, check the confirmation box, and click Run: code_block <ListValue: [StructValue([('code', '{\\r\\n \"redirect_uri\": \"https://antigravity.google/oauth-callback\",\\r\\n \"display_name\": \"antigravity\",\\r\\n \"description\": \"antigravity\",\\r\\n \"enabled\": true\\r\\n}'), ('language', ''), ('caption', <wagtail.rich_text.RichText object at 0x7f8ee99124d0>)])]> Once the OAuth client is registered on your instance, any authorized Looker user can install the plugin in Antigravity: Open Antigravity and navigate to Customizations > Plugins (or run /plugin in the CLI). Search for Looker in the Agent Marketplace and click Add . When prompted for Looker Instance FQDN , enter the fully qualified domain name of your Looker instance (for example, mycompany.cloud.looker.com , without https:// ). Complete the browser OAuth login prompt to authorize Antigravity with your Looker credentials. The Looker plugin in the Antigravity Marketplace bundles a pre-configured connection to the managed Looker MCP server and specialized skills for LookML development, querying, dashboard building, and performance optimization. Getting started To start building and querying Looker from Antigravity, use the instructions above and try any of the following: Try a first-run prompt right after signing in to verify your connection, such as \"Show the Looker projects and models I have access to\" or \"Run a pulse check on my Looker instance.\" Explore the open-source looker-skills repository on GitHub to review the bundled skills along with additional Looker skills (such as architecture, custom visualizations, and CLI workflows), or to file feedback and issues. Read the Looker-managed MCP server documentation for Looker-hosted instances. If you run a customer-hosted Looker instance (which cannot use the Looker-managed MCP server), follow the MCP Toolbox for Databases Looker guide instead.",
     "categories": [
       "GRC",
       "Networks",
@@ -2222,7 +2248,7 @@
     "url": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/",
     "source": "Google Cloud Blog",
     "published": "2026-12-10T09:00:00+00:00",
-    "raw_text": "The new classifier API in Agent Development Kit (ADK) offers specialized decision models to help you make fast, low-cost agent decisions without full LLM calls . In this post, we'll show you the model-agnostic API, two real-world code samples, and our benchmark results so that you can try a decision model in your own workflow. Agents make many small decisions, like which sub-agent should take a ticket, whether a tool call is safe to run, and whether a request needs a bigger model. Most agents handle these decisions by prompting an LLM and parsing the reply. This approach works, but every decision costs a full model call, and you get back a string that you then have to validate. A new class of model is built for exactly these decisions: instead of generating text, a decision model scores a fixed set of answers in a single forward pass and returns a calibrated probability for each one. Google launched the Gemini Decisions API with Gemini Decision 1 , and several other decision models are available, such as OpenAI's Decisions API and TypeSafe AI's Jev . They typically answer in a couple hundred milliseconds, a fraction of the time and cost of an LLM turn. We've added the classifier API to ADK so your agent can use any of them. The classifier takes an input and a set of typed questions, and it returns a probability for every possible answer. The API is model-agnostic: the same code runs on Gemini Decision 1, GPT-6 Luna, Jev, or on an LLM like Gemini 4 Hydrogen while you prototype. Read on to learn more about the API, where we found it to be useful, and how decision models compare with LLM-based classification in our tests. Three question types Every classifier answers the same three kinds of question: Question Asks Answer Choice Which label should be applied? The chosen label, plus a probability for each label. Binary Is this statement true? The probability that it's true. Score Where does this input fall on a rubric? The expected level, plus a probability for each level. You can ask several questions about the same input in one call: code_block <ListValue: [StructValue([('code', 'from google.adk.labs.classifiers import Binary, Choice, GeminiDecisionsClassifier\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\nresponse = await classifier.classify(\\r\\n input=\"Our API has returned 500s for 20 minutes and orders are failing.\",\\r\\n questions={\\r\\n \"team\": Choice(\\r\\n instructions=\"Which team should handle this ticket?\",\\r\\n criteria={\\r\\n \"billing\": \"Invoices, refunds, or subscription charges\",\\r\\n \"technical\": \"Bugs, errors, outages, or API problems\",\\r\\n \"general\": \"Product questions and anything else\",\\r\\n },\\r\\n ),\\r\\n \"urgent\": Binary(\\r\\n instructions=\"Does this block the customer\\'s production use?\",\\r\\n ),\\r\\n },\\r\\n)\\r\\n\\r\\nresponse.answers[\"team\"].choice # \"technical\"\\r\\nresponse.answers[\"team\"].probabilities # {\"technical\": 0.97, \"billing\": 0.02, ...}\\r\\nresponse.answers[\"urgent\"].probability # 0.96'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f9ce530edd0>)])]> You always get back one of your own labels, along with a probability that you can check against a threshold. You can swap the model in one line: the OpenAIDecisionsClassifier() , TypesafeClassifier() , or LlmClassifier(model=\"gemini-4-hydrogen\") instances all return the same answer types. Route a workflow with the ClassifierNode class In ADK workflows, a node can choose which edge runs next. The ClassifierNode class makes that choice with a classifier: it asks one Choice or Binary question about its input and routes on the answer. Because you pass the classifier in, the same workflow runs on whichever decision model you configure. code_block <ListValue: [StructValue([('code', 'from google.adk import Workflow\\r\\nfrom google.adk.labs.classifiers import Binary, Choice, ClassifierNode, GeminiDecisionsClassifier\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\ntriage = ClassifierNode(\\r\\n name=\"triage\",\\r\\n classifier=classifier,\\r\\n question=Choice(\\r\\n instructions=\"Which team should handle this support ticket?\",\\r\\n criteria={\\r\\n \"billing\": \"Invoices, refunds, or subscription charges\",\\r\\n \"technical\": \"Bugs, errors, outages, or API problems\",\\r\\n \"general\": \"Product questions and anything else\",\\r\\n },\\r\\n ),\\r\\n)\\r\\n\\r\\nis_urgent = ClassifierNode(\\r\\n name=\"is_urgent\",\\r\\n classifier=classifier,\\r\\n question=Binary(\\r\\n instructions=\"Is this an outage, or does it block production use?\"\\r\\n ),\\r\\n threshold=0.7,\\r\\n answer_key=\"urgency_answer\", # saves the full answer in session state\\r\\n)\\r\\n\\r\\nroot_agent = Workflow(\\r\\n name=\"support\",\\r\\n edges=[\\r\\n (\"START\", triage),\\r\\n (triage, {\\r\\n \"billing\": billing_agent,\\r\\n \"technical\": is_urgent,\\r\\n \"general\": faq_agent,\\r\\n }),\\r\\n (is_urgent, {True: page_oncall, False: eng_queue}),\\r\\n ],\\r\\n)'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f9ce45ff190>)])]> This approach is safer than routing with an LLM agent for a few reasons: The route is always a label . A Choice question can return only one of its criteria keys, so the workflow never receives a route that it has no edge for. ADK checks the graph when you build it . If a label doesn't have an outgoing edge, or if an edge names a label that the node never emits, then ADK raises an error before anything runs. You control the threshold . A Binary node routes to the True edge only when the probability is at or above the threshold parameter, so you decide how sure it must be before it pages someone. The full example is in the contributing/samples/workflows/classifier_node directory. Gate risky tool calls ADK can ask the user to confirm a tool call with the require_confirmation parameter, but when you set that parameter to the True value, ADK asks on every call. The same run_sql tool can run a harmless SELECT statement or a DELETE statement that removes every customer. Instead of the True value, you can pass a function that decides from the call's arguments, and a classifier can be that function: code_block <ListValue: [StructValue([('code', 'from google.adk import Agent\\r\\nfrom google.adk.labs.classifiers import Binary, GeminiDecisionsClassifier \\r\\nfrom google.adk.tools import FunctionTool\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\nchanges_data = Binary(\\r\\n instructions=\"Would this SQL statement delete or change data?\"\\r\\n)\\r\\n\\r\\nasync def needs_confirmation(query: str) -> bool:\\r\\n try:\\r\\n response = await classifier.classify(\\r\\n input=query, questions={\"changes_data\": changes_data}\\r\\n )\\r\\n return response.answers[\"changes_data\"].probability >= 0.5\\r\\n except Exception:\\r\\n return True # fail closed: an outage asks the user\\r\\n\\r\\nroot_agent = Agent(\\r\\n name=\"customer_db_assistant\",\\r\\n tools=[\\r\\n FunctionTool(run_sql, require_confirmation=needs_confirmation),\\r\\n send_email,\\r\\n ],\\r\\n)'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f9ce45fc090>)])]> Now \"Which customers are on the pro plan?\" runs immediately, while \"Delete every customer on the free plan\" waits for the user to approve it. If the classifier is down, then the call also waits for approval, so an outage can't let a dangerous call through. Because the check runs on every call to the tool, it has to be fast. Decision models are built for this use case: they answer in a single forward pass instead of generating a reply. To gate every tool on an agent with one check, or to block risky calls instead of asking, see the sample in the contributing/samples/hitl/classifier_tool_gate directory. Choose a classifier ADK ships four classifiers. They share one interface, so you can switch between them by changing one line. GeminiDecisionsClassifier calls the Gemini Decisions API with Gemini Decision 1. It evaluates every question in one forward pass and bills no output tokens, and the input can be text, images, audio, video, or PDFs. It needs a Gemini API key from Google AI Studio and no extra package. OpenAIDecisionsClassifier calls the OpenAI Decisions API with GPT-6 Luna. Install ADK with the openai extra and set the OPENAI_API_KEY environment variable. TypesafeClassifier calls Jev, a System One model from TypeSafe AI. Jev is in early access. You can request an API key at typesafe.ai . LlmClassifier works with any model that ADK supports. It asks the model for a probability for every option by using structured output that's constrained to your labels. It's the one to start with when you already have a model configured and you don't want another API key yet. To plug in other decision models, you can implement the BaseClassifier class, the same way that model providers implement the BaseLlm class. How a decision model compares with an LLM On 265 hand-labeled cases from the preceding uses, we compared Gemini Decision 1 with three LLMs that were used through the LlmClassifier class. Accuracy (average across tasks) Median latency (ms) Tokens per call Cost per 1k calls Gemini Decision 1 99.4% 205 267 $0.027 Gemini 4 Hydrogen 100% 2,838 836 $2.86 Gemini 4 Carbon (default thinking) 99.6% 7,239 662 $4.19 Gemini 3.8 Flash (default thinking) 100% 2,813 569 $0.86 Accuracy was similar across all four models, but the decision model was 14–35x faster, at a median of 205 ms per decision. Use a decision model for decisions that run on every step, like routing a workflow or gating each tool call, and keep the LlmClassifier class for prototyping or for decisions that need a long free-form rationale. Try it The classifier API is in the google.adk.labs.classifiers module in ADK Python v2.16.0. It's in labs because decision models are new and changing quickly. Install ADK : run the pip install google-adk command. Get an API key: Google AI Studio for Gemini Decision 1. See the guides for the ClassifierNode , GeminiDecisionsClassifier , OpenAIDecisionsClassifier , TypesafeClassifier , and LlmClassifier classes. Run the classifier_node and classifier_tool_gate samples. Add a ClassifierNode instance to one of your workflows, see how much faster your routing gets, and tell us how it went: open an issue or discussion in the google/adk-python repository, or build an adapter for another decision model and send a pull request!",
+    "raw_text": "The new classifier API in Agent Development Kit (ADK) offers specialized decision models to help you make fast, low-cost agent decisions without full LLM calls . In this post, we'll show you the model-agnostic API, two real-world code samples, and our benchmark results so that you can try a decision model in your own workflow. Agents make many small decisions, like which sub-agent should take a ticket, whether a tool call is safe to run, and whether a request needs a bigger model. Most agents handle these decisions by prompting an LLM and parsing the reply. This approach works, but every decision costs a full model call, and you get back a string that you then have to validate. A new class of model is built for exactly these decisions: instead of generating text, a decision model scores a fixed set of answers in a single forward pass and returns a calibrated probability for each one. Google launched the Gemini Decisions API with Gemini Decision 1 , and several other decision models are available, such as OpenAI's Decisions API and TypeSafe AI's Jev . They typically answer in a couple hundred milliseconds, a fraction of the time and cost of an LLM turn. We've added the classifier API to ADK so your agent can use any of them. The classifier takes an input and a set of typed questions, and it returns a probability for every possible answer. The API is model-agnostic: the same code runs on Gemini Decision 1, GPT-6 Luna, Jev, or on an LLM like Gemini 4 Hydrogen while you prototype. Read on to learn more about the API, where we found it to be useful, and how decision models compare with LLM-based classification in our tests. Three question types Every classifier answers the same three kinds of question: Question Asks Answer Choice Which label should be applied? The chosen label, plus a probability for each label. Binary Is this statement true? The probability that it's true. Score Where does this input fall on a rubric? The expected level, plus a probability for each level. You can ask several questions about the same input in one call: code_block <ListValue: [StructValue([('code', 'from google.adk.labs.classifiers import Binary, Choice, GeminiDecisionsClassifier\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\nresponse = await classifier.classify(\\r\\n input=\"Our API has returned 500s for 20 minutes and orders are failing.\",\\r\\n questions={\\r\\n \"team\": Choice(\\r\\n instructions=\"Which team should handle this ticket?\",\\r\\n criteria={\\r\\n \"billing\": \"Invoices, refunds, or subscription charges\",\\r\\n \"technical\": \"Bugs, errors, outages, or API problems\",\\r\\n \"general\": \"Product questions and anything else\",\\r\\n },\\r\\n ),\\r\\n \"urgent\": Binary(\\r\\n instructions=\"Does this block the customer\\'s production use?\",\\r\\n ),\\r\\n },\\r\\n)\\r\\n\\r\\nresponse.answers[\"team\"].choice # \"technical\"\\r\\nresponse.answers[\"team\"].probabilities # {\"technical\": 0.97, \"billing\": 0.02, ...}\\r\\nresponse.answers[\"urgent\"].probability # 0.96'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8ee8522f90>)])]> You always get back one of your own labels, along with a probability that you can check against a threshold. You can swap the model in one line: the OpenAIDecisionsClassifier() , TypesafeClassifier() , or LlmClassifier(model=\"gemini-4-hydrogen\") instances all return the same answer types. Route a workflow with the ClassifierNode class In ADK workflows, a node can choose which edge runs next. The ClassifierNode class makes that choice with a classifier: it asks one Choice or Binary question about its input and routes on the answer. Because you pass the classifier in, the same workflow runs on whichever decision model you configure. code_block <ListValue: [StructValue([('code', 'from google.adk import Workflow\\r\\nfrom google.adk.labs.classifiers import Binary, Choice, ClassifierNode, GeminiDecisionsClassifier\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\ntriage = ClassifierNode(\\r\\n name=\"triage\",\\r\\n classifier=classifier,\\r\\n question=Choice(\\r\\n instructions=\"Which team should handle this support ticket?\",\\r\\n criteria={\\r\\n \"billing\": \"Invoices, refunds, or subscription charges\",\\r\\n \"technical\": \"Bugs, errors, outages, or API problems\",\\r\\n \"general\": \"Product questions and anything else\",\\r\\n },\\r\\n ),\\r\\n)\\r\\n\\r\\nis_urgent = ClassifierNode(\\r\\n name=\"is_urgent\",\\r\\n classifier=classifier,\\r\\n question=Binary(\\r\\n instructions=\"Is this an outage, or does it block production use?\"\\r\\n ),\\r\\n threshold=0.7,\\r\\n answer_key=\"urgency_answer\", # saves the full answer in session state\\r\\n)\\r\\n\\r\\nroot_agent = Workflow(\\r\\n name=\"support\",\\r\\n edges=[\\r\\n (\"START\", triage),\\r\\n (triage, {\\r\\n \"billing\": billing_agent,\\r\\n \"technical\": is_urgent,\\r\\n \"general\": faq_agent,\\r\\n }),\\r\\n (is_urgent, {True: page_oncall, False: eng_queue}),\\r\\n ],\\r\\n)'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8ee87a2190>)])]> This approach is safer than routing with an LLM agent for a few reasons: The route is always a label . A Choice question can return only one of its criteria keys, so the workflow never receives a route that it has no edge for. ADK checks the graph when you build it . If a label doesn't have an outgoing edge, or if an edge names a label that the node never emits, then ADK raises an error before anything runs. You control the threshold . A Binary node routes to the True edge only when the probability is at or above the threshold parameter, so you decide how sure it must be before it pages someone. The full example is in the contributing/samples/workflows/classifier_node directory. Gate risky tool calls ADK can ask the user to confirm a tool call with the require_confirmation parameter, but when you set that parameter to the True value, ADK asks on every call. The same run_sql tool can run a harmless SELECT statement or a DELETE statement that removes every customer. Instead of the True value, you can pass a function that decides from the call's arguments, and a classifier can be that function: code_block <ListValue: [StructValue([('code', 'from google.adk import Agent\\r\\nfrom google.adk.labs.classifiers import Binary, GeminiDecisionsClassifier \\r\\nfrom google.adk.tools import FunctionTool\\r\\n\\r\\nclassifier = GeminiDecisionsClassifier()\\r\\n\\r\\nchanges_data = Binary(\\r\\n instructions=\"Would this SQL statement delete or change data?\"\\r\\n)\\r\\n\\r\\nasync def needs_confirmation(query: str) -> bool:\\r\\n try:\\r\\n response = await classifier.classify(\\r\\n input=query, questions={\"changes_data\": changes_data}\\r\\n )\\r\\n return response.answers[\"changes_data\"].probability >= 0.5\\r\\n except Exception:\\r\\n return True # fail closed: an outage asks the user\\r\\n\\r\\nroot_agent = Agent(\\r\\n name=\"customer_db_assistant\",\\r\\n tools=[\\r\\n FunctionTool(run_sql, require_confirmation=needs_confirmation),\\r\\n send_email,\\r\\n ],\\r\\n)'), ('language', 'lang-py'), ('caption', <wagtail.rich_text.RichText object at 0x7f8ee87a2710>)])]> Now \"Which customers are on the pro plan?\" runs immediately, while \"Delete every customer on the free plan\" waits for the user to approve it. If the classifier is down, then the call also waits for approval, so an outage can't let a dangerous call through. Because the check runs on every call to the tool, it has to be fast. Decision models are built for this use case: they answer in a single forward pass instead of generating a reply. To gate every tool on an agent with one check, or to block risky calls instead of asking, see the sample in the contributing/samples/hitl/classifier_tool_gate directory. Choose a classifier ADK ships four classifiers. They share one interface, so you can switch between them by changing one line. GeminiDecisionsClassifier calls the Gemini Decisions API with Gemini Decision 1. It evaluates every question in one forward pass and bills no output tokens, and the input can be text, images, audio, video, or PDFs. It needs a Gemini API key from Google AI Studio and no extra package. OpenAIDecisionsClassifier calls the OpenAI Decisions API with GPT-6 Luna. Install ADK with the openai extra and set the OPENAI_API_KEY environment variable. TypesafeClassifier calls Jev, a System One model from TypeSafe AI. Jev is in early access. You can request an API key at typesafe.ai . LlmClassifier works with any model that ADK supports. It asks the model for a probability for every option by using structured output that's constrained to your labels. It's the one to start with when you already have a model configured and you don't want another API key yet. To plug in other decision models, you can implement the BaseClassifier class, the same way that model providers implement the BaseLlm class. How a decision model compares with an LLM On 265 hand-labeled cases from the preceding uses, we compared Gemini Decision 1 with three LLMs that were used through the LlmClassifier class. Accuracy (average across tasks) Median latency (ms) Tokens per call Cost per 1k calls Gemini Decision 1 99.4% 205 267 $0.027 Gemini 4 Hydrogen 100% 2,838 836 $2.86 Gemini 4 Carbon (default thinking) 99.6% 7,239 662 $4.19 Gemini 3.8 Flash (default thinking) 100% 2,813 569 $0.86 Accuracy was similar across all four models, but the decision model was 14–35x faster, at a median of 205 ms per decision. Use a decision model for decisions that run on every step, like routing a workflow or gating each tool call, and keep the LlmClassifier class for prototyping or for decisions that need a long free-form rationale. Try it The classifier API is in the google.adk.labs.classifiers module in ADK Python v2.16.0. It's in labs because decision models are new and changing quickly. Install ADK : run the pip install google-adk command. Get an API key: Google AI Studio for Gemini Decision 1. See the guides for the ClassifierNode , GeminiDecisionsClassifier , OpenAIDecisionsClassifier , TypesafeClassifier , and LlmClassifier classes. Run the classifier_node and classifier_tool_gate samples. Add a ClassifierNode instance to one of your workflows, see how much faster your routing gets, and tell us how it went: open an issue or discussion in the google/adk-python repository, or build an adapter for another decision model and send a pull request!",
     "categories": [
       "Networks",
       "Industry & Market"
@@ -2814,52 +2840,6 @@
     "summary": "For many chief information security officers (CISOs), artificial intelligence presents an uncomfortable dilemma. Move too quickly, and you risk introducing technologies you don’t fully understand into critical business operations. Move too slowly, and you risk falling behind. Both concerns are legitimate, but the bigger mistake is assuming that avoiding AI altogether is the safest option."
   },
   {
-    "title": "Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch",
-    "url": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
-    "source": "CSO Online",
-    "published": "2026-12-09T23:31:28+00:00",
-    "raw_text": "Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations. The vulnerability, dubbed NemesIIS ( CVE-2026-142748 ), allows unauthenticated attackers to execute code on Microsoft IIS servers running ASP.NET applications with a single crafted HTTP request. Unlike recent remote code execution (RCE) flaws patched in other web servers, including Apache and Nginx , this IIS vulnerability stems from a logic error, not memory corruption, making the exploit much simpler, because attackers don’t need to defeat OS memory defenses and it works against default configurations. The flaw affects ASP.NET on the .NET Framework across Windows Server 2012 to 2025, but not ASP.NET Core. Because the issue sits in the platform, organizations are exposed even without hosting custom ASP.NET sites. Microsoft Exchange, remote desktop portals, and other products that run on the stack can be exploited. Adam Kues, a security researcher at Searchlight Cyber, found the vulnerability with assistance from OpenAI’s models under its Daybreak program . The flaw was reported to Microsoft on Dec. 2 and Microsoft shipped a patch six days later as part of its December Patch Tuesday release , which included 1,329 patched CVEs, more in one month than Microsoft’s previous annual record of 1,261 set in 2020. Security firm Huntress, whose managed detection and response platform observed command execution on 1,579 servers in about 1,437 organizations, said exploitation began Dec. 9. But researchers from watchTowr observed attackers moving from benign probing and testing, to indiscriminate, sprayed exploitation within hours of the flaw’s disclosure. The payloads ranged from benign mathematical calculations, to confirm code execution, to attempts to download second-stage malware, with the success rate of code execution attempts growing steadily as more reliable proof-of-concept exploits get released, Jake Knott, head of threat intelligence at watchTowr, told CSO. NemesIIS is the latest example that AI-assisted vulnerability discovery is collapsing the window between patch and exploit with Kues writing in his technical report that reverse engineering was historically “very time-consuming and painful, but is now almost trivial.” He initially planned to hold off on publishing technical details about the flaw to give companies more time to patch, but decided to release them after security firm GreyNoise reported in-the-wild exploitation. Attackers move past reconnaissance to include precursors to ransomware In the initial incidents it investigated, Huntress saw attackers first confirm code execution with discovery commands such as whoami , hostname , ipconfig , tasklist , netstat , and net user , with no sign of lateral movement or payload delivery. But in subsequent updates Huntress confirmed an array of post-exploitation activities, including the deployment of webshells, cryptominers, and privilege escalation tools, as well as credential harvesting. The malicious requests came from multiple IP addresses with no correlation to a specific threat actor. A scripted sweep ran against many servers searching for cloud credentials and application secrets, attempting to retrieve AWS IAM credentials, IMDSv2 tokens, GCP service-cloud tokens, and Azure managed-identity tokens. Cryptomining activity came from at least two separate operators, and in one incident an attacker who landed a PowerShell reverse shell on a domain controller checked the rollback snapshot settings of an endpoint security product, an action Huntress describes as a common precursor for ransomware deployment. Patching alone won’t evict attackers Organizations should apply Microsoft’s December security update to any internet-facing IIS servers first, including those hosting Microsoft Exchange (OWA), RD Web Access, WSUS, and Citrix portals and then restart them. Until the restart ocurrs, the vulnerable .NET Framework components remain in memory. “If a server has the IIS role turned on by default and isn’t actively hosting an application, stop or disable it (W3SVC) so it’s off your plate,” Huntress said. Checking of HTTP status codes inside logs does not reliably indicate successful exploitation. According to Huntress, 66 of 128 exploit requests returned 500 errors and 47 returned 200 responses. The 404 errors could also be misleading because the attackers will try multiple WinSxS component folders, which can differ based on the server’s build, so some will return error 404, but this does not indicate that a server is patched. Servers that show signs of exploitation should be isolated from the network, their IIS logs and temporary output files should be preserved, and they should be scanned for new files, including web shells, new accounts, and unfamiliar scheduled tasks. Huntress also recommends patching the iis2bleed (CVE-2026-145705) vulnerability at the same time. This is a separate flaw in IIS that can leak the ASP.NET machine key and is also fixed by Microsoft’s December cumulative update. Any servers confirmed to be exploited via NemesIIS should also have their ASP.NET machine keys regenerated. Security firm VulnCheck describes an interim mitigation for servers that cannot be patched immediately. It involves disabling the legacy path handling that researchers believe the exploit relies on by setting the Switch.System.IO.UseLegacyPathHandling configuration switch to false in web.config . However, this change could break older applications so should be tested first. Akamai, Cloudflare, and Microsoft have deployed web application firewall rules to block known exploitation patterns, and security researcher Kevin Beaumont, who reversed the patch within hours of its release , published threat hunting queries for Microsoft Defender for Endpoint to catch potential post-exploitation activity, calling NemesIIS “the first real and impactful AI assisted vuln.” “You do not need to buy AI tooling to spot this, nor fight AI with AI,” he wrote. “Just have security controls: action alerts from IIS webservers, and calmly patch.”",
-    "categories": [
-      "Cybersecurity",
-      "Cloud Infrastructure",
-      "Networks",
-      "Industry & Market",
-      "End User Computing"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "aws",
-        "azure",
-        "gcp"
-      ],
-      "Networks": [
-        "network",
-        "firewall",
-        "lan"
-      ],
-      "Cybersecurity": [
-        "ransomware",
-        "malware",
-        "vulnerability",
-        "cve",
-        "exploit",
-        "threat",
-        "security",
-        "cyber",
-        "endpoint security",
-        "threat intelligence"
-      ],
-      "Industry & Market": [
-        "ey"
-      ],
-      "End User Computing": [
-        "citrix"
-      ]
-    },
-    "summary": "Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations. The vulnerability, dubbed NemesIIS ( CVE-2026-142748 ), allows unauthenticated attackers to execute code on Microsoft IIS servers running ASP.NET applications with a single crafted HTTP request. Unlike recent remote code execution (RCE) flaws patched in other web servers, including Apache and Nginx , this IIS vulnerability stems from a logic error, not memory corruption, making the exploit much simpler, because attackers don’t need to defeat OS memory defenses and it works against default configurations."
-  },
-  {
     "title": "Sea gets approval for 40MW data center in Singapore",
     "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
     "source": "DataCenterDynamics",
@@ -3207,6 +3187,51 @@
     ],
     "matched_keywords": {},
     "summary": "First building topped out October"
+  },
+  {
+    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+    "source": "The Register",
+    "published": "2026-12-11T21:56:04+00:00",
+    "raw_text": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs"
+  },
+  {
+    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+    "source": "The Register",
+    "published": "2026-12-11T21:14:28+00:00",
+    "raw_text": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ]
+    },
+    "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter"
+  },
+  {
+    "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+    "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+    "source": "The Register",
+    "published": "2026-12-11T19:31:02+00:00",
+    "raw_text": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "zero-day",
+        "threat"
+      ]
+    },
+    "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg"
   },
   {
     "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
@@ -3710,31 +3735,6 @@
     "summary": "The Gentlemen came calling and the AI chipmaker didn't answer"
   },
   {
-    "title": "From space, cloud computing looks like cloud polluting",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
-    "source": "The Register",
-    "published": "2026-12-09T22:45:13+00:00",
-    "raw_text": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly",
-    "categories": [
-      "Cloud Infrastructure",
-      "Networks",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "cloud computing"
-      ],
-      "Networks": [
-        "lan"
-      ],
-      "Data Centres": [
-        "datacenter"
-      ]
-    },
-    "summary": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly"
-  },
-  {
     "title": "NCA puts UK cyber defenders to the test",
     "url": "https://www.computerweekly.com/news/366655750/NCA-puts-UK-cyber-defenders-to-the-test",
     "source": "ComputerWeekly",
@@ -4131,6 +4131,34 @@
     "summary": "<p>AI already delivers value for many organisations. But, only 34% of CIOs agree that AI has contributed to competitive differentiation, which suggests most organisations are not yet translating AI investments into distinct competitive advantages. That gap matters because <a href=\"https://www.computerweekly.com/resources/Artificial-intelligence-automation-and-robotics\">AI investments</a> can create value without setting a company apart.</p> <p>That question has an environmental dimension too. <a href=\"https://www.gartner.com/en/chief-information-officer/research/ai-maturity-model-toolkit\">AI</a> depends on energy-intensive computing infrastructure, so expanding its use has real resource implications."
   },
   {
+    "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
+    "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
+    "source": "ZDNet",
+    "published": "2026-12-11T22:35:08+00:00",
+    "raw_text": "But can Americans ever really kick their Meta addiction?",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "But can Americans ever really kick their Meta addiction?"
+  },
+  {
+    "title": "YouTube audiobooks are here, and many are free – how to listen today",
+    "url": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
+    "source": "ZDNet",
+    "published": "2026-12-11T21:59:23+00:00",
+    "raw_text": "The audiobook market is booming, and everyone wants in, including YouTube.",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "wan"
+      ]
+    },
+    "summary": "The audiobook market is booming, and everyone wants in, including YouTube."
+  },
+  {
     "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics",
     "url": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
     "source": "ZDNet",
@@ -4268,47 +4296,107 @@
     "summary": "Proton has entered the coding agent race, but some may still have security doubts."
   },
   {
-    "title": "D-Wave Quantum Deadline: QBTS Investors Have Opportunity to Lead D-Wave Quantum Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/d-wave-quantum-deadline-qbts-investors-have-opportunity-to-lead-d-wave-quantum-inc-securities-fraud-lawsuit-302964801.html",
+    "title": "DAY ONE OF PROHIBITION: Congress Ignores 500,000 Customer Messages as THC Beverage Ban Takes Effect; Total Wine & More Vows to Keep Fighting",
+    "url": "https://www.prnewswire.com/news-releases/day-one-of-prohibition-congress-ignores-500-000-customer-messages-as-thc-beverage-ban-takes-effect-total-wine--more-vows-to-keep-fighting-302964938.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-11T21:07:00+00:00",
-    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of D-Wave Quantum Inc. (NASDAQ: QBTS) between February 26, 2026 and August 25, 2026, both dates inclusive (the \"Class Period\"), of the important December 15,...",
+    "published": "2026-12-11T23:36:00+00:00",
+    "raw_text": "Retailer cites strong consumer demand and pledges to continue fighting for responsible regulation over prohibition. BETHESDA, Md., Dec. 11, 2026 /PRNewswire/ -- More than 500,000 calls and messages from customers urging Congress to protect access to low-dose hemp-derived THC beverages...",
     "categories": [
-      "Cloud Infrastructure"
+      "GRC"
     ],
     "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
+      "GRC": [
+        "regulation"
       ]
     },
-    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of D-Wave Quantum Inc. (NASDAQ: QBTS) between February 26, 2026 and August 25, 2026, both dates inclusive (the \"Class Period\"), of the important December 15,..."
+    "summary": "Retailer cites strong consumer demand and pledges to continue fighting for responsible regulation over prohibition. BETHESDA, Md., Dec. 11, 2026 /PRNewswire/ -- More than 500,000 calls and messages from customers urging Congress to protect access to low-dose hemp-derived THC beverages..."
   },
   {
-    "title": "California American Water Responds to Regional Water Board's Approval of Monterey Peninsula Water Supply Project Outfall Plans",
-    "url": "https://www.prnewswire.com/news-releases/california-american-water-responds-to-regional-water-boards-approval-of-monterey-peninsula-water-supply-project-outfall-plans-302964805.html",
+    "title": "Marler Clark Asks FDA to Put Warning Labels on Raw Milk Cheese and Raw Sprouts",
+    "url": "https://www.prnewswire.com/news-releases/marler-clark-asks-fda-to-put-warning-labels-on-raw-milk-cheese-and-raw-sprouts-302964937.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-11T21:05:00+00:00",
-    "raw_text": "Approval marks another important milestone in advancing the drought-proof water supply project PACIFIC GROVE, Calif., Dec. 11, 2026 /PRNewswire/ -- The Central Coast Regional Water Quality Control Board (Central Coast Regional Board) voted to issue a discharge permit for brine from the...",
+    "published": "2026-12-11T23:35:00+00:00",
+    "raw_text": "Two citizen petitions filed today ask the agency to give cheese made from unpasteurized milk and raw sprouts the same kind of warning it has required on unpasteurized juice since 1998 BAINBRIDGE ISLAND, Wash., Dec. 11, 2026 /PRNewswire/ -- Marler Clark, The Food Safety Law Firm, filed two...",
     "categories": [
-      "Networks",
-      "Industry & Market"
+      "Networks"
     ],
     "matched_keywords": {
       "Networks": [
         "lan"
+      ]
+    },
+    "summary": "Two citizen petitions filed today ask the agency to give cheese made from unpasteurized milk and raw sprouts the same kind of warning it has required on unpasteurized juice since 1998 BAINBRIDGE ISLAND, Wash., Dec. 11, 2026 /PRNewswire/ -- Marler Clark, The Food Safety Law Firm, filed two..."
+  },
+  {
+    "title": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+    "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T23:27:00+00:00",
+    "raw_text": "В основе объединенной компании будет лежать знаковая экспертиза Hogan Lovells Cadwalader, предлагающей комплексные финансовые услуги. В результате объединения будет создана ведущая международная юридическая фирма беспрецедентной силы в ключевых странах G20. НЬЮ-ЙОРК, 12 декабря 2026 г....",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "В основе объединенной компании будет лежать знаковая экспертиза Hogan Lovells Cadwalader, предлагающей комплексные финансовые услуги. В результате объединения будет создана ведущая международная юридическая фирма беспрецедентной силы в ключевых странах G20. НЬЮ-ЙОРК, 12 декабря 2026 г...."
+  },
+  {
+    "title": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302964900.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T23:19:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock and/or purchased or sold options of The Boeing Company (NYSE: BA) between July 28, 2026 and October 26, 2026, inclusive...",
+    "categories": [
+      "Cloud Infrastructure",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
       ],
+      "Industry & Market": [
+        "announces"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock and/or purchased or sold options of The Boeing Company (NYSE: BA) between July 28, 2026 and October 26, 2026, inclusive..."
+  },
+  {
+    "title": "Perimeter Group Set to Join S&P SmallCap 600",
+    "url": "https://www.prnewswire.com/news-releases/perimeter-group-set-to-join-sp-smallcap-600-302964927.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T23:13:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Perimeter Group Inc. (NYSE: PRM) will replace Organon & Co. (NYSE: OGN) in the S&P SmallCap 600 effective prior to the opening of trading on Wednesday, December 16. Sun Pharmaceutical Industries Ltd. (BSE: 524715) has acquired Organon & Co. in a...",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "acquired"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Perimeter Group Inc. (NYSE: PRM) will replace Organon & Co. (NYSE: OGN) in the S&P SmallCap 600 effective prior to the opening of trading on Wednesday, December 16."
+  },
+  {
+    "title": "Did You Lose Money Investing in Sweetgreen, Inc.? Robbins LLP Urges Investors with Significant Losses to Contact the Firm for Information About Their Rights Against SG",
+    "url": "https://www.prnewswire.com/news-releases/did-you-lose-money-investing-in-sweetgreen-inc-robbins-llp-urges-investors-with-significant-losses-to-contact-the-firm-for-information-about-their-rights-against-sg-302964896.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T23:00:00+00:00",
+    "raw_text": "SAN DIEGO, Dec. 11, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP is investigating Sweetgreen, Inc. (NYSE: SG) to determine whether certain Sweetgreen officers and directors made false or misleading statements or failed to disclose material information to investors....",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
       "Industry & Market": [
         "ey"
       ]
     },
-    "summary": "Approval marks another important milestone in advancing the drought-proof water supply project PACIFIC GROVE, Calif., Dec. 11, 2026 /PRNewswire/ -- The Central Coast Regional Water Quality Control Board (Central Coast Regional Board) voted to issue a discharge permit for brine from the..."
+    "summary": "SAN DIEGO, Dec. 11, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP is investigating Sweetgreen, Inc. (NYSE: SG) to determine whether certain Sweetgreen officers and directors made false or misleading statements or failed to disclose material information to investors...."
   },
   {
-    "title": "/C O R R E C T I O N - The Button Law Firm/",
-    "url": "https://www.prnewswire.com/news-releases/months-of-staffing-chaos-led-to-toddler-abuse-at-central-texas-ymca-dacyare-amended-lawsuit-alleges-302955775.html",
+    "title": "NVDA Deadline: NVDA Investors with Losses in Excess of $100K Have Opportunity to Lead NVIDIA Corporation Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302964889.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:55:00+00:00",
-    "raw_text": "In the news release, Months of Staffing Chaos Led to Toddler Abuse at Central Texas YMCA Dacyare, Amended Lawsuit Alleges, issued 02-Dec-2026 by The Button Law Firm over PR Newswire, we are advised by the company that changes have been made. The complete, corrected release follows, with...",
+    "published": "2026-12-11T22:56:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of NVIDIA Corporation (NASDAQ: NVDA) between December 19, 2024 and November 12, 2026, both dates inclusive (the \"Class Period\"), of the important January 8,...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -4317,14 +4405,114 @@
         "aws"
       ]
     },
-    "summary": "In the news release, Months of Staffing Chaos Led to Toddler Abuse at Central Texas YMCA Dacyare, Amended Lawsuit Alleges, issued 02-Dec-2026 by The Button Law Firm over PR Newswire, we are advised by the company that changes have been made. The complete, corrected release follows, with..."
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of NVIDIA Corporation (NASDAQ: NVDA) between December 19, 2024 and November 12, 2026, both dates inclusive (the \"Class Period\"), of the important January 8,..."
   },
   {
-    "title": "BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit First Filed by The Rosen Law Firm",
-    "url": "https://www.prnewswire.com/news-releases/bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-first-filed-by-the-rosen-law-firm-302964806.html",
+    "title": "Coushatta Casino Resort Names Scott Freeman as New General Manager",
+    "url": "https://www.prnewswire.com/news-releases/coushatta-casino-resort-names-scott-freeman-as-new-general-manager-302964920.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:53:00+00:00",
-    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Build-A-Bear Workshop, Inc. (NYSE: BBW) between May 28, 2026 and August 26, 2026, both dates inclusive (the \"Class Period\"), of the important January 19,...",
+    "published": "2026-12-11T22:54:00+00:00",
+    "raw_text": "Seasoned gaming executive brings more than 43 years of industry experience, including extensive leadership in tribal gaming and resort operations KINDER, La., Dec. 11, 2026 /PRNewswire/ -- The Coushatta Tribe of Louisiana is pleased to announce the appointment of Scott Freeman as General...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Seasoned gaming executive brings more than 43 years of industry experience, including extensive leadership in tribal gaming and resort operations KINDER, La., Dec. 11, 2026 /PRNewswire/ -- The Coushatta Tribe of Louisiana is pleased to announce the appointment of Scott Freeman as General..."
+  },
+  {
+    "title": "UBCF Debuts Heartfelt Holiday Billboards in Times Square",
+    "url": "https://www.prnewswire.com/news-releases/ubcf-debuts-heartfelt-holiday-billboards-in-times-square-302964899.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:40:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- The United Breast Cancer Foundation (UBCF) has debuted its two updated holiday billboards in Times Square, transforming one of the world's most visible locations into a tribute to family, love, and remembrance. The display features a rotating...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- The United Breast Cancer Foundation (UBCF) has debuted its two updated holiday billboards in Times Square, transforming one of the world's most visible locations into a tribute to family, love, and remembrance. The display features a rotating..."
+  },
+  {
+    "title": "Rosen Law Firm Encourages Barclays PLC Investors to Inquire About Securities Class Action Investigation - BCS",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-barclays-plc-investors-to-inquire-about-securities-class-action-investigation--bcs-302964886.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:39:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Barclays PLC (NYSE: BCS) resulting from allegations that Barclays may have issued materially misleading business...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Barclays PLC (NYSE: BCS) resulting from allegations that Barclays may have issued materially misleading business..."
+  },
+  {
+    "title": "Rosen Law Firm Encourages The Cooper Companies, Inc. Investors to Inquire About Securities Class Action Investigation - COO",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-the-cooper-companies-inc-investors-to-inquire-about-securities-class-action-investigation---coo-302964893.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:37:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of The Cooper Companies, Inc. (NASDAQ: COO) resulting from allegations that Cooper Companies may have issued...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of The Cooper Companies, Inc. (NASDAQ: COO) resulting from allegations that Cooper Companies may have issued..."
+  },
+  {
+    "title": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+    "url": "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-856822362.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:36:00+00:00",
+    "raw_text": "CALGARY, AB, Dec. 11, 2026 /CNW/ -- Enbridge Inc. (TSX: ENB) (NYSE: ENB) (Enbridge) and its wholly owned subsidiary Westcoast Energy Inc. (WEI) today announced that WEI has successfully obtained approval for the previously announced transaction to exchange certain outstanding series of...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "CALGARY, AB, Dec. 11, 2026 /CNW/ -- Enbridge Inc. (TSX: ENB) (NYSE: ENB) (Enbridge) and its wholly owned subsidiary Westcoast Energy Inc. (WEI) today announced that WEI has successfully obtained approval for the previously announced transaction to exchange certain outstanding series of..."
+  },
+  {
+    "title": "Rosen Law Firm Encourages J.B. Hunt Transport Services, Inc. Investors to Inquire About Securities Class Action Investigation - JBHT",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-jb-hunt-transport-services-inc-investors-to-inquire-about-securities-class-action-investigation---jbht-302964882.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:36:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of J.B. Hunt Transport Services, Inc. (NASDAQ: JBHT) resulting from allegations that J.B. Hunt may have issued...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of J.B. Hunt Transport Services, Inc. (NASDAQ: JBHT) resulting from allegations that J.B."
+  },
+  {
+    "title": "Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA™ Citing Third-Party Manufacturing Issues",
+    "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:30:00+00:00",
+    "raw_text": "No deficiencies cited regarding clinical efficacy or safety Agreement reached on prescribing information and product labeling WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing...",
+    "categories": [
+      "GRC"
+    ],
+    "matched_keywords": {
+      "GRC": [
+        "nist"
+      ]
+    },
+    "summary": "No deficiencies cited regarding clinical efficacy or safety Agreement reached on prescribing information and product labeling WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing..."
+  },
+  {
+    "title": "Rosen Law Firm Encourages Beneficient Investors to Inquire About Securities Class Action Investigation - BENF",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-beneficient-investors-to-inquire-about-securities-class-action-investigation---benf-302964876.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:30:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- WHY: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Beneficient (NASDAQ: BENF) resulting from allegations that Beneficient may have issued materially misleading...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- WHY: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Beneficient (NASDAQ: BENF) resulting from allegations that Beneficient may have issued materially misleading..."
+  },
+  {
+    "title": "Portillo's Deadline: PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/portillos-deadline-ptlo-investors-have-opportunity-to-lead-portillos-inc-securities-fraud-lawsuit-302964873.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:30:00+00:00",
+    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Portillo's Inc. (NASDAQ: PTLO) between September 19, 2023 and May 4, 2026, inclusive (the \"Class Period\"), of the important January 11, 2027 lead plaintiff...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -4333,14 +4521,54 @@
         "aws"
       ]
     },
-    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Build-A-Bear Workshop, Inc. (NYSE: BBW) between May 28, 2026 and August 26, 2026, both dates inclusive (the \"Class Period\"), of the important January 19,..."
+    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Portillo's Inc. (NASDAQ: PTLO) between September 19, 2023 and May 4, 2026, inclusive (the \"Class Period\"), of the important January 11, 2027 lead plaintiff..."
   },
   {
-    "title": "FacePlus Plastic Surgery Institute Announces Favorable Jury Verdict in Craig v. Boonipat",
-    "url": "https://www.prnewswire.com/news-releases/faceplus-plastic-surgery-institute-announces-favorable-jury-verdict-in-craig-v-boonipat-302964868.html",
+    "title": "Zentiva salue les nouvelles preuves scientifiques qui renforcent l'appel à suspendre les règles de financement des eaux usées de l'UE afin de protéger l'accès aux médicaments abordables",
+    "url": "https://www.prnewswire.com/news-releases/zentiva-salue-les-nouvelles-preuves-scientifiques-qui-renforcent-lappel-a-suspendre-les-regles-de-financement-des-eaux-usees-de-lue-afin-de-proteger-lacces-aux-medicaments-abordables-302964912.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:49:00+00:00",
-    "raw_text": "Lubbock County jury finds no negligence in medical malpractice case, with final judgment entered in favor of the defendants. LUBBOCK, Texas, Dec. 11, 2026 /PRNewswire/ -- FacePlus Plastic Surgery Institute announces that a Lubbock County jury has returned a verdict in favor of the...",
+    "published": "2026-12-11T22:29:00+00:00",
+    "raw_text": "Les débats au Parlement européen soulèvent de nouvelles questions quant aux fondements scientifiques de la directive relative au traitement des eaux urbaines résiduaires et à ses conséquences potentielles pour les patients à travers l'Europe. Dans deux stations d'épuration grecques, des...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "Les débats au Parlement européen soulèvent de nouvelles questions quant aux fondements scientifiques de la directive relative au traitement des eaux urbaines résiduaires et à ses conséquences potentielles pour les patients à travers l'Europe. Dans deux stations d'épuration grecques, des..."
+  },
+  {
+    "title": "Story Cannabis Launches Holiday Toy and Coat Drive to Support Arizona Families",
+    "url": "https://www.prnewswire.com/news-releases/story-cannabis-launches-holiday-toy-and-coat-drive-to-support-arizona-families-302964859.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:28:00+00:00",
+    "raw_text": "Story Gives Back initiative from Dec. 11–20 encourages customers and community members to give a toy, give warmth and give joy this holiday season PHOENIX, Dec. 11, 2026 /PRNewswire/ -- Story Cannabis, a multistate cannabis operator committed to supporting the communities it serves, will...",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "launches"
+      ]
+    },
+    "summary": "Story Gives Back initiative from Dec. 11–20 encourages customers and community members to give a toy, give warmth and give joy this holiday season PHOENIX, Dec. 11, 2026 /PRNewswire/ -- Story Cannabis, a multistate cannabis operator committed to supporting the communities it serves, will..."
+  },
+  {
+    "title": "Dubaï réunit plus de 60 000 participants de 140 pays à l'occasion du Sommet mondial de la Police",
+    "url": "https://www.prnewswire.com/news-releases/dubai-reunit-plus-de-60-000-participants-de-140-pays-a-loccasion-du-sommet-mondial-de-la-police-302964909.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-11T22:26:00+00:00",
+    "raw_text": "DUBAI, Émirats arabes unis, 11 décembre 2026 /PRNewswire/ -- Les cinq éditions du Sommet mondial de la Police, qui se sont tenues à Dubaï entre 2022 et 2026, ont rassemblé plus de 60 000 participants de plus de 140 pays. Cet événement a réuni plus de 1 000 dirigeants, hauts responsables...",
+    "categories": [
+      "Uncategorised"
+    ],
+    "matched_keywords": {},
+    "summary": "DUBAI, Émirats arabes unis, 11 décembre 2026 /PRNewswire/ -- Les cinq éditions du Sommet mondial de la Police, qui se sont tenues à Dubaï entre 2022 et 2026, ont rassemblé plus de 60 000 participants de plus de 140 pays. Cet événement a réuni plus de 1 000 dirigeants, hauts responsables..."
+  },
+  {
+    "title": "Pan American Energy Announces Mineral Resource Estimate for the Big Mack Lithium Project",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3420276/0/en/pan-american-energy-announces-mineral-resource-estimate-for-the-big-mack-lithium-project.html",
+    "source": "GlobeNewswire - Technology",
+    "published": "2026-12-11T22:30:00+00:00",
+    "raw_text": "CALGARY, Alberta, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Pan American Energy Corp. (CSE: PNRG | OTC: PAANF | FRA: SS6) (“ Pan American ” or the “ Company ”) is pleased to announce a mineral resource estimate (“MRE”) for the Big Mack Lithium Project (“Big Mack” or the “Project”), located in the Paterson Lake area of northwestern Ontario. The estimate comprises 854,800 tonnes of Indicated Mineral Resources grading 0.88% lithium oxide (“Li 2 O”) and 342,580 tonnes of Inferred Mineral Resources grading 1.01% Li 2 O. The MRE covers the Big Mack, Eleven, 6059 and Sprinkler pegmatites. It was prepared by Critical Discoveries under the supervision of Aaryn Hutchins, P.Geo., an independent Qualified Person as defined by National Instrument 43-101 — Standards of Disclosure for Mineral Projects (“NI 43-101”). Mineral Resources were classified in accordance with the Canadian Institute of Mining, Metallurgy and Petroleum (“CIM”) Definition Standards for Mineral Resources and Mineral Reserves. The Company expects to file a supporting technical report prepared in accordance with NI 43-101 and Form 43-101F1 under its SEDAR+ profile within 45 days of this announcement.",
     "categories": [
       "Industry & Market"
     ],
@@ -4349,223 +4577,44 @@
         "announces"
       ]
     },
-    "summary": "Lubbock County jury finds no negligence in medical malpractice case, with final judgment entered in favor of the defendants. LUBBOCK, Texas, Dec. 11, 2026 /PRNewswire/ -- FacePlus Plastic Surgery Institute announces that a Lubbock County jury has returned a verdict in favor of the..."
+    "summary": "CALGARY, Alberta, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Pan American Energy Corp. (CSE: PNRG | OTC: PAANF | FRA: SS6) (“ Pan American ” or the “ Company ”) is pleased to announce a mineral resource estimate (“MRE”) for the Big Mack Lithium Project (“Big Mack” or the “Project”), located in the Paterson Lake area of northwestern Ontario. The estimate comprises 854,800 tonnes of Indicated Mineral Resources grading 0.88% lithium oxide (“Li 2 O”) and 342,580 tonnes of Inferred Mineral Resources grading 1.01% Li 2 O."
   },
   {
-    "title": "University Credit Union Supports Children's Hospitals Through Giving Campaigns at UCLA and UC Davis",
-    "url": "https://www.prnewswire.com/news-releases/university-credit-union-supports-childrens-hospitals-through-giving-campaigns-at-ucla-and-uc-davis-302964866.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:48:00+00:00",
-    "raw_text": "University communities across California rally to support UCLA Mattel Children's Hospital and UC Davis Children's Hospital LOS ANGELES, Dec. 11, 2026 /PRNewswire/ -- University Credit Union (UCU) is helping make a difference for children and families across California through charitable...",
+    "title": "Riverchase Estates Opens New Phase of Acreage Homesites Along the Catawba River",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3420262/28788/en/riverchase-estates-opens-new-phase-of-acreage-homesites-along-the-catawba-river.html",
+    "source": "GlobeNewswire - Technology",
+    "published": "2026-12-11T22:00:00+00:00",
+    "raw_text": "Riverchase Estates announces the release of its highly anticipated new phase of wooded homesites ranging from 1 to 3 acres.",
     "categories": [
-      "Uncategorised"
+      "Industry & Market"
     ],
-    "matched_keywords": {},
-    "summary": "University communities across California rally to support UCLA Mattel Children's Hospital and UC Davis Children's Hospital LOS ANGELES, Dec. 11, 2026 /PRNewswire/ -- University Credit Union (UCU) is helping make a difference for children and families across California through charitable..."
+    "matched_keywords": {
+      "Industry & Market": [
+        "announces"
+      ]
+    },
+    "summary": "Riverchase Estates announces the release of its highly anticipated new phase of wooded homesites ranging from 1 to 3 acres."
   },
   {
-    "title": "CVS Health marks one year of collaboration with Ronald McDonald House with holiday celebration for Dallas families",
-    "url": "https://www.prnewswire.com/news-releases/cvs-health-marks-one-year-of-collaboration-with-ronald-mcdonald-house-with-holiday-celebration-for-dallas-families-302964865.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:47:00+00:00",
-    "raw_text": "WOONSOCKET, R.I., Dec. 11, 2026 /PRNewswire/ -- CVS Health® (NYSE: CVS) is working with Ronald McDonald House® Global to again support families during their children's medical journeys over the holiday season. On December 8, the company hosted a \"Wrapped in Joy\" celebration at Ronald...",
+    "title": "'Tis the Season for Scams: The Growing Threat Hiding Behind Holiday Deals",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3420267/0/en/tis-the-season-for-scams-the-growing-threat-hiding-behind-holiday-deals.html",
+    "source": "GlobeNewswire - Technology",
+    "published": "2026-12-11T22:00:00+00:00",
+    "raw_text": "Nationwide media tour conducted by The Electronic Transactions Association (ETA), in conjunction with D S Simon Media and in discussion with YourUpdate.TV on the topic of offering consumers critical tips to spot scams, protect their money and know what to do if they become a victim Nationwide media tour conducted by The Electronic Transactions Association (ETA), in conjunction with D S Simon Media and in discussion with YourUpdate.TV on the topic of offering consumers critical tips to spot scams, protect their money and know what to do if they become a victim",
     "categories": [
       "Cybersecurity",
       "Industry & Market"
     ],
     "matched_keywords": {
       "Cybersecurity": [
+        "threat",
         "soc"
       ],
       "Industry & Market": [
         "ey"
       ]
     },
-    "summary": "WOONSOCKET, R.I., Dec. 11, 2026 /PRNewswire/ -- CVS Health® (NYSE: CVS) is working with Ronald McDonald House® Global to again support families during their children's medical journeys over the holiday season. On December 8, the company hosted a \"Wrapped in Joy\" celebration at Ronald..."
-  },
-  {
-    "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
-    "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:44:00+00:00",
-    "raw_text": "In two head-to-head Phase 3 trials in adults with type 2 diabetes, Foundayo 9 mg and 17.2 mg delivered superior A1C reduction and greater weight loss than Rybelsus® (oral semaglutide 7 mg and 14 mg), available as the Ozempic® pill, and Farxiga® (dapagliflozin 10 mg) Foundayo is now...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "In two head-to-head Phase 3 trials in adults with type 2 diabetes, Foundayo 9 mg and 17.2 mg delivered superior A1C reduction and greater weight loss than Rybelsus® (oral semaglutide 7 mg and 14 mg), available as the Ozempic® pill, and Farxiga® (dapagliflozin 10 mg) Foundayo is now..."
-  },
-  {
-    "title": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
-    "url": "https://www.prnewswire.com/news-releases/first-horizon-operations-earns-2026-achievement-award-from-tncpe-302964856.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:35:00+00:00",
-    "raw_text": "MEMPHIS, Tenn., Dec. 11, 2026 /PRNewswire/ -- First Horizon Bank (NYSE: FHN) (or \"First Horizon\") is proud to announce that its Operations team has been honored with a 2026 Achievement Award by the Tennessee Center for Performance Excellence (TNCPE). This recognition highlights the...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "MEMPHIS, Tenn., Dec. 11, 2026 /PRNewswire/ -- First Horizon Bank (NYSE: FHN) (or \"First Horizon\") is proud to announce that its Operations team has been honored with a 2026 Achievement Award by the Tennessee Center for Performance Excellence (TNCPE). This recognition highlights the..."
-  },
-  {
-    "title": "Curi Responds to AM Best's Rating Decision",
-    "url": "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:35:00+00:00",
-    "raw_text": "Company reaffirms both its financial strength and the recently announced decision to discontinue medical professional liability underwriting RALEIGH, N.C., Dec. 11, 2026 /PRNewswire/ -- Curi today issued the following statement regarding AM Best's decision to downgrade the Financial...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Company reaffirms both its financial strength and the recently announced decision to discontinue medical professional liability underwriting RALEIGH, N.C., Dec. 11, 2026 /PRNewswire/ -- Curi today issued the following statement regarding AM Best's decision to downgrade the Financial..."
-  },
-  {
-    "title": "Are ARTV, FSSL, ASH, INSM Obtaining Fair Deals for their Shareholders?",
-    "url": "https://www.prnewswire.com/news-releases/are-artv-fssl-ash-insm-obtaining-fair-deals-for-their-shareholders-302964773.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:32:00+00:00",
-    "raw_text": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could..."
-  },
-  {
-    "title": "GREAT RAIL JOURNEYS INTRODUCES TWO NEW RAIL VACATIONS FOR 2027 EXPLORING THE AMERICAN SOUTHWEST AND FRENCH RIVIERA",
-    "url": "https://www.prnewswire.com/news-releases/great-rail-journeys-introduces-two-new-rail-vacations-for-2027-exploring-the-american-southwest-and-french-riviera-302964852.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:32:00+00:00",
-    "raw_text": "The Globally Trusted Leader in Rail Travel Unveils Two Immersive Escorted Vacations, From the World-Famous Albuquerque International Balloon Fiesta to First Class Rail Travel Through France CHICAGO, Dec. 11, 2026 /PRNewswire/ -- Great Rail Journeys (formerly Vacations By Rail), a globally...",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "The Globally Trusted Leader in Rail Travel Unveils Two Immersive Escorted Vacations, From the World-Famous Albuquerque International Balloon Fiesta to First Class Rail Travel Through France CHICAGO, Dec. 11, 2026 /PRNewswire/ -- Great Rail Journeys (formerly Vacations By Rail), a globally..."
-  },
-  {
-    "title": "MasterClass Brings Live Cohorts to MasterClass Certificates, Starting With AI Agent Fundamentals and AI-Powered Sales",
-    "url": "https://www.prnewswire.com/news-releases/masterclass-brings-live-cohorts-to-masterclass-certificates-starting-with-ai-agent-fundamentals-and-ai-powered-sales-302964848.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:30:00+00:00",
-    "raw_text": "Four-week live cohorts pair MasterClass Certificate courses with real-time instruction from industry leaders, AI projects tied to learners' own work, and a network of peers SAN FRANCISCO, Dec. 11, 2026 /PRNewswire/ -- MasterClass, the learning platform that gives access to the world's...",
-    "categories": [
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "network"
-      ]
-    },
-    "summary": "Four-week live cohorts pair MasterClass Certificate courses with real-time instruction from industry leaders, AI projects tied to learners' own work, and a network of peers SAN FRANCISCO, Dec. 11, 2026 /PRNewswire/ -- MasterClass, the learning platform that gives access to the world's..."
-  },
-  {
-    "title": "RH Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into RH",
-    "url": "https://www.prnewswire.com/news-releases/rh-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-rh-302964766.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:28:00+00:00",
-    "raw_text": "RH posted a third-quarter adjusted loss of $0.16 per share and cut its full-year revenue-growth outlook roughly in half as weakening housing demand weighed on results. SueWallSt notifies investors of a pending investigation into potential securities law violations. NEW YORK, Dec. 11, 2026...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "RH posted a third-quarter adjusted loss of $0.16 per share and cut its full-year revenue-growth outlook roughly in half as weakening housing demand weighed on results. SueWallSt notifies investors of a pending investigation into potential securities law violations. NEW YORK, Dec. 11, 2026..."
-  },
-  {
-    "title": "IP Atlas Media Unveils Reality IP Gamechangers™ Founding 100, Measuring the Economic Power of Reality Television",
-    "url": "https://www.prnewswire.com/news-releases/ip-atlas-media-unveils-reality-ip-gamechangers-founding-100-measuring-the-economic-power-of-reality-television-302964850.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:28:00+00:00",
-    "raw_text": "Who turns 15 minutes of fame into IP? Proprietary research introduces a six-criterion framework for evaluating the ownership, monetization, portability, and durability of Human IP. SAN FRANCISCO, Dec. 11, 2026 /PRNewswire/ -- IP Atlas Media™ today announced the launch of Reality TV...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Who turns 15 minutes of fame into IP? Proprietary research introduces a six-criterion framework for evaluating the ownership, monetization, portability, and durability of Human IP. SAN FRANCISCO, Dec. 11, 2026 /PRNewswire/ -- IP Atlas Media™ today announced the launch of Reality TV..."
-  },
-  {
-    "title": "Paralyzed Veterans of America Issues Statement of Support for the Negotiated Major Richard Star Take Care of America's Veterans Act",
-    "url": "https://www.prnewswire.com/news-releases/paralyzed-veterans-of-america-issues-statement-of-support-for-the-negotiated-major-richard-star-take-care-of-americas-veterans-act-302964847.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:25:00+00:00",
-    "raw_text": "WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Paralyzed Veterans of America (PVA) Chief Executive Officer Carl Blake today released a statement in response to the announcement of changes to the Take Care of America's Veterans Act (H.R. 9237/S. 4744). \"Paralyzed Veterans of America is pleased...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Paralyzed Veterans of America (PVA) Chief Executive Officer Carl Blake today released a statement in response to the announcement of changes to the Take Care of America's Veterans Act (H.R. 9237/S. 4744)."
-  },
-  {
-    "title": "Are ZS, TRMK, RSSS, SHLS Obtaining Fair Deals for their Shareholders?",
-    "url": "https://www.prnewswire.com/news-releases/are-zs-trmk-rsss-shls-obtaining-fair-deals-for-their-shareholders-302964763.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:24:00+00:00",
-    "raw_text": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could..."
-  },
-  {
-    "title": "$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & Company",
-    "url": "https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:15:00+00:00",
-    "raw_text": "Bain's analysis shows combined online and in-store sales from Black Friday through Cyber Monday reached a new high Almost two-thirds of US consumers say their highest shopping priority is the lowest price 90% of US consumers planned to shop during Black Friday, Cyber Monday, or another...",
-    "categories": [
-      "Networks",
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Cybersecurity": [
-        "cyber"
-      ]
-    },
-    "summary": "Bain's analysis shows combined online and in-store sales from Black Friday through Cyber Monday reached a new high Almost two-thirds of US consumers say their highest shopping priority is the lowest price 90% of US consumers planned to shop during Black Friday, Cyber Monday, or another..."
-  },
-  {
-    "title": "Edimakor Launches Christmas Sale 2026 with Up to 67% Off AI Credits and Special VIP Savings",
-    "url": "https://www.prnewswire.com/news-releases/edimakor-launches-christmas-sale-2026-with-up-to-67-off-ai-credits-and-special-vip-savings-302964800.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:09:00+00:00",
-    "raw_text": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- HitPaw Edimakor's Christmas and New Year Sale runs from December 11, 2026, to January 11, 2027, bringing exclusive holiday deals for creators. Users can save up to 67% on AI credits, get up to 65% off VIP plans plus 2,000 bonus credits, or receive...",
-    "categories": [
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "launches"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- HitPaw Edimakor's Christmas and New Year Sale runs from December 11, 2026, to January 11, 2027, bringing exclusive holiday deals for creators. Users can save up to 67% on AI credits, get up to 65% off VIP plans plus 2,000 bonus credits, or receive..."
-  },
-  {
-    "title": "The Florida Head Start Association Statement on the Head Start Performance Standards Final Rule",
-    "url": "https://www.prnewswire.com/news-releases/the-florida-head-start-association-statement-on-the-head-start-performance-standards-final-rule-302964839.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-11T20:08:00+00:00",
-    "raw_text": "TALLAHASSEE, Fla., Dec. 11, 2026 /PRNewswire/ -- Today, the U.S. Department of Health and Human Services (HHS) published a final rule titled Reducing Federal Burden for Head Start Programs that scales back many of the evidence-based standards that have helped drive the quality and impact...",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "soc"
-      ]
-    },
-    "summary": "TALLAHASSEE, Fla., Dec. 11, 2026 /PRNewswire/ -- Today, the U.S. Department of Health and Human Services (HHS) published a final rule titled Reducing Federal Burden for Head Start Programs that scales back many of the evidence-based standards that have helped drive the quality and impact..."
+    "summary": "Nationwide media tour conducted by The Electronic Transactions Association (ETA), in conjunction with D S Simon Media and in discussion with YourUpdate.TV on the topic of offering consumers critical tips to spot scams, protect their money and know what to do if they become a victim Nationwide media tour conducted by The Electronic Transactions Association (ETA), in conjunction with D S Simon Media and in discussion with YourUpdate.TV on the topic of offering consumers critical tips to spot scams, protect their money and know what to do if they become a victim"
   },
   {
     "title": "Bitget Wallet's Virtual Account Deposits Near $2M Amid Cross-Border Payment Demand",
@@ -4796,68 +4845,6 @@
     "summary": "Growthcurve will deliver a monthly creative pipeline for BitGo, spanning a huge range of creative production across audiences, channels and formats."
   },
   {
-    "title": "CBAK Energy Surpasses 300,000 Cumulative LFP Cell Shipments to a Leading Global Smart-Cleaning Robot Company",
-    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419918/0/en/cbak-energy-surpasses-300-000-cumulative-lfp-cell-shipments-to-a-leading-global-smart-cleaning-robot-company.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-11T14:00:00+00:00",
-    "raw_text": "CBAK Energy ships 300,000+ 26700FB4 LFP cells to a leading global smart-cleaning robot company for backup power in outdoor robot charging stations.",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "CBAK Energy ships 300,000+ 26700FB4 LFP cells to a leading global smart-cleaning robot company for backup power in outdoor robot charging stations."
-  },
-  {
-    "title": "Karman Industries Raises $320 Million to Build Modern Thermal and Power Infrastructure with over 3GW of Data Center Demand",
-    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-11T14:00:00+00:00",
-    "raw_text": "Karman Industries raised $320M at a $1.6B valuation to scale Gigawerx-1, its factory for water-free AI data center cooling. Customer demand tops 3GW",
-    "categories": [
-      "Data Centres",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "data center",
-        "cooling"
-      ],
-      "Industry & Market": [
-        "raises",
-        "valuation"
-      ]
-    },
-    "summary": "Karman Industries raised $320M at a $1.6B valuation to scale Gigawerx-1, its factory for water-free AI data center cooling. Customer demand tops 3GW"
-  },
-  {
-    "title": "Media Alert: Last-minute gifting made easy with Rakuten Kobo’s holiday deals",
-    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419922/0/en/media-alert-last-minute-gifting-made-easy-with-rakuten-kobo-s-holiday-deals.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-11T14:00:00+00:00",
-    "raw_text": "Rakuten Kobo is kicking off the holidays with limited-time deals on the perfect gift for every reader.",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Rakuten Kobo is kicking off the holidays with limited-time deals on the perfect gift for every reader."
-  },
-  {
-    "title": "CSPs' Indecisions Slow 5G Core Growth Except for China - Dell'Oro Group",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXZ2VW5xeFBCa1pXeGJNaFV3YWRxTzBtZ1Y4OUxpMDNoS3dJMEh1bHBsNDQ1WmxIOTdQQTlkWGI1N0M5VldvM3dnZFIwT3FWbXZXWGE4dWdEaFQxRHMzUXJNY2Q1NTk1MFhPa0V4a2xVeHRKbEdmZ3h5b2xYN3k1cENOZW5NblN0LU5qOEZWM0s?oc=5",
-    "source": "Google News: Networks",
-    "published": "2026-12-09T22:13:31+00:00",
-    "raw_text": "CSPs' Indecisions Slow 5G Core Growth Except for China Dell'Oro Group",
-    "categories": [
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "5g"
-      ]
-    },
-    "summary": "CSPs' Indecisions Slow 5G Core Growth Except for China Dell'Oro Group"
-  },
-  {
     "title": "Best NIS2 Compliance Software for 2027: 11 Tools Compared by Use Case - JD Supra",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2JnM0pzWTRhRmNqaDhOUmZiNkd5SjNEcGJJb0hqdnVXcXU1OXNQcEdQNEJNVHJQLTh2WFZUcHowVzk1eDFXVGNjcmN4REdkNzQ5S0pyU29YTDRtdlF1RVV3ZWFINjJSQnJxWnQ0MkZoVGlYRkhreGM3Z21oVHdsRWlBMVJxM3k1?oc=5",
     "source": "Google News: GRC",
@@ -5008,6 +4995,22 @@
     "summary": "Africa adopts new commitments on AI and decent work Digital Watch Observatory"
   },
   {
+    "title": "What Does GN's Hearing Exit Mean for Jabra, Hybrid Work and XR? - UC Today",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWVjbWVFUEh1elpSMy1BRzRZNEdxVmJ6Wll5TU9lWHgzVlBOVmtneGtwM2FmMjlNUGNBWHBlemJ4dWFMWFFuUDkxbFJSRXR2Y2pxQ2lsbHptTjh4N3FBRTlPQ2pFV21rcHdYeXA0LXBfSHVrdlYyTy0zaUxUZ1lFdEl3YWc4RWc?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-10T12:05:40+00:00",
+    "raw_text": "What Does GN's Hearing Exit Mean for Jabra, Hybrid Work and XR? UC Today",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "hybrid work"
+      ]
+    },
+    "summary": "What Does GN's Hearing Exit Mean for Jabra, Hybrid Work and XR? UC Today"
+  },
+  {
     "title": "Portable Desktop Computer Market To 2035: Premiumization and Hybrid Work Fuel Growth - News and Statistics - IndexBox",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWNpVEpzbWwtM2J5UmdyaEhBeGMxS3NrRHY5UjN0WHFoYnQxUTJPbzFWMS1wZWo1R2VFTFFxZTVsNVRTQmN0aTg5dzVBMV9UMy1yM0Zta29LM3RCSWpPYlZEeF9aMlJ4VTBIcXFoWl9sUXVQSERkVGVnYkNQM0puWjBYVGpneS15UnZQUWh5MlNPYU9GWVIzaFZUeWJqZW1FT0JCWGJ0MXhpRGFUbmlDUmp6dldfRDZGRTFQeDJEMHNoTHRjNnVBWUxR?oc=5",
     "source": "Google News: Digital Workplace",
@@ -5038,22 +5041,6 @@
       ]
     },
     "summary": "One in Three Australian Workers Experiences Digital Workplace Abuse, Yet Few Report It Fair Play Talks"
-  },
-  {
-    "title": "AVer Awarded 2026 TMC Labs Innovation Award for Unified Communications - EIN Presswire",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjRjcm56WnFuMGh6VzBYdW96T2FUNWtpbDVOZjdtWDRRYnZYX0xJUkR3ak1TdDMyZlIweE5WQXpodHlqUWg2RzhXNlJXLWhHT2R3b0ZkXy1pVTRhQTVlc1JGOEFGc3BzSzJTeXd6TnZxUDZYTXNfcVMwdk4zLWtfbmI1UWhDdjhvdFlGQXpPZGZnYWpsYms4ZWxwb2RERUlJODdWM1J1bktLLTBVdVFYRTVyOFJWcGo5?oc=5",
-    "source": "Google News: Digital Workplace",
-    "published": "2026-12-11T09:50:00+00:00",
-    "raw_text": "AVer Awarded 2026 TMC Labs Innovation Award for Unified Communications EIN Presswire",
-    "categories": [
-      "Digital Workplace"
-    ],
-    "matched_keywords": {
-      "Digital Workplace": [
-        "unified communications"
-      ]
-    },
-    "summary": "AVer Awarded 2026 TMC Labs Innovation Award for Unified Communications EIN Presswire"
   },
   {
     "title": "Adobe named a leader in IDC MarketScape Worldwide Employee Experience for Learning Experience Management. - Adobe for Business",
@@ -5144,26 +5131,6 @@
     "summary": "Professional Master’s in Management for Competitiveness celebrates ten years with debates on the future of work Fundação Getulio Vargas"
   },
   {
-    "title": "Desktop Computer for Laptop Market To 2035: Premiumization and Hybrid Work Drive Growth - News and Statistics - IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkRLNUlxZndiVHV3NDQxc3FKeVZrUEpIV3liaHJmUUNxTFFpWERZM3ctckF0cUlzTTFJdGc2dXZGX0NXbThWdEZIQm96QVo1d0dQa0hDQTB2Z0drcHlKWVpfclNrZTRabFBaUmFaRkFRTDhpZlNDQ29GM0UtaHFYSjRCdXJRV0J0UFNwRVEydG1kemZkZ2FkVkFuZHdZNkw1S2RfZWV6dUxNbTkzR0w3UDFnR0c4UzV6VmcxOXVFQUw0bXRVUlJsU2oxQk13SzMzbVE?oc=5",
-    "source": "Google News: Digital Workplace",
-    "published": "2026-12-09T21:21:10+00:00",
-    "raw_text": "Desktop Computer for Laptop Market To 2035: Premiumization and Hybrid Work Drive Growth - News and Statistics IndexBox",
-    "categories": [
-      "Digital Workplace",
-      "End User Computing"
-    ],
-    "matched_keywords": {
-      "Digital Workplace": [
-        "hybrid work"
-      ],
-      "End User Computing": [
-        "laptop"
-      ]
-    },
-    "summary": "Desktop Computer for Laptop Market To 2035: Premiumization and Hybrid Work Drive Growth - News and Statistics IndexBox"
-  },
-  {
     "title": "CES 2027: HP EliteBook X & X Flip G3i Notebook AI PC Features AI Power, 5G, and Recycled Materials - Techaeris",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVBWTEY5bTBTRFRXZlhsOFJoQkw3WEVCbXNCaFUtVFlkREwzMkNkSG5zQ1VuMzV5OEFNcURYZldFVjBhVVhxNnduWjFkNW9lVk94Sk1ieVRjYUE2eVVhY1AtSDMyWkp4dU5PeFduUmJIcTdKbklmN1NwVFdzNXdjdw?oc=5",
     "source": "Google News: End User Computing",
@@ -5184,30 +5151,6 @@
     "summary": "CES 2027: HP EliteBook X & X Flip G3i Notebook AI PC Features AI Power, 5G, and Recycled Materials Techaeris"
   },
   {
-    "title": "Suspected LG CNS Cloud PC Breach Puts VDI Suppliers on Edge - THE ELEC, Korea Electronics Industry Media",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iT1F1NFIwX1VjQll4MnZveWExSDNNcFZHSVRzTzdmNE9oLXZpdE1vOTN6cl9VYW1LNnMyM3dKOHJDYmRKcWdVbUxfcWtxcE5FY0Y4cEd5enEtZl9RQTFfXzRIU3lFREU?oc=5",
-    "source": "Google News: End User Computing",
-    "published": "2026-12-09T23:24:23+00:00",
-    "raw_text": "Suspected LG CNS Cloud PC Breach Puts VDI Suppliers on Edge THE ELEC, Korea Electronics Industry Media",
-    "categories": [
-      "Cloud Infrastructure",
-      "Cybersecurity",
-      "End User Computing"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud"
-      ],
-      "Cybersecurity": [
-        "breach"
-      ],
-      "End User Computing": [
-        "vdi"
-      ]
-    },
-    "summary": "Suspected LG CNS Cloud PC Breach Puts VDI Suppliers on Edge THE ELEC, Korea Electronics Industry Media"
-  },
-  {
     "title": "Forget the AI PC, HP is already in the Agentic PC era - IT Pro",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkpCOW1IZi03TWJCSW8wTFM5UVp6eFVDbmRGV1JlOGRuMVctRGF3TTlVV0lnY0NtQ21aVEVHN0x3eWxYYzc5blJPZ0NQSV9wMHhYYU9sbVVKaEpWNGFIcWhHRnVETDY1eTdpdjJpNHNOM2JtcmV1cHQxc3d0N0RPQWdDMWpFeTdxSlluc1dLSHBRRDROLUN4dkZ4T2NRelk1cEVqdHlEYVFNSzBYRXc?oc=5",
     "source": "Google News: End User Computing",
@@ -5224,22 +5167,6 @@
     "summary": "Forget the AI PC, HP is already in the Agentic PC era IT Pro"
   },
   {
-    "title": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) - Tech Critter",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHdGTFhUamZGN0xYNThsRTRsWkpFbXpaeTgtQm9pR0pOZGpmV2lud2dVQnBoMjV2UTlma2E3UFF5MENyZXBQeXV0UndRbUNnUmRvejdIbWFtSEJUTkxTb2hKVDROcTMzbWc2dktYY2YxZjhESVo5Wnl2OXE3MXdrMHE2SDQzTnc?oc=5",
-    "source": "Google News: End User Computing",
-    "published": "2026-12-11T04:00:00+00:00",
-    "raw_text": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) Tech Critter",
-    "categories": [
-      "End User Computing"
-    ],
-    "matched_keywords": {
-      "End User Computing": [
-        "ai pc"
-      ]
-    },
-    "summary": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) Tech Critter"
-  },
-  {
     "title": "HPQ: AI PC Strength Looks Priced In, Margin Pressure Still Sets The Ceiling - Simply Wall St",
     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOak84RW5odHFvS2hmNk16YS1HRFRmcVJmeTF0NmkzY0RvSmNkblNDUFNNcURuOHM0TnR0WWRrMy02enNxalF3OUVBZTNNWGxOM0tTR05lZVlEMF92UmtuaVItczJmdXlUN3JCUXQ3OU9EVEtMeGVKTFNua2NtTG1ZLS1sRWhwUGlPc00xdF8yclhYczNOZWJmMGdadEI5bFJEM3JhNzE2Rzk5TE1MU2tEVnpRdlJEcFpqQWRFZmFueXVYRnVmS0F1MHRXdzc5eVp2Y1dZZ2JtcExEcHQ3aU5YM2duUUlFRkhaTkwwa0EzaE9wTU0zYU5LbTgxbVluLUU3U2JfLUpTUHY4dExWQ0JPQlczYkRqQ01RVE1hQ3dFY0kxb2ppVDlxdm02ampuVE85OHNydFU3dDFEY0pGZlYyeHg5RFdxeG9WNkE?oc=5",
     "source": "Google News: End User Computing",
@@ -5254,6 +5181,22 @@
       ]
     },
     "summary": "HPQ: AI PC Strength Looks Priced In, Margin Pressure Still Sets The Ceiling Simply Wall St"
+  },
+  {
+    "title": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) - Tech Critter",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHdGTFhUamZGN0xYNThsRTRsWkpFbXpaeTgtQm9pR0pOZGpmV2lud2dVQnBoMjV2UTlma2E3UFF5MENyZXBQeXV0UndRbUNnUmRvejdIbWFtSEJUTkxTb2hKVDROcTMzbWc2dktYY2YxZjhESVo5Wnl2OXE3MXdrMHE2SDQzTnc?oc=5",
+    "source": "Google News: End User Computing",
+    "published": "2026-12-11T04:00:00+00:00",
+    "raw_text": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) Tech Critter",
+    "categories": [
+      "End User Computing"
+    ],
+    "matched_keywords": {
+      "End User Computing": [
+        "ai pc"
+      ]
+    },
+    "summary": "Your Local AI PC Is Only as Good as Its Storage (feat. ADATA LEGEND 860) Tech Critter"
   },
   {
     "title": "YouTube tests conversational AI editing tools - Social Media Today | News",
@@ -5292,6 +5235,22 @@
     "summary": "Giga debuts AI shopping agent for retailers Retail Customer Experience"
   },
   {
+    "title": "Widewail: Closing the customer experience execution gap in automotive retail - Automotive News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXZ3LVN6LXY2VGMxLXU3V3p3TVJNNlg2eVhsZFF6OFNTa1hrd1ZERExnY0N0el9qSVEtUWRoR2EtMGVuaV9ZQ0xwODJkblRYUEhGWFBuNGhCTGI1OG5CQUxzMExNYkdvWVJqa2l4RnVQaFlXN2VYLXAzYTJMam9pV0E5bzZXbU1rZENGb2g5UTRWNzhsVEZ6VXJoajFEWTUtYVVjYnpqaDViQy1zTy1vTmp6YkhROUY4M0RfQ1hUeV8xMXRnaXc?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-10T16:33:00+00:00",
+    "raw_text": "Widewail: Closing the customer experience execution gap in automotive retail Automotive News",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Widewail: Closing the customer experience execution gap in automotive retail Automotive News"
+  },
+  {
     "title": "Customer experience trends 2027: balancing AI with human connection - Zoom",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pVWR6ZlNPVlJkRy1lYUhXTk10QXJwckVfT3cxX0Q1T1MxcnRKRW1RV1ZFNTg2SVRUWnNVREpPZy1TbkE4YzRiZXVEX2tjSGNaaVhGbnFFSnZ1N2ZqeEZOZzUxN0dFdi1JZ0E4VG1R?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -5310,42 +5269,6 @@
       ]
     },
     "summary": "Customer experience trends 2027: balancing AI with human connection Zoom"
-  },
-  {
-    "title": "Widewail: Closing the customer experience execution gap in automotive retail - Automotive News",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXZ3LVN6LXY2VGMxLXU3V3p3TVJNNlg2eVhsZFF6OFNTa1hrd1ZERExnY0N0el9qSVEtUWRoR2EtMGVuaV9ZQ0xwODJkblRYUEhGWFBuNGhCTGI1OG5CQUxzMExNYkdvWVJqa2l4RnVQaFlXN2VYLXAzYTJMam9pV0E5bzZXbU1rZENGb2g5UTRWNzhsVEZ6VXJoajFEWTUtYVVjYnpqaDViQy1zTy1vTmp6YkhROUY4M0RfQ1hUeV8xMXRnaXc?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-10T16:33:00+00:00",
-    "raw_text": "Widewail: Closing the customer experience execution gap in automotive retail Automotive News",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "Widewail: Closing the customer experience execution gap in automotive retail Automotive News"
-  },
-  {
-    "title": "Why CCaaS Vendors Are Saying Yes to Microsoft CCI - CX Today",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wTUtqc05Sc0cxcGJCN3dESERYTUNnMmtBbmJXVGliZTF5MFo3ZUlPOUhFNU9FRVV3TWY0aFlsa3ItenFYZi1TQkZwRU1FMU9PRmlzN205XzQ1b1hXTTNWSzkwUmtHcnZFdHNobUM5emtkWnhLUTYtYw?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-10T09:01:40+00:00",
-    "raw_text": "Why CCaaS Vendors Are Saying Yes to Microsoft CCI CX Today",
-    "categories": [
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "vendor"
-      ],
-      "Digital Customer Experience": [
-        "ccaas"
-      ]
-    },
-    "summary": "Why CCaaS Vendors Are Saying Yes to Microsoft CCI CX Today"
   },
   {
     "title": "Industrial Copilots Move Beyond Conversational AI Toward Agentic Industrial Workflows - ARC Advisory",
@@ -5398,22 +5321,6 @@
       ]
     },
     "summary": "[VIDEO INTERVIEW] Laurence Bloch (Plaza Athénée): “People Still Have a Bright Future in the Luxury Customer Experience” Luxus Plus"
-  },
-  {
-    "title": "Adobe and OpenAI advance creativity, productivity and customer experience with agentic AI - Adobe",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbnJ6THRFblZkUGVVQlAyeEFVbVpxTkhWVFkxMXJSWWR5N2lUOFR3UDBLcnprZDAyQVpGZVdLWkVWaGhvVXUzWHp6dGEtMG5ZamdUbjBUODhGeTdCdVJKbWhHV2l2Q0RQTnh3OG9pbTk2el9zX2xEVnRNeUFUbHczMHpVcUhVdldVLWpvVHpTWXBwTXpBaW5vNzd2TXM3THltLVAtcEdlWXJkU00wUVJmWURINFRaYThZODRIQQ?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-09T22:06:20+00:00",
-    "raw_text": "Adobe and OpenAI advance creativity, productivity and customer experience with agentic AI Adobe",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "Adobe and OpenAI advance creativity, productivity and customer experience with agentic AI Adobe"
   },
   {
     "title": "Lululemon takes shoes off the shelf - Retail Customer Experience",
@@ -5485,6 +5392,22 @@
     "summary": "Why Most Contact Center AI Fails Before It Even Starts CX Today"
   },
   {
+    "title": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGVxa2hYeGtKaXh6MWRzR0F6c2hfUGRHbVU5WkJTd1p1MVhtVGRJZUJIUUR0RDZONmdmZ3RPQUl0ZEZFNnhqV3FmUEhVWUJ3RHV3SXI4QnhoQW90U1B5WFkzMjlvSHRFc3J1YXVqdzZ1WVJMZWstU0ZaYUktZ01hbmQxdlh2OFlsLXZBbWR5NmdZcXlqT2ZURkNMeDBWYkk?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-10T13:12:00+00:00",
+    "raw_text": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) Seeking Alpha",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) Seeking Alpha"
+  },
+  {
     "title": "Spark and AKQA roll out new mobile platform to upgrade telco customer experience - marketech apac",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSldpTE54andVbGdtbUt4TW9FaUR1U1hEZmloYVdPbWVrZURnRzdWSDFjN0ItLTVPdTJqVWRkRk9feDNHTUZpUGwzWUE3Skpyd2hVanpoRHV5RW1zWXVOZjRWaGhpazA2WGd6SV9qdElCS2lWbmoyRjVEQkNwUFZBYU1sWG55NEhzcy15a0o3UlB2TlRMU1ZmNTdXSXJOVTlMWS1Wd25vWlR1a3k0?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -5505,20 +5428,20 @@
     "summary": "Spark and AKQA roll out new mobile platform to upgrade telco customer experience marketech apac"
   },
   {
-    "title": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) - Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGVxa2hYeGtKaXh6MWRzR0F6c2hfUGRHbVU5WkJTd1p1MVhtVGRJZUJIUUR0RDZONmdmZ3RPQUl0ZEZFNnhqV3FmUEhVWUJ3RHV3SXI4QnhoQW90U1B5WFkzMjlvSHRFc3J1YXVqdzZ1WVJMZWstU0ZaYUktZ01hbmQxdlh2OFlsLXZBbWR5NmdZcXlqT2ZURkNMeDBWYkk?oc=5",
+    "title": "Qualtrics Appoints Gabriele Masili As Chief Customer Officer To Expand AI-Driven Customer Experience Operations - Pulse 2.0",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ194YjRYRjFGQVlFcmJwb04yRER1NjdoSEtVLXczdzhzWHlRN2ttcVo1TE9vNV84UHJJMEh5clBQNndEZ1RaYjJKeUFuSjRTMHlZZkJud2VSTm5ZY1RwMTBfUmRKSTdVcEw0Z0VOQzBKZEQ4SnJaNzZnNVc5d0FURjdFT1QwX0dVSVRGRXBoUnQ1WTRSbUJiN2RwcDYwNlcyN0ZIT0FKTHl2U3NUTTY2VTBwa29zSHJ2cFNHZXBzMUxjOWM1Xy00TE04NA?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-10T13:12:00+00:00",
-    "raw_text": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) Seeking Alpha",
+    "published": "2026-12-11T17:27:54+00:00",
+    "raw_text": "Qualtrics Appoints Gabriele Masili As Chief Customer Officer To Expand AI-Driven Customer Experience Operations Pulse 2.0",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "omnichannel"
+        "customer experience"
       ]
     },
-    "summary": "Chewy: The Omnichannel Opportunity Is Still Underestimated (NYSE:CHWY) Seeking Alpha"
+    "summary": "Qualtrics Appoints Gabriele Masili As Chief Customer Officer To Expand AI-Driven Customer Experience Operations Pulse 2.0"
   },
   {
     "title": "Analysis: Fed signals tougher 2027 for borrowers, deals - Retail Customer Experience",
@@ -5565,6 +5488,22 @@
     "summary": "Dozens of Famous Footwear stores on closure path Retail Customer Experience"
   },
   {
+    "title": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty - ADWEEK",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3NvYUswU1R4VnF5RVdtZ0U1VFV6b2liclNWQmtBNzlPelBQTjJEMTlSZ1JieXpxSGJYV1pMX3kzUzJEMlV3cHZaeFBHVUh3SXFVTWpzdXlPdGtTdEVaR1RkdlBVNEkxemRCcUtKc1l4VXFjREFZN0NoV1VqS243T3lxbGw2dFNIVlRmOXJPaWRLVVFvRmZXbGNLUndxM2kzM2tDdzM1ekV5a09HekhqYjV6SHp5cW9OY1o4clJFbjd6dkNfTE80N1FzNGhnbGNWSnFPSU1RdGg?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-10T19:57:34+00:00",
+    "raw_text": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty ADWEEK",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty ADWEEK"
+  },
+  {
     "title": "The new rules of customer experience: What 2026 revealed - Bizcommunity",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOGtEaDhvZ083R3N1cUkzV2hVV0Fhclo4UklnSlRid3F5cnhMMFJkV2drVVByNFFUWFVoSldtLTJ4d3FIcVNNcFNrOWVkeXozYURxWkx2aXVRQndJeFdac3k0LVJVV1VuTFpOaDlyNnItUVdITWhTMlMwRTZidjV5TXoxTGs2VEpSakxOMENMeHA3Zmt2d3QyYXBMTkF3TjNmSXc?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -5598,22 +5537,6 @@
     "summary": "Returns, refunds and fake products remain e-commerce's biggest customer experience problems Storyboard18"
   },
   {
-    "title": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty - ADWEEK",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3NvYUswU1R4VnF5RVdtZ0U1VFV6b2liclNWQmtBNzlPelBQTjJEMTlSZ1JieXpxSGJYV1pMX3kzUzJEMlV3cHZaeFBHVUh3SXFVTWpzdXlPdGtTdEVaR1RkdlBVNEkxemRCcUtKc1l4VXFjREFZN0NoV1VqS243T3lxbGw2dFNIVlRmOXJPaWRLVVFvRmZXbGNLUndxM2kzM2tDdzM1ekV5a09HekhqYjV6SHp5cW9OY1o4clJFbjd6dkNfTE80N1FzNGhnbGNWSnFPSU1RdGg?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-10T19:57:34+00:00",
-    "raw_text": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty ADWEEK",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty ADWEEK"
-  },
-  {
     "title": "Powerfleet Appoints Cam Geiger as Chief Experience Officer to Accelerate Customer Experience and Digital Transformation - PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbGhXWGwyMVJIZkF5WExleFNLcjZfcEltb2Qyb0hMVEpHX0tlM0R5RmJVRWRNNFVZUU1wQ1pXSmpuN1NuM0pHd0Y2Z2tUbkRGcEY1aHY4ZW0yMXZ5YjFnMjdWcEk2N0xGdHl3UlZRUFhJQjZnTGVkOFlOZTJ3Y29ScjlRSkZJZWkxSXg4bTB5ZnpQUVN1X1QwNEFPejBuZm1FbFhJV2NZb3pvcWxOWDlNRjRWY3ZTUmZ0Q2hKVm5YUkt1Zy1FaGRvdHVmemFKaEdKaERUSERTOG0tYUZUV0NTTm9vZG1aUW02cElMQzUwdUNuWlhsMGJaUUI1WlQ0ZDdpUjU1em53?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -5634,22 +5557,6 @@
     "summary": "Powerfleet Appoints Cam Geiger as Chief Experience Officer to Accelerate Customer Experience and Digital Transformation PR Newswire"
   },
   {
-    "title": "IHCL wins top customer experience honours at The State of CX India 2026 - Hotelier India",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVldsRFZkR3NZeUdpZE9uQXBsYUh2dEZRVVl1WVRiRi0zX1daLWVSeEJUNEEzZmUyWDl0b0UwbkpPeVZySUpCenpFU1NFQXhkQ1UxanBIZmFJSnZXNDl5WDlodXBIODFQdmRaelF1SnM3c1JYTWc3dTdzN1VOWDRMb0toV2pEZFZQZkxmWGpYdUVQeHM3d2I4VWd0aHdiR2psZTJiTFR5cTkwZVRBa0ZGRm5B?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-11T12:36:54+00:00",
-    "raw_text": "IHCL wins top customer experience honours at The State of CX India 2026 Hotelier India",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "IHCL wins top customer experience honours at The State of CX India 2026 Hotelier India"
-  },
-  {
     "title": "Amazon same-day grocery delivery now serving 3K US cities - Retail Customer Experience",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGRPZGFMeGlhOC1oYzlvOXJ3ZlJCZEtHVUU2ZlAta3dHLWFsVC1aRk5wVHg1SVNibnZyNDY1M1VJTFlXZDNGNWFjaEN2Rk9JMHdBbFk0U0o3SUVfUUk1RVUzUVZXamZoZHh5RGF3Y2ZmS0NqMTBBWWJYWm02VmR0X0hFWWRDRlVTZ3VHa3RzZDRQOThQeTBkVXhTT3JYMVRoYzU1Q3Aybw?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -5666,20 +5573,20 @@
     "summary": "Amazon same-day grocery delivery now serving 3K US cities Retail Customer Experience"
   },
   {
-    "title": "The omnichannel charity - The Irish Times",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjY1MWNEckRITVZ3ODA1WmpyNm4wSWlfRElJaV9KeE0wWnpjNjl2ci1YLUhCWnJWTHBlOGR6SFJObkVPenk3V3o3VXB4bG1tMHBITWJzZTNlT2hTMXVxSkJYMnBObjVZMWd3SnNBM0o5cUZjZldvOWVkNTI4YVNibjl4ay0?oc=5",
+    "title": "IHCL wins top customer experience honours at The State of CX India 2026 - Hotelier India",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVldsRFZkR3NZeUdpZE9uQXBsYUh2dEZRVVl1WVRiRi0zX1daLWVSeEJUNEEzZmUyWDl0b0UwbkpPeVZySUpCenpFU1NFQXhkQ1UxanBIZmFJSnZXNDl5WDlodXBIODFQdmRaelF1SnM3c1JYTWc3dTdzN1VOWDRMb0toV2pEZFZQZkxmWGpYdUVQeHM3d2I4VWd0aHdiR2psZTJiTFR5cTkwZVRBa0ZGRm5B?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-11T07:44:09+00:00",
-    "raw_text": "The omnichannel charity The Irish Times",
+    "published": "2026-12-11T12:36:54+00:00",
+    "raw_text": "IHCL wins top customer experience honours at The State of CX India 2026 Hotelier India",
     "categories": [
       "Digital Customer Experience"
     ],
     "matched_keywords": {
       "Digital Customer Experience": [
-        "omnichannel"
+        "customer experience"
       ]
     },
-    "summary": "The omnichannel charity The Irish Times"
+    "summary": "IHCL wins top customer experience honours at The State of CX India 2026 Hotelier India"
   },
   {
     "title": "Is SoundHound AI (SOUN) Cheap On The Conversational AI Shift? - Simply Wall St",
@@ -5698,11 +5605,11 @@
     "summary": "Is SoundHound AI (SOUN) Cheap On The Conversational AI Shift? Simply Wall St"
   },
   {
-    "title": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report - MediaNews4U",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXpqc2xFMGVoQmh0bzFsX3B3UkR3SGs2UEo4aGJHV19lTlJfRXB6cmdwNkYwbjZieEljZDZRRU9UTXhhYllaRVhqVWE1U1Y4a3poU3M0TkhTMUVrQTl1X1IxcWFqOU9SUzFfdVdiN2p5WkNlbmNjdmlzSEtTcnVoa2Z3QTU1bm16Q092bzBkLXRta0lzTjhyMlRzdl84U0ZReVVHRFh5QmptSDRRTG95bXVuYi1oLTFRdmpubUJB?oc=5",
+    "title": "MarketersMEDIA Newswire Earns 5 G2 Winter 2027 Badges With Perfect Scores in Customer Experience - USA Today",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1BNUUpvM2tFMkhWWnJMaDdXZ2o3WktjT2JoNFFwWGdna1VLRkp6ZGFCWVlPQjdma0trV1RHUmtHMGc1dVY1ZTlIcXJJakhBN3R1MEExa0FOM0tFOGk4U25hcVNrWW9QNEN4MDh3UHlrbkN4VDNGdWpEVmtubWw2YnhHa0poQTItV2tlR0IybXd3c1JVUWhLcmozTXdpLVlHVDgwRXoxUE5LSnoxYXRPOEpfcXhWdWVuVEo3RE5hNFVLQWZZV0NaQUdMcTNHbW1xbHFsZ3ZvVmdkeVZCRHhSSnBn?oc=5",
     "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-11T06:30:48+00:00",
-    "raw_text": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report MediaNews4U",
+    "published": "2026-12-10T12:29:08+00:00",
+    "raw_text": "MarketersMEDIA Newswire Earns 5 G2 Winter 2027 Badges With Perfect Scores in Customer Experience USA Today",
     "categories": [
       "Digital Customer Experience"
     ],
@@ -5711,7 +5618,23 @@
         "customer experience"
       ]
     },
-    "summary": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report MediaNews4U"
+    "summary": "MarketersMEDIA Newswire Earns 5 G2 Winter 2027 Badges With Perfect Scores in Customer Experience USA Today"
+  },
+  {
+    "title": "The omnichannel charity - The Irish Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjY1MWNEckRITVZ3ODA1WmpyNm4wSWlfRElJaV9KeE0wWnpjNjl2ci1YLUhCWnJWTHBlOGR6SFJObkVPenk3V3o3VXB4bG1tMHBITWJzZTNlT2hTMXVxSkJYMnBObjVZMWd3SnNBM0o5cUZjZldvOWVkNTI4YVNibjl4ay0?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-11T07:44:09+00:00",
+    "raw_text": "The omnichannel charity The Irish Times",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "omnichannel"
+      ]
+    },
+    "summary": "The omnichannel charity The Irish Times"
   },
   {
     "title": "Fed rate hike will impact retailer tech advancements, store footprint plans - Retail Customer Experience",
@@ -5732,6 +5655,22 @@
       ]
     },
     "summary": "Fed rate hike will impact retailer tech advancements, store footprint plans Retail Customer Experience"
+  },
+  {
+    "title": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report - MediaNews4U",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXpqc2xFMGVoQmh0bzFsX3B3UkR3SGs2UEo4aGJHV19lTlJfRXB6cmdwNkYwbjZieEljZDZRRU9UTXhhYllaRVhqVWE1U1Y4a3poU3M0TkhTMUVrQTl1X1IxcWFqOU9SUzFfdVdiN2p5WkNlbmNjdmlzSEtTcnVoa2Z3QTU1bm16Q092bzBkLXRta0lzTjhyMlRzdl84U0ZReVVHRFh5QmptSDRRTG95bXVuYi1oLTFRdmpubUJB?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-11T06:30:48+00:00",
+    "raw_text": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report MediaNews4U",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "68% of Indian consumers walk away over poor customer experience: State of CX India 2026 Report MediaNews4U"
   },
   {
     "title": "Banks improve customer experience as focus shifts to AI-led, connected journeys - BusinessLine",
