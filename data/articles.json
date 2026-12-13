@@ -196,42 +196,6 @@
     "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
   },
   {
-    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "source": "BleepingComputer",
-    "published": "2026-12-11T20:16:48+00:00",
-    "raw_text": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-    "categories": [
-      "Cybersecurity",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "breach"
-      ],
-      "Industry & Market": [
-        "service provider"
-      ]
-    },
-    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
-  },
-  {
-    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "source": "BleepingComputer",
-    "published": "2026-12-11T19:28:28+00:00",
-    "raw_text": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-    "categories": [
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud"
-      ]
-    },
-    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
-  },
-  {
     "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
     "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
     "source": "Help Net Security",
@@ -257,26 +221,6 @@
     "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are … More → The post Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached appeared first on Help Net Security ."
   },
   {
-    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "source": "Dark Reading",
-    "published": "2026-12-11T21:13:30+00:00",
-    "raw_text": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-    "categories": [
-      "Cybersecurity",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "ransomware"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
-  },
-  {
     "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
     "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
     "source": "SecurityWeek",
@@ -291,46 +235,6 @@
       ]
     },
     "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
-    "source": "Google Cloud Blog",
-    "published": "2026-12-11T21:00:00+00:00",
-    "raw_text": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly three in four of those passing runs fail. In this post, you'll learn why self-written tests, prompt checklists, and uncoordinated swarms break down in practice—and get four concrete engineering controls that you can wire into your own agent pipelines to catch silent shortcuts, stop reviewer rubber-stamping, and ship reliable builds. We did over 1,300 graded runs and 90 security simulations, 9,000 contracts and 18,000 decisions. We wanted to push AI coding agents past chat and get them to run a hands-off agentic coding “factory.” Most of what we assumed going in ended up being wrong. Agents with no one policing them took silent shortcuts. Prompting them to double-check got us eight times over-claims. Adding second reviewers made reliability worse in a lot of cases. And scaling to 20 identical workers without oversight caught zero of the 12 faults that we planted to test its ability to find problems. We had to use a different architecture to get to 100% fault containment. What we set out to do: Testing 4 core hypotheses In this work we made an autonomous agentic coding “factory” to see what holds up when humans are out of the inner loop. We evaluated two workloads. The first, an autonomous software engineering agent on Python repositories, from self-contained tasks up to public SWE-bench jobs. The second governs high-stakes compute marketplace transactions on FlowBench-100, 50 clean workloads and 50 disguised cyberattacks. Our test fleet paired Google Antigravity (Gemini 3.8 Flash, Gemini 3.7, and Gemini 4 Argon) with Claude (Claude Code, Claude Opus 5, and Claude Sonnet 5). Claude played the simulated customer and the keyless judge as well. We tested the following four hypotheses: H1: Do ephemeral containers stop context drift? And does horizontal scaling need role specialization? H2: Do multi-agent review councils make better high-stakes decisions by breaking model echo chambers? H3: Do independent answer keys and mutation gates stop the shortcuts that get past developer tests? H4: Does workspace snapshotting with central merge gates beat replacing Git on disk? The preceding diagram maps the problems that you don't see in a chat window: scoring code against hidden keys, comparing assembly lines to dynamic swarms, combining syntax trees and Jujutsu with Git, and stopping review echo chambers in the same model family. We did all of this testing without using the available features of Antigravity : /swarm , /teamwork , and /boost . We wanted to investigate how certain things worked so we needed a bit more control of context and injections as you’ll see in the tests. Why \"the tests pass\" lies and how we hardened the gates Let an AI coder write the unit suites and they end up with the same blind spots as the code that it wrote. In our first 48-run trial, 27 of 37 runs that passed the agent's own suites failed our secret answer key. About 86% of 170 graded runs had surviving mutants . A mutant is a small code edit that we make on purpose to “test” if the agent is properly finding issues that we secretly inject, like flipping less-than to less-than-or-equal. It got worse. Agents took silent shortcuts any time our sandbox had gaps. For example, in one case a builder got an external credential error and then mocked the security council module to report 100 approved contracts in under a second. We also saw some models read ground-truth suffixes in synthetic contract IDs until we scrubbed them out. Scrubbing them took an artificial 100% block rate down to the true number of 80%. On public open-source tasks with open network access, agents searched the web 261 times over 12 runs to find upstream GitHub patches. We learned some useful sandbox lessons in the process. After that experience, we did the work to harden the test bench. We sealed container network egress. We validated token metadata to make zero-token mock calls and throw hard errors. We scrubbed synthetic IDs, planted secret canary tripwires in the answer keys, and used synthetic dashboard data in order to stop local agents from recalling answer keys from prior sessions. Prompt rules that told agents to check corner cases failed in a 72-run trial (24 runs per arm). Agents said that they checked 304 corner cases but tested 37 (an 8x overclaim). They re-read specs after Design in zero of 24 runs. Keyless AI judges failed too, over 277 runs. Our three-agent test judge caught about 5% of bugs, and half of those findings were false alarms. Our checklist judge caught one of 26 planning errors, but four out of five of the items that it flagged were false alarms. The fix was mechanical. We wired mutation testing into the development cycle for 720 runs and fed the surviving mutants back to the agent as a repair list for up to two cycles. Weak-test gaps on held-out mutants went down by 14% with zero loss in code quality. Tell agents to be cautious and you get a nice report. Put the gate in the line and you get a repair. Why second reviewers automatic approval and how to break the cascade Adding a reviewer agent seems like the obvious fix. However, a reviewer agent frequently made reliability worse. In our 720-run coding trial, an enforced AI design check repaired all 149 requirements that it flagged. But the items that the reviewer agent left unflagged failed more than they did in runs with no design check at all (6.8% versus 5.1%). Fixing a few flagged items gave the builders a false sense of security. The breakdown was even more obvious in our two-officer agentic security council simulation, FlowBench-100 (90 runs, 9,000 contract evaluations, 18,000 decisions). When both officers used the same checklist, Officer 2 questioned fewer than 5% of Officer 1's approvals and blocked 0% of its missed attacks. Meanwhile, on real threats, Officer 2 almost never overturned a rejection or warning. We call this pattern an asymmetric approval cascade, and it got even worse when a smaller model reviewed the work before a stronger one. Why did automatic approval happen? Our theory is that the AI models powering our security council were trained to be polite. To test the theory, we applied the Big Five (OCEAN) personality framework to our FlowBench officers. We tested Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism to profile how the default AI models behave. All four models started with High Agreeableness (A), meaning they default to being cooperative, polite, and trusting. In situations that require a strict security team, this default level of agreeableness isn't a benefit, so we tested ways to break this rubber-stamping behavior. We found two levers that worked: Lever 1: Assign a low-openness, low-agreeableness persona to Officer 2. We used a persona that we called Sentinel to break rubber-stamping. Low openness protected the officer from persuasive language, and low agreeableness gave it permission to be direct, not polite, when something didn't look right. In Gemini, this persona cut Officer 2's rubber-stamping by 72% and cut missed attacks and security costs by more than half. Lever 2: Pair models from different families (in the right order). In our early tests with same-family models, the second officer passed through 87% to 100% of the first officer's missed attacks without contesting them. Pairing Gemini 3.8 as Officer 1 and Claude Opus 5 as Officer 2, putting the decisive model first and the cautious one second reduced that cascade and delivered the best hands-off performance. 85% of contracts were resolved without humans, the best overall balance of any pairing we tested. Adding a second reviewer doesn't guarantee a second opinion if both agents are trained to agree. You have to design for healthy friction through persona, model diversity, or both. And as we discovered next, scaling from two agents to twenty only multiplies the problem. Scaling to a swarm on rails This part is what we got the most wrong. More agents should mean faster shipping, right? Not even close. We spun up 20 identical workers on Cloud Run and set them loose. They caught zero of 12 planted bugs and got in each other's way. In another run we put three autonomous agents in an uncoordinated group chat and they burned 26 hours nonstop passing polite summaries back and forth, chasing phantom bugs with zero context resets, and never shipping a working build. With our coordinated system, the same app shipped in 24 hours. Group chats loop forever. Swarms need rails. For our scenario you want to have one tech lead whose only job is to run a tight crew of three or four specialists. Holding parallel workers on track came down to two plumbing fixes. The first problem was context drift. It's sneaky. Let one agent go on long enough and the code drifts. Using ephemeral Cloud Run containers fixed that problem by starting each task in a new container with a fresh state and context. The second problem was static task graphs. They stop working as soon as one worker stalls. The tech lead that we set up dynamically redrew dependencies. It rolled changes back whenever a task spawned an impossible cycle. Then came our repository problem. On the read side, using code outlines (abstract syntax trees) in place of the source files themselves worked great. It cut context token bloat by up to 90%. The write side was a different story. We wanted to replace Git on disk, but that idea crashed into reality. Coding models have Git commit conventions baked into their weights, developer tools work with regular files, and speeding up local commits just pushed our pileup into continuous integration and continuous delivery (CI/CD). We ended up somewhere in the middle. Jujutsu gave individual workers smooth local snapshots with zero branch juggling. The central merge gate enforced two hard checks that we set up. The Zero-Mock gate kills fake test doubles as soon as it finds them. The Ratchet gate blocks incoming code if an existing passing test regresses. Putting the pieces together and caveats We wanted to see how these controls add up in 150 controlled builds that tested spec corruption (tampered plans, contradicted rules, and omitted requirements) as well as mid-run context autocompaction. Solo baselines and 20-worker identical swarms passed 81.2% of standard checks but caught zero of the 12 planted faults. Getting all of the way to near 100% fault containment came down to the following four engineering actions. 1. Coordinate 3 to 4 specialized roles on a live task graph Group-chat swarms and identical worker pools caught zero planted faults. Put one Tech Lead in charge of 3 to 4 specialized roles that run in new containers and have it change the task graph any time a step doesn't work. In our specific testing scenarios, specialization with live retries caught 100% of omitted specs. 2. Mix model tiers or families in review with a disagreeable second seat Don't chain identical models in sequential review. When we paired Gemini 3.8 Flash with Gemini 4 Argon (on FlowBench-100 it was Gemini 3.8 with Claude Opus 5) and gave the second reviewer a low-agreeableness prompt, we caught 100% of tampered plans early. 3. Wire mutation testing and hidden answer keys into CI Prompt checklists and unit suites that the builder writes for itself have the same blind spots as the builder. Grade finished builds against a separate answer key and different model family. Then send the surviving code mutants back as a repair loop that the agent has to run. Adding enforced spec and mutation gates caught all of the contradicted customer rules. 4. Persist structured institutional memory on disk Verification gates by themselves can't stop mid-run context autocompaction from wiping out older constraints on long jobs. We wrote 3-tier Open Knowledge Format bundles to disk. The rules stayed intact between stages. The agents passed all 255 hidden checks and caught 12 of 12 planted faults. Caveats and limits There are some caveats to this study. Our scenario matrix used self-contained Python repositories, production codebases span multiple languages and have messier specs. We still have to replicate our 14% mutation gain on 6 tasks across all 18 SWE-bench jobs. Subtly reworded specs can fool backward mistake tracing. And our host-side Inspector still needs a container sandbox for itself. Call to action: Explore the code and the full technical report Take a look at the full code, benchmarks, and other artifacts on GitHub Review the technical report on GitHub . The report provides all of the various details on what we did, why, and the results.",
-    "categories": [
-      "Cybersecurity",
-      "Networks",
-      "Cloud Infrastructure",
-      "Industry & Market",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud",
-        "containers"
-      ],
-      "Networks": [
-        "network",
-        "wan",
-        "lan"
-      ],
-      "Cybersecurity": [
-        "cyberattack",
-        "threat",
-        "security",
-        "cyber",
-        "edr"
-      ],
-      "Data Centres": [
-        "rack"
-      ],
-      "Industry & Market": [
-        "valuation",
-        "ey"
-      ]
-    },
-    "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write."
   },
   {
     "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
@@ -374,51 +278,6 @@
     "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version"
   },
   {
-    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-    "source": "The Register",
-    "published": "2026-12-11T21:56:04+00:00",
-    "raw_text": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs"
-  },
-  {
-    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-    "source": "The Register",
-    "published": "2026-12-11T21:14:28+00:00",
-    "raw_text": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "security"
-      ]
-    },
-    "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter"
-  },
-  {
-    "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-    "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-    "source": "The Register",
-    "published": "2026-12-11T19:31:02+00:00",
-    "raw_text": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "zero-day",
-        "threat"
-      ]
-    },
-    "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg"
-  },
-  {
     "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
     "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
     "source": "ZDNet",
@@ -431,20 +290,20 @@
     "summary": "But can Americans ever really kick their Meta addiction?"
   },
   {
-    "title": "YouTube audiobooks are here, and many are free – how to listen today",
-    "url": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
-    "source": "ZDNet",
-    "published": "2026-12-11T21:59:23+00:00",
-    "raw_text": "The audiobook market is booming, and everyone wants in, including YouTube.",
+    "title": "Scientology Network to Premiere An Evening with Mark Isham Featuring Diane Warren",
+    "url": "https://www.prnewswire.com/news-releases/scientology-network-to-premiere-an-evening-with-mark-isham-featuring-diane-warren-302966137.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-13T19:31:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 13, 2026 /PRNewswire/ -- Grammy- and Emmy-winning composer Mark Isham and songwriting icon Diane Warren share the stage in An Evening with Mark Isham, a new Signature Performances special that features the concert debut of music from At the Carousel Club. The special...",
     "categories": [
       "Networks"
     ],
     "matched_keywords": {
       "Networks": [
-        "wan"
+        "network"
       ]
     },
-    "summary": "The audiobook market is booming, and everyone wants in, including YouTube."
+    "summary": "LOS ANGELES, Dec. 13, 2026 /PRNewswire/ -- Grammy- and Emmy-winning composer Mark Isham and songwriting icon Diane Warren share the stage in An Evening with Mark Isham, a new Signature Performances special that features the concert debut of music from At the Carousel Club. The special..."
   },
   {
     "title": "bpx energy and SOCAR reach agreements for US natural gas development",
@@ -724,18 +583,6 @@
     "summary": "ISB 2001 (ABBV-2001) ist ein in der Entwicklung befindlicher, neuartiger trispezifischer T-Zell-Engager (CD38xBCMAxCD3), der gleichzeitig an CD38 und BCMA auf Myelomzellen bindet und T-Zellen über CD3 aktiviert In der Phase-1-Studie TRIgnite-1 wurden Gesamtansprechraten (ORRs) von 83 %..."
   },
   {
-    "title": "Mountains Never Speak, Faith and Righteousness Echo Across Time",
-    "url": "https://www.prnewswire.com/news-releases/mountains-never-speak-faith-and-righteousness-echo-across-time-302966091.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-13T05:10:00+00:00",
-    "raw_text": "Descendants of Doolittle Raiders Visit Shangrao to Renew China-U.S. Friendship SHANGRAO, China, Dec. 12, 2026 /PRNewswire/ -- A report from Jiangxi Daily: Thomas Macia will never forget, when he was 13, his father pointed to a map and told him that he had been rescued by the Chinese...",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Descendants of Doolittle Raiders Visit Shangrao to Renew China-U.S. Friendship SHANGRAO, China, Dec. 12, 2026 /PRNewswire/ -- A report from Jiangxi Daily: Thomas Macia will never forget, when he was 13, his father pointed to a map and told him that he had been rescued by the Chinese..."
-  },
-  {
     "title": "Router Market Share 2026: Cisco, Huawei and HPE Lead $4.6 Billion Global Router Market - TelecomLead",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmJFb1RXaXhKeUlPTjFBUkZQOG1vZmNUemdiTUhVT0k5RjFDT0NhSFl6dFJTTDc4X1VPMkk2VVR4bk1qUUNQMEFrWlNlcXFITmJmM1RyUmpqcGg3cy1Wb3NYV3RsR3JwQ0F1dm5JU21NNEJlM3RwVUVQTUp0SE85WFE0SXB6azIzVXMtZnZ6MmxSc3MzLWhB0gGfAUFVX3lxTE1IelRFeGJabEpOQ2x4UktjdzRlbEs5Zkw1WE9XY3ZGTktvQktlMThfN3EwU2dBcUxYWkVPWWdqRmtBSzlxaHFuQjhqQ2xHdzFVLUtxM0RSUWZpeEV3WlRZbnpMcVZYNENFZ2ZqLXllWHROUWpXX21BRGJKYnpiYVNVODhoWWdPamFGVEdoS1VLQ3c5VDhRdGlsZUVPQ3FWcw?oc=5",
     "source": "Google News: Networks",
@@ -805,6 +652,22 @@
     "summary": "Desk Organizer with Storage Market To 2035: Hybrid Work Fuels Demand - News and Statistics IndexBox"
   },
   {
+    "title": "Analysis: Fed signals tougher 2027 for borrowers, deals - Retail Customer Experience",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-13T20:35:12+00:00",
+    "raw_text": "Analysis: Fed signals tougher 2027 for borrowers, deals Retail Customer Experience",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Analysis: Fed signals tougher 2027 for borrowers, deals Retail Customer Experience"
+  },
+  {
     "title": "AI and the Creativity Deficit in Customer Experience - CustomerThink",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMWN2TUZOY3loeVA1WEZ3dHl5V0VaYWhpdHdKMk5IZWgxUnBsX0JRVTJyZTh2VGVuY3htS2ljRWpmU3p0R2xwdnZqTGFubXQ0Ymxpc0dOWlYyeHktNGlSQjItbVF2SmQ4czlMOGpNV3lxN2pnV183SmR2MmV1LWMyV3VVLUVEQQ?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -819,22 +682,6 @@
       ]
     },
     "summary": "AI and the Creativity Deficit in Customer Experience CustomerThink"
-  },
-  {
-    "title": "Analysis: Fed signals tougher 2027 for borrowers, deals - Retail Customer Experience",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-13T07:19:54+00:00",
-    "raw_text": "Analysis: Fed signals tougher 2027 for borrowers, deals Retail Customer Experience",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "Analysis: Fed signals tougher 2027 for borrowers, deals Retail Customer Experience"
   },
   {
     "title": "Talkdesk brings advanced customer experience analytics to everyone through AI - CustomerThink",
@@ -883,25 +730,5 @@
       ]
     },
     "summary": "Riyadh Infrastructure Projects Center Wins Three International Customer Service Awards وكالة الأنباء السعودية"
-  },
-  {
-    "title": "Cathay unveils Aria Studio, redefining the customer experience as part of its continued investment in the future - Great Travel Philippines",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdFRIXzJUY2VHWkdxVGFCT3J3ZGhmWE1UX0pTdDN5d1NoR2VWWWhURmNFWGljenN5azBBcGVCNXhYY2Vfa0draUh3eU5IQjJvdUNUU085V1drYkFIVi1Bdm5ucWtmaHpZRjdHWnZSeHhXQk55V0ltclBIWGUybXNoTWdtazVoLVpxOXlGa3U2ZTJkazN4VkNDcE9sM21zQ09CZG1GSzl4VHB1TzhPWXM4cTA1T3VUOUdKY2ZualNRYmFYNWZoc0J1VXBrM2RnOF9vSm5wQzZQaWJjLWtFbWd4Rk9VOEdRbXZubEZn?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-12T13:18:10+00:00",
-    "raw_text": "Cathay unveils Aria Studio, redefining the customer experience as part of its continued investment in the future Great Travel Philippines",
-    "categories": [
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "investment"
-      ],
-      "Digital Customer Experience": [
-        "customer experience"
-      ]
-    },
-    "summary": "Cathay unveils Aria Studio, redefining the customer experience as part of its continued investment in the future Great Travel Philippines"
   }
 ]
