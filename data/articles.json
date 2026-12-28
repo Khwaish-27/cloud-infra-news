@@ -1,10 +1,112 @@
 [
   {
-    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
     "source": "The Hacker News",
-    "published": "2026-12-26T08:47:44+00:00",
-    "raw_text": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+    "published": "2026-12-28T05:46:55+00:00",
+    "raw_text": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "categories": [
+      "Networks",
+      "GRC"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "network"
+      ],
+      "GRC": [
+        "nist"
+      ]
+    },
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw"
+  },
+  {
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T04:34:56+00:00",
+    "raw_text": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+    "categories": [
+      "Cloud Infrastructure",
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Cybersecurity": [
+        "breach"
+      ]
+    },
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,"
+  },
+  {
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T04:16:20+00:00",
+    "raw_text": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+    "categories": [
+      "Cybersecurity",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "vulnerability",
+        "soc"
+      ],
+      "Data Centres": [
+        "rack"
+      ]
+    },
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as"
+  },
+  {
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T03:49:24+00:00",
+    "raw_text": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "exploit",
+        "security"
+      ],
+      "Industry & Market": [
+        "service provider"
+      ]
+    },
+    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can"
+  },
+  {
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T03:04:29+00:00",
+    "raw_text": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+    "categories": [
+      "Cybersecurity",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "cve"
+      ],
+      "Data Centres": [
+        "rack"
+      ]
+    },
+    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the"
+  },
+  {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-27T16:40:59+00:00",
+    "raw_text": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
     "categories": [
       "Cybersecurity"
     ],
@@ -13,100 +115,27 @@
         "breach"
       ]
     },
-    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led"
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
   },
   {
-    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-    "source": "The Hacker News",
-    "published": "2026-12-26T06:46:11+00:00",
-    "raw_text": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-27T15:37:46+00:00",
+    "raw_text": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
     "categories": [
+      "Networks",
       "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "threat"
-      ]
-    },
-    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a"
-  },
-  {
-    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-    "source": "The Hacker News",
-    "published": "2026-12-25T22:10:54+00:00",
-    "raw_text": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "phishing",
-        "cyber"
-      ]
-    },
-    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance"
-  },
-  {
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "source": "The Hacker News",
-    "published": "2026-12-25T18:28:52+00:00",
-    "raw_text": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-    "categories": [
-      "Cybersecurity",
-      "Networks"
     ],
     "matched_keywords": {
       "Networks": [
-        "network",
-        "firewall"
+        "telecom"
       ],
       "Cybersecurity": [
-        "threat",
-        "security",
-        "cyber"
+        "breach"
       ]
     },
-    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and"
-  },
-  {
-    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "source": "The Hacker News",
-    "published": "2026-12-25T17:19:21+00:00",
-    "raw_text": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-    "categories": [
-      "Cybersecurity",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "exploit",
-        "hacker"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited"
-  },
-  {
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "source": "The Hacker News",
-    "published": "2026-12-25T15:53:47+00:00",
-    "raw_text": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-    "categories": [
-      "Cybersecurity"
-    ],
-    "matched_keywords": {
-      "Cybersecurity": [
-        "security"
-      ]
-    },
-    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual"
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
   },
   {
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -164,25 +193,103 @@
     "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
   },
   {
-    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "source": "BleepingComputer",
-    "published": "2026-12-25T15:21:32+00:00",
-    "raw_text": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+    "source": "Help Net Security",
+    "published": "2026-12-28T06:30:17+00:00",
+    "raw_text": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itself administrator access. The tool flags single permissions that are dangerous alone … More → The post Free open-source scanner finds AWS roles that can make themselves admin appeared first on Help Net Security .",
+    "categories": [
+      "GRC",
+      "Cloud Infrastructure",
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Cybersecurity": [
+        "security"
+      ],
+      "GRC": [
+        "audit",
+        "nist"
+      ]
+    },
+    "summary": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itself administrator access. The tool flags single permissions that are dangerous alone … More → The post Free open-source scanner finds AWS roles that can make themselves admin appeared first on Help Net Security ."
+  },
+  {
+    "title": "Companies give AI agents human-level access, often without a key security control",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+    "source": "Help Net Security",
+    "published": "2026-12-28T06:00:46+00:00",
+    "raw_text": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kept on narrower permissions, the … More → The post Companies give AI agents human-level access, often without a key security control appeared first on Help Net Security .",
     "categories": [
       "Cybersecurity",
-      "Networks"
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "security"
+      ],
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kept on narrower permissions, the … More → The post Companies give AI agents human-level access, often without a key security control appeared first on Help Net Security ."
+  },
+  {
+    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+    "source": "Help Net Security",
+    "published": "2026-12-28T05:30:31+00:00",
+    "raw_text": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S. Bank CISO says the security role keeps growing and no … More → The post CISOs on when to trust AI, which flaws need fixing first and where money should go appeared first on Help Net Security .",
+    "categories": [
+      "Cybersecurity",
+      "Cloud Infrastructure",
+      "GRC",
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Cybersecurity": [
+        "vulnerability",
+        "security",
+        "cyber"
+      ],
+      "GRC": [
+        "governance"
+      ],
+      "Industry & Market": [
+        "ey"
+      ]
+    },
+    "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S."
+  },
+  {
+    "title": "The old data you delete today could be what AI needs tomorrow",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+    "source": "Help Net Security",
+    "published": "2026-12-28T05:00:31+00:00",
+    "raw_text": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain. It’s easy to see how this happens. Storage costs money, systems fill up, … More → The post The old data you delete today could be what AI needs tomorrow appeared first on Help Net Security .",
+    "categories": [
+      "Networks",
+      "Cybersecurity",
+      "Industry & Market"
     ],
     "matched_keywords": {
       "Networks": [
-        "lan"
+        "wan"
       ],
       "Cybersecurity": [
-        "threat",
         "security"
+      ],
+      "Industry & Market": [
+        "ey"
       ]
     },
-    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+    "summary": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain."
   },
   {
     "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -200,6 +307,114 @@
       ]
     },
     "summary": "No summary available."
+  },
+  {
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-28T09:57:23+00:00",
+    "raw_text": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity",
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "telecom"
+      ],
+      "Cybersecurity": [
+        "cyberattack",
+        "security",
+        "cyber"
+      ]
+    },
+    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek ."
+  },
+  {
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "source": "SecurityWeek",
+    "published": "2026-12-28T09:04:53+00:00",
+    "raw_text": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity",
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Cybersecurity": [
+        "breach",
+        "security"
+      ]
+    },
+    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek ."
+  },
+  {
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "source": "SecurityWeek",
+    "published": "2026-12-28T07:50:08+00:00",
+    "raw_text": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity",
+      "Networks",
+      "GRC"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Cybersecurity": [
+        "breach",
+        "security"
+      ],
+      "GRC": [
+        "privacy"
+      ]
+    },
+    "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek ."
+  },
+  {
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-28T07:27:09+00:00",
+    "raw_text": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "matched_keywords": {
+      "Cybersecurity": [
+        "zero-day",
+        "exploit",
+        "security"
+      ]
+    },
+    "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek ."
+  },
+  {
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "source": "SecurityWeek",
+    "published": "2026-12-28T05:41:08+00:00",
+    "raw_text": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+    "categories": [
+      "Cybersecurity",
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "telecom"
+      ],
+      "Cybersecurity": [
+        "breach",
+        "hacker",
+        "security"
+      ]
+    },
+    "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek ."
   },
   {
     "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
@@ -232,6 +447,184 @@
       ]
     },
     "summary": "No summary available."
+  },
+  {
+    "title": "Security teams need AI tools — but don’t trust them yet",
+    "url": "https://www.csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html",
+    "source": "CSO Online",
+    "published": "2026-12-28T08:26:53+00:00",
+    "raw_text": "Agentic AI is making it easier for attackers to search for security holes, attack at pace, and build exploits for new vulnerabilities. Human defenders can’t keep up — but AI agents can. At least, that’s the vendor storyline. It’s true that security teams are looking to enhance their capabilities with AI. According to CSO’s Security Priorities survey released in November, 72% of security leaders predict that AI agents will take over security tasks currently performed by humans within the next two years. But the state of vendor offerings today leaves something to be desired, with 47% of the 526 leaders surveyed saying that most AI cyber solutions currently lack desired capabilities. Only 27% said that the solutions are mature. As a result, a minority of enterprises have adopted these tools. According to the Security Priorities survey, just 19% of respondents have an AI-enabled security operations center (SOC) where AI handles most of detection, triage, and response work. For AI-powered threat detection, adoption is a bit higher, at 22%, and 23% are using AI for security response. In addition, 42% have partially automated threat detection, and 37% have partially automated their security response workflows, leaving some manual review in the process. Still, the technology is evolving. Gartner’s Magic Quadrant for Security Information and Event Management , released in November, lists AI as a mandatory capability — specifically, “client-created workflow augmentation capability that includes automation and AI to support incident response activities and reporting.” Optional capabilities include agentic use case support such as new connector onboarding, augmented investigations, report generation and summarization, response recommendations, and response playbook code generation. Splunk, Google, Microsoft, CrowdStrike, Exabeam, and Gurucul are all leaders in this space, according to Gartner. But while interest is high, most security leaders have yet to put these capabilities into production. According to a survey of 100 CISOs released by Andreessen Horowitz in late October, only 18% report production use of AI SOC tools, and 13% report production use of either AI offensive security or AI exposure and vulnerability remediation. “I tend to think of it a bit like wildebeest standing on the edge of Crocodile River,” says Dave Manning, CISO at consulting firm Lemongrass. “None of them wants to be the first to cross. Then one wildebeest falls in, and they all go, ‘Right. That’s it. Let’s go for it.’” Security leaders’ concerns around AI cyber tools include the risk of sensitive data leaking out or being used for training, as well as prompt injection, social engineering, and goal hijacking. Integration has also become a growing point of issue, Manning says. But the guardrails have improved, he adds, and organizational leaders are getting increasingly comfortable with using agentic AI for enterprise security . Plus, as more security teams adopt AI, it gets easier for everyone else to do the same. “There’s this feeling of strength in numbers,” he says. “Sure, a few wildebeest do get eaten by crocodiles, but most don’t. And if you’re doing what the herd does, then you’re not seen as being irresponsible. You’re not an outlier.” The trust gap According to CSO’s Security Priorities survey, human talent is a challenge, with 73% of security leaders saying that the security environment is changing at a rate faster than they can hire or train employees. In addition, CISOs said pricing is a barrier to agentic AI security solutions, as are unclear governance requirements and competing priorities — two organization-specific challenges. According to the Andreessen Horowitz survey, 36% of CISOs are currently comfortable letting AI agents act autonomously — but on low-risk actions. In a year, 60% believe they’ll be comfortable doing that. Only 7% expect to allow autonomous action “in most cases.” In the end, humans will always have to remain accountable, says Mauricio Sanchez, an analyst at Dell’Oro Group. The question is how much agency enterprises are willing to give to agentic solutions. “They’re still building trust,” he says. “And we still have several years to go. Can we trust these systems to do what we expect them to do?” “Many peers I talk to are not yet comfortable with self-remediation,” says Derek Bush, CISO at cloud ERP vendor Infor. “They want to keep tools in learning mode with a human in the loop.” Trust must be built over time, Gartner analyst Meghan Hollis adds. “The ideal would be that you start out with low trust, and you watch to make sure the tool is doing what it is intended to do. You are checking, you are validating, and slowly handing off to your AI tools,” she says. The risk, however, is that using humans in the loop to verify everything might not be fast enough for today’s cybersecurity environment, says Paul Webber, cybersecurity analyst at Software Analyst Cyber Research. “The glorious irony is that when we talk to the agentic AI security vendors we speak to on a regular basis, they are saying that their customers are asking for the fully autonomous response and put it in their specification,” he says. “But they’re not willing to switch it on because they don’t have a decent enough level of trust in those tools. And the real irony is that those vendors know from seeing the response time to alerts that they put in front of the customers that they’re not reviewing what they’re seeing in front of them. They’re simply hitting enter on them because they’ve got so many to process. So it’s a farce.” Meanwhile, the accuracy of agentic processes is often already much better than the human processes it replaces, Webber says. “It may only be 80% accurate, but on balance, it’s actually way better than what we were doing before.” “Humans can stay in the loop for the actions that actually need judgment, such as irreversible or high-impact changes,” says Chris Hughes, instructor in Carnegie Mellon University’s Heinz College CISO Certificate program. “The rest has to be enforced in the infrastructure itself.” The integration gap “The big thing is integration,” says Lemongrass CISO Manning. “It feels like we have point solutions for everything.” As a result, enterprises have to have intellectual horsepower to make it work together, he says. “Not a lot of people have that.” Meanwhile, the big players are working on solutions to the problem. Hyperscalers, in particular, are investing billions in this, he says. “And whatever they come up with is going to be better than whatever we can do ourselves.” All the platforms are also converging rapidly on a common set of capabilities, Manning notes. “It’s accelerated convergent evolution.” Things are changing so quickly that people are exhausted trying to keep up, he says. “For the average medium-sized business, I think you’re probably going to say, ‘We’ll do whatever our massive platform gives us and recommends,’” he says. The human gap For Rich Mogull, chief analyst at Cloud Security Alliance, the biggest gap to deploying AI-powered security tools doesn’t have to do with technology, but with the people using it. “It’s comfort, familiarity, budget,” he explains. “It’s the skills and training of your team, the knowledge and understanding, and getting a sign-off from auditors.” Still, security leaders need to look at vendor claims with a skeptical eye, he says, and know the key questions to ask before adoption . “We don’t have magic boxes yet,” he says. “Everybody wants the magic box. Those don’t exist. They’ve never existed. And if someone sells you a magic box, there’s probably going to be three drunk chimpanzees inside the thing.” Agentic AI capabilities of top security vendors CrowdStrike: A collaborative agent framework with numerous AI agents to improve speed and efficiency, as well as an agent builder. Exabeam: Supports AI augmentation and automation for common use cases via its AI agent, including alert triage, enrichment, and AI-guided investigation support. However, Gartner warns that its platform lacks native specialized agents for tasks such as advanced threat hunting, automated playbook generation, or the use of an agent builder for creating specialized AI use cases. Google: Use cases include detection creation, investigation, threat hunting, and threat intelligence analysis. The company’s SecOps product also offers advanced AI support, including an agent builder and a marketplace for AI agents. Its AI-powered detection engineering agent helps to test detection coverage. Gurucul: Offers an AI SOC analyst and AI risk and response, as well as an agent builder and a suite of localized native AI tools. But while it offers AI-assisted investigation, Gartner says, the AI assistance is limited and requires manual investigation to complete some workflows. Microsoft: Offers automatic attack disruption powered by collaborative AI agents, where organizations can use AI to triage and analyze events and invoke autonomous containment before human intervention is required. However, Gartner says that Microsoft Sentinel lacks robust AI use cases for detection engineering, threat hunting, and playbook development assistance. Furthermore, visibility into confidence scoring, AI usage, and associated costs remains limited. Splunk: Offers an AI assistant and agentic capabilities, and its agentic SOC workforce has expanded to include more AI augmentation for alert triage and investigation. Source: Gartner’s Magic Quadrant for Security Information and Event Management, released in November See also our report on the “ Top 10 vendors for AI-enabled security — according to CISOs .”",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market",
+      "Networks",
+      "GRC",
+      "Cloud Infrastructure",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "cloud"
+      ],
+      "Networks": [
+        "wan",
+        "lan"
+      ],
+      "Cybersecurity": [
+        "vulnerability",
+        "exploit",
+        "threat",
+        "data leak",
+        "security",
+        "cyber",
+        "soc",
+        "threat intelligence",
+        "incident response",
+        "cloud security"
+      ],
+      "GRC": [
+        "governance",
+        "audit"
+      ],
+      "Data Centres": [
+        "hyperscale"
+      ],
+      "Industry & Market": [
+        "ey",
+        "gartner",
+        "consulting",
+        "vendor"
+      ]
+    },
+    "summary": "Agentic AI is making it easier for attackers to search for security holes, attack at pace, and build exploits for new vulnerabilities. Human defenders can’t keep up — but AI agents can. At least, that’s the vendor storyline. It’s true that security teams are looking to enhance their capabilities with AI."
+  },
+  {
+    "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+    "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+    "source": "DataCenterDynamics",
+    "published": "2026-12-28T08:01:07+00:00",
+    "raw_text": "Yet to be deployed in live grid operations",
+    "categories": [
+      "Industry & Market"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "launches"
+      ]
+    },
+    "summary": "Yet to be deployed in live grid operations"
+  },
+  {
+    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+    "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+    "source": "The Register",
+    "published": "2026-12-28T08:24:00+00:00",
+    "raw_text": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+    "categories": [
+      "GRC"
+    ],
+    "matched_keywords": {
+      "GRC": [
+        "nist"
+      ]
+    },
+    "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?"
+  },
+  {
+    "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+    "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+    "source": "The Register",
+    "published": "2026-12-27T14:28:00+00:00",
+    "raw_text": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+    "categories": [
+      "Networks"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ]
+    },
+    "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong"
+  },
+  {
+    "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+    "source": "The Register",
+    "published": "2026-12-27T11:41:00+00:00",
+    "raw_text": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
+    "categories": [
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Data Centres": [
+        "rack",
+        "hpc"
+      ]
+    },
+    "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry"
+  },
+  {
+    "title": "AI is brilliant at spotting patterns. That's why I trust the locks that have none",
+    "url": "https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none",
+    "source": "ComputerWeekly",
+    "published": "2026-12-27T12:59:00+00:00",
+    "raw_text": "<p><a href=\"https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC\">AI found a crack in the encryption</a> in December 2026 that the world is adopting to protect itself from quantum computers.</p> <p>The crack is theoretical. To exploit it would require a machine vastly bigger than anything we can currently build.</p> <p>But it is, nonetheless, a crack. And even the suggestion that an Anthropic algorithm could pose some kind of a threat to post-quantum encryption has caused a stir.</p> <p>Within days, the National Security Agency told the operators of America's most sensitive systems to speed up their move to quantum-resistant encryption, citing discoveries that AI companies had disclosed to it privately.</p> <p>Let's first understand what is currently keeping your data safe.</p> <p>It's based on a mathematical puzzle that is relatively easy to set up but, so we're told, virtually impossible to solve.</p> <p>Every time you transact online, your device swaps information with the bank or retailer to establish a shared secret key, essentially a digital password, allowing the computers at either end to scramble and unscramble your personal and financial information.</p> <p>Anybody intercepting it would just see gibberish. To actually make sense of it would keep every computer on Earth busy for longer than the universe has existed. Or so they say.</p> <p>The problem is that nobody's ever actually proved that these puzzles are that hard. We trust them because the cleverest people alive have tried for decades to solve them and have failed.</p> <p>Cryptographers have long recognized that they would eventually be solved. Not by brute force, but by a shortcut: quantum computers will be able to exploit the hidden mathematical structure inside the encryption we use today.</p> <p>Governments and technology companies have been responding to this threat by developing a new kind of mathematical machinery to establish secure connections. Lattices.</p> <p>They're enormously complex grids of points in multiple dimensions, considered to be so difficult that even quantum computers would struggle to solve them.</p> <p>And then Anthropic threw a wrench in the works, revealing how its AI had devised a mathematical approach to attacking some of these lattice-based puzzles that human researchers had never considered.</p> <p>There are a number of important caveats here.</p> <p>First, Anthropic has not broken the encryption. It isn't even close. But its AI has shown it can devise a mathematical strategy that people had never previously considered.</p> <p>Second, it's still a very long way from cracking codes used in the real world. It would need a quantum computer unimaginably more powerful than anything currently available.</p> <p>And even then, at the key sizes actually in use, it would be slower than attacks we already know about.</p> <p>And third, the discovery applies only to a particular type of lattice, known as a structured lattice, the kind used in the leading new US standards. It does not undermine all lattice-based encryption. Indeed, some of Anthropic's other research has strengthened confidence inalternative, unstructured lattices.</p> <p>The bottom line, for now, is that your online banking is still safe. Anthropic itself says its findings won't impact today's security systems, and the NSA says recent advances pose no immediate and widespread threat.</p> <p>But it raises an unsettling possibility. The very systems being introduced to protect us against quantum computers may have weaknesses that AI is now helping us uncover.</p> <p>Why is AI so good at this? Because AI is brilliant at spotting patterns.</p> <p>Imagine an AI that eavesdropped on a rational person: every conversation you ever had with your partner, every phone call and every text message.</p> <p>It would find well-established patterns of behavior and before long it could run your relationship for you, flawlessly. It would be better than you at choosing a gift or apologising after a fight, should such a thing ever occur.</p> <p>But imagine trying that with somebody who is utterly irrational, unpredictable and chaotic. The AI could spend a lifetime observing and learn nothing, because there is nothing to learn.</p> <p>Lattice puzzles, particularly the \"structured\" variety, are like the rational person. They have extra mathematical symmetry built in. That's what makes them efficient. But it's also their potential weakness. Because it's a pattern, and AI loves patterns.</p> <p>By contrast, hash functions are the irrational person, designed to be so thoroughly scrambled that no useful pattern survives.</p> <p>They're also the simplest and most heavily tested building block in cryptography. One of the three new US post-quantum standards, SLH-DSA, is built on hash functions alone.</p> <p>AI can get its claws into a pattern, but it has far less to grip when there is no structure to exploit.</p> <p>I won't claim any lock is unbreakable, hash-based ones included. No honest cryptographer would. But the principle is clear. The fewer bets your security depends on, the better tested those bets are, and the fewer patterns they contain, the safer you are.</p> <p>So what should banks, governments and businesses do? What they shouldn't do is panic, or press pause on the move to post-quantum encryption.</p> <p>What they should do is stop treating any single lock as the final answer. They need to know exactly which puzzles their systems rely on and be able to swap them quickly if and when one cracks.</p> <p>Cryptographers call this crypto agility. The NSA made the same point last week, telling operators to make sure algorithms can be swapped without rebuilding entire systems.</p> <p>There's also a lesson in how we learned about this potential code cracking. We were blindsided. We'd been looking in the wrong direction entirely. For a decade now we've been expecting such news from the big-fanfare unveiling of a giant quantum machine.</p> <p>Instead it came as four papers and supporting proofs uploaded to GitHub. The next revelation, whatever it might be, may not even wait for a paper. It may arrive as a post on X with a piece of code.</p> <p><i>Eli Ben-Sasson is a mathematician and computer scientist, and one of the world's leading experts on cryptography and quantum security. He co-invented the STARK proof system and is CEO of StarkWare, the $8 billion crypto firm. He is co-author of the USA Today bestseller Zero Knowledge, Infinite Trust (Wiley, 2026).</i></p>",
+    "categories": [
+      "Cybersecurity",
+      "Industry & Market",
+      "Cloud Infrastructure",
+      "Data Centres"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Cybersecurity": [
+        "exploit",
+        "threat",
+        "encryption",
+        "security"
+      ],
+      "Data Centres": [
+        "rack"
+      ],
+      "Industry & Market": [
+        "raises",
+        "ey"
+      ]
+    },
+    "summary": "<p><a href=\"https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC\">AI found a crack in the encryption</a> in December 2026 that the world is adopting to protect itself from quantum computers.</p> <p>The crack is theoretical. To exploit it would require a machine vastly bigger than anything we can currently build.</p> <p>But it is, nonetheless, a crack. And even the suggestion that an Anthropic algorithm could pose some kind of a threat to post-quantum encryption has caused a stir.</p> <p>Within days, the National Security Agency told the operators of America's most sensitive systems to speed up their move to quantum-resistant encryption, citing discoveries that AI companies had disclosed to it privately.</p> <p>Let's first understand what is currently keeping your data safe.</p> <p>It's based on a mathematical puzzle that is relatively easy to set up but, so we're told, virtually impossible to solve.</p> <p>Every time you transact online, your device swaps information with the bank or retailer to establish a shared secret key, essentially a digital password, allowing the computers at either end to scramble and unscramble your personal and financial information.</p> <p>Anybody intercepting it would just see gibberish. To actually make sense of it would keep every computer on Earth busy for longer than the universe has existed."
+  },
+  {
+    "title": "How UK online safety rules are changing the risks for tech platforms",
+    "url": "https://www.computerweekly.com/opinion/How-UK-online-safety-rules-are-changing-the-risks-for-tech-platforms",
+    "source": "ComputerWeekly",
+    "published": "2026-12-27T09:24:00+00:00",
+    "raw_text": "<p>The potential for online safety risks on tech platforms has been well publicised and is under scrutiny as online safety laws roll out globally. The surge in AI usage increases these risks. Left unchecked, it is easier than ever for bad actors to use AI to enable and facilitate their online abuse.</p> <p>In the UK, the existing Online Safety Act (OSA) framework provides the initial foundation for safety on so-called \"user-to-user\" platforms, but a fresh wave of legal requirements – introduced through the Crime and Policing Act (CPA) earlier this year, largely in the form of amendments to the OSA regime – aims to confront various categories of harm, including image-based abuse. For tech platforms where this is a risk, the knock-on effect is potentially significant further compliance work.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Faster action on intimate image abuse\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Faster action on intimate image abuse</h2> <p>The CPA extended the OSA’s priority illegal content remit to include \"intimate image content\". This includes intentionally sharing or threatening to share intimate photos or videos of another person without their consent. Crucially, this includes AI-generated or digitally altered content such as deepfakes, nudified photos and synthetic images.</p> <p>As a result of becoming \"priority\" illegal content, the OSA’s safety duties will apply to intimate image content, meaning services will need to assess the risks of it and put in place appropriate mitigation measures. Ofcom also updated its Codes of Practice on 30 September to require that in-scope platforms &nbsp;at medium/high risk of this content use \"hash matching\" technology to proactively detect it and remove it promptly upon detection. Implementing this type of technology in practice can be expensive and burdensome, especially if there are no pre-existing processes to build on.</p> <p>The CPA also amended the OSA to mandate the take-down of intimate image abuse content within 48 hours of receiving a valid report. Ofcom is currently consulting on updating its Codes of Practice to implement this, so platforms should prepare for further compliance efforts into 2027. &nbsp;</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Beyond content take-down\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Beyond content take-down</h2> <p>Importantly, the CPA's application goes wider than just user-to-user services caught by the OSA. It also sets its sights on providers of so-called AI \"nudification\" apps, making it an offence to make, adapt, supply or even offer to supply these types of services.</p> <p>This is significant, as it extends the online safety regime beyond regulating the services where AI-generated intimate image content can be spread by users, to also regulating the initial means of creating this content in the first place. Any services launching image-generation features (or third-party integrations offering those features) should take note.</p> <p>The recent changes to curb intimate image abuse are not even the end of the story. For example, the CPA gives the Secretary of State powers to establish an intimate image register and impose further OSA duties, like obliging services to provide intimate image information to the registrar (once established) or take down content recorded there.</p> </section> <section class=\"section main-article-chapter\" data-menu-title=\"Turning risk into compliance\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Turning risk into compliance</h2> <p>The above developments have turned the real-life risk of AI being used to enable online abuse into a genuine compliance and regulatory reckoning for platforms. In fact, the CPA goes further by also introducing personal criminal liability for individuals who fail to comply with intimate image abuse requirements, as well as corporate liability if a senior manager commits an offence while acting within the scope of their authority. Clear internal ownership and accountability for compliance with these measures will be vital for tech platforms, regardless of size. The practical challenge, as is often the case when it comes to implementing online safety rules, will be coordinating across internal stakeholders and bringing product, engineering, safety, and legal teams together to ensure effective roll-outs that deal with this kind of illegal content appropriately.</p> <p><i>Ben Dunham is a partner, and Maria Luchian a senior associate at Osborne Clarke</i></p> </section>",
+    "categories": [
+      "Cybersecurity",
+      "GRC",
+      "Industry & Market",
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ],
+      "Cybersecurity": [
+        "threat",
+        "soc"
+      ],
+      "GRC": [
+        "compliance",
+        "regulatory"
+      ],
+      "Industry & Market": [
+        "ey",
+        "consulting"
+      ]
+    },
+    "summary": "<p>The potential for online safety risks on tech platforms has been well publicised and is under scrutiny as online safety laws roll out globally. The surge in AI usage increases these risks. Left unchecked, it is easier than ever for bad actors to use AI to enable and facilitate their online abuse.</p> <p>In the UK, the existing Online Safety Act (OSA) framework provides the initial foundation for safety on so-called \"user-to-user\" platforms, but a fresh wave of legal requirements – introduced through the Crime and Policing Act (CPA) earlier this year, largely in the form of amendments to the OSA regime – aims to confront various categories of harm, including image-based abuse. For tech platforms where this is a risk, the knock-on effect is potentially significant further compliance work.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Faster action on intimate image abuse\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Faster action on intimate image abuse</h2> <p>The CPA extended the OSA’s priority illegal content remit to include \"intimate image content\"."
   },
   {
     "title": "Andy Burnham confirms face-to-face meeting with Post Office scandal victims",
@@ -295,11 +688,27 @@
     "summary": "<p>The UK prime minister has written to former subpostmasters, acknowledging that there is more to do to bring justice and fairness to those affected by the <a href=\"https://www.computerweekly.com/feature/Post-Office-Horizon-scandal-explained-everything-you-need-to-know\">Post Office scandal</a> and confirming he will meet them face-to-face in January.</p> <p>On 16 December, former subpostmasters <a href=\"https://www.computerweekly.com/news/365532477/Subpostmaster-demands-names-of-Post-Office-executives-who-crushed-him-to-suffocate-truth\">Lee Castleton</a>, Janet Skinner, Seema Misra, Christopher Head and <a href=\"https://www.computerweekly.com/news/366582732/Post-Office-misjudged-campaigner-it-labelled-a-bluffer\">Tim McCormack</a> met officials at 10 Downing Street to <a href=\"https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham\">deliver a message about unfinished business</a> in relation to the Post Office scandal.</p> <p>The group will again demand the government speed up compensation for subpostmasters, with <a href=\"https://www.computerweekly.com/news/366652756/Lost-in-the-Post-Subpostmasters-could-miss-out-on-redress\">many still waiting and some yet to be accepted into schemes</a>. They will also stress the need to finally implement a promised review of more than 100 convictions of subpostmasters following Department for Work and Pensions (DWP) prosecutions.</p> <p>The subpostmasters will also demand justice for subpostmasters blamed and punished for unexplained losses while using the Capture system, which predated Horizon, with the campaigners calling for <a href=\"https://www.computerweekly.com/news/366612292/Investigation-finds-reasonable-likelihood-Post-Office-Capture-software-caused-accounting-losses\">former Capture users</a> to be put on an equal footing with those who used Horizon when it comes to redress and justice.</p> <p>Chris Hodges, who chairs the government-appointed and highly influential Horizon Compensation Advisory Board, has said convictions of subpostmasters by DWP, as well as those based on Capture accounts, <a href=\"https://www.computerweekly.com/news/366655909/Political-pressure-used-again-to-force-legislation-to-overturn-more-subpostmaster-convictions\">should be overturned through legislation</a>, but political pressure is needed to achieve this.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Not over yet\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Not over yet</h2> <p>Burnham acknowledged the concerns of the campaigners. “The issues you raise demonstrate that there is still much further to go. This government is determined to finish the job and ensure all those affected receive full and fair redress,” he wrote.</p> <p>“The Post Office scandal is undoubtedly one of the greatest miscarriages of justice in British history,” Burnham added in his letter.</p> <p>He apologised for missing the <a href=\"https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham\">previous meeting in Downing Street</a>, where subpostmasters delivered a card and discussed matters with officials, and confirmed a meeting would be arranged for January.</p> <p>Castleton told Computer Weekly: “I think it’s dragged on long enough and I think the new prime minister is intent on making his mark.”</p> <p>He added: “I think this would be something that he could really make a vast change on that would mean a lot to the British public, because we’ve been really well supported by them, and it would mean an awful lot to the families involved.”</p> <p>Campaigner Rosie Brocklehurst, who helped arrange the visit of the former subpostmasters to Number 10, said: “In 2011, Andy Burnham famously spoke in the House of Commons about working people being treated as ‘the enemy within’ over Hillsborough."
   },
   {
-    "title": "EG INVESTOR DEADLINE TOMORROW: Everest Group, Ltd. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/eg-investor-deadline-tomorrow-everest-group-ltd-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-302974581.html",
+    "title": "Fervo Energy Company Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - FRVO",
+    "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---frvo-302975161.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T13:00:00+00:00",
-    "raw_text": "SAN DIEGO, Dec. 27, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, both dates inclusive (the \"Class Period\"), have until tomorrow, Monday, December...",
+    "published": "2026-12-28T09:45:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Fervo Energy Company (\"Fervo\" or \"the Company\") (NASDAQ: FRVO) for violations of the federal securities laws. Shareholders who purchased shares of FRVO during the class period...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Fervo Energy Company (\"Fervo\" or \"the Company\") (NASDAQ: FRVO) for violations of the federal securities laws. Shareholders who purchased shares of FRVO during the class period..."
+  },
+  {
+    "title": "MDLN Investors Have Opportunity to Lead Medline Inc. Securities Fraud Lawsuit Filed by SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/mdln-investors-have-opportunity-to-lead-medline-inc-securities-fraud-lawsuit-filed-by-sbs-law-302975164.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:43:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, announces that it has filed a class action lawsuit in the United States District Court for the Northern District of Illinois (Eastern Division), captioned Wood v....",
     "categories": [
       "Cloud Infrastructure",
       "Industry & Market"
@@ -312,80 +721,26 @@
         "announces"
       ]
     },
-    "summary": "SAN DIEGO, Dec. 27, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, both dates inclusive (the \"Class Period\"), have until tomorrow, Monday, December..."
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, announces that it has filed a class action lawsuit in the United States District Court for the Northern District of Illinois (Eastern Division), captioned Wood v...."
   },
   {
-    "title": "MNTN, Inc. Deadline: MNTN Investors with Losses in Excess of $100K Have Opportunity to Lead MNTN, Inc. Securities Fraud Lawsuit Filed by The Rosen Law Firm",
-    "url": "https://www.prnewswire.com/news-releases/mntn-inc-deadline-mntn-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-mntn-inc-securities-fraud-lawsuit-filed-by-the-rosen-law-firm-302972516.html",
+    "title": "Akashi, Japan, to Launch Bike Rentals With Multiple Return Locations -- About 1 Hour by Rail From Osaka & Kyoto",
+    "url": "https://www.prnewswire.com/news-releases/akashi-japan-to-launch-bike-rentals-with-multiple-return-locations--about-1-hour-by-rail-from-osaka--kyoto-302975241.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T11:47:00+00:00",
-    "raw_text": "NEW YORK, Dec. 27, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of MNTN, Inc. (NYSE: MNTN) between August 5, 2026 and November 4, 2026, both dates inclusive (the \"Class Period\"), of the important January 22, 2027 lead plaintiff...",
-    "categories": [
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 27, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of MNTN, Inc. (NYSE: MNTN) between August 5, 2026 and November 4, 2026, both dates inclusive (the \"Class Period\"), of the important January 22, 2027 lead plaintiff..."
-  },
-  {
-    "title": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-    "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975009.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-27T11:45:00+00:00",
-    "raw_text": "NEW YORK, Dec. 27, 2026 /PRNewswire/ -- Attorney Advertising -- Bronstein, Gewirtz & Grossman, LLC (\"BG&G\") announces that a securities class action has been filed against Cerebras Systems Inc. (\"Cerebras\" or the \"Company\") (NASDAQ: CBRS) and certain of its officers, directors and IPO...",
-    "categories": [
-      "Industry & Market",
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ],
-      "Industry & Market": [
-        "announces",
-        "ipo",
-        "ey"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 27, 2026 /PRNewswire/ -- Attorney Advertising -- Bronstein, Gewirtz & Grossman, LLC (\"BG&G\") announces that a securities class action has been filed against Cerebras Systems Inc. (\"Cerebras\" or the \"Company\") (NASDAQ: CBRS) and certain of its officers, directors and IPO..."
-  },
-  {
-    "title": "Huaan Securities Co-Hosts Automotive Conference: Building Industry Expertise to Advance Its Investment Banking Ambitions",
-    "url": "https://www.prnewswire.com/news-releases/huaan-securities-co-hosts-automotive-conference-building-industry-expertise-to-advance-its-investment-banking-ambitions-302975028.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-27T05:15:00+00:00",
-    "raw_text": "HEFEI, China, Dec. 27, 2026 /PRNewswire/ -- The 2026 (6th) International Conference on Automotive Digitalization and Intelligent Manufacturing was recently held in Hefei. Themed \"Next-Generation Intelligent Manufacturing: Critical Choices in the AI Era\", the conference was co-hosted by...",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "investment"
-      ]
-    },
-    "summary": "HEFEI, China, Dec. 27, 2026 /PRNewswire/ -- The 2026 (6th) International Conference on Automotive Digitalization and Intelligent Manufacturing was recently held in Hefei. Themed \"Next-Generation Intelligent Manufacturing: Critical Choices in the AI Era\", the conference was co-hosted by..."
-  },
-  {
-    "title": "\"FAMILY FILM AND TV AWARDS\" WINNERS ANNOUNCED FROM TONIGHT'S BROADCAST ON CBS AND PARAMOUNT+",
-    "url": "https://www.prnewswire.com/news-releases/family-film-and-tv-awards-winners-announced-from-tonights-broadcast-on-cbs-and-paramount-302974542.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-27T05:10:00+00:00",
-    "raw_text": "Hosted by Julie Chen Moonves, the 29th Annual Awards Show Honored Excellence in Family-Oriented Film and Television with Awards Accepted by Hugh Jackman, Drew Barrymore, Alfonso Ribeiro, Barry Williams, Phil Keoghan, Craig Ferguson, Montana Jordan, Emily Osment, and Russell Williams...",
+    "published": "2026-12-28T09:43:00+00:00",
+    "raw_text": "AKASHI, Japan, Dec. 28, 2026 /PRNewswire/ -- A new bike rental service in Akashi, Hyogo Prefecture, will give visitors a way to explore the port town and its coastline at their own pace. Riders can pick up a bike at Akashi T3 Terrace on the waterfront and return it there, at Food & Drinks...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "Hosted by Julie Chen Moonves, the 29th Annual Awards Show Honored Excellence in Family-Oriented Film and Television with Awards Accepted by Hugh Jackman, Drew Barrymore, Alfonso Ribeiro, Barry Williams, Phil Keoghan, Craig Ferguson, Montana Jordan, Emily Osment, and Russell Williams..."
+    "summary": "AKASHI, Japan, Dec. 28, 2026 /PRNewswire/ -- A new bike rental service in Akashi, Hyogo Prefecture, will give visitors a way to explore the port town and its coastline at their own pace. Riders can pick up a bike at Akashi T3 Terrace on the waterfront and return it there, at Food & Drinks..."
   },
   {
-    "title": "NYSE: BIRK INVESTIGATION REMINDER: Birkenstock Holding plc Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
-    "url": "https://www.prnewswire.com/news-releases/nyse-birk-investigation-reminder-birkenstock-holding-plc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302974391.html",
+    "title": "TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-with-sbs-law-302975159.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T01:25:00+00:00",
-    "raw_text": "RADNOR, Pa., Dec. 26, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Birkenstock Holding plc (\"Birkenstock\") (NYSE: BIRK) on behalf of...",
+    "published": "2026-12-28T09:41:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Trip.com Group Limited (\"Trip.com\" or \"the Company\") (NASDAQ: TCOM) for violations of §§10(b) and 20(a) of...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -394,14 +749,14 @@
         "aws"
       ]
     },
-    "summary": "RADNOR, Pa., Dec. 26, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Birkenstock Holding plc (\"Birkenstock\") (NYSE: BIRK) on behalf of..."
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Trip.com Group Limited (\"Trip.com\" or \"the Company\") (NASDAQ: TCOM) for violations of §§10(b) and 20(a) of..."
   },
   {
-    "title": "RCAT Investors Have Opportunity to Lead Red Cat Holdings, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302974653.html",
+    "title": "INOD Investors Have Opportunity to Lead Innodata Inc. Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-with-sbs-law-302975163.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T01:25:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Red Cat Holdings, Inc. (NASDAQ: RCAT) between May 7, 2026 and November 16, 2026, inclusive (the \"Class Period\"), of the important February 5, 2027 lead...",
+    "published": "2026-12-28T09:38:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Innodata Inc. (\"Innodata\" or \"the Company\") (NASDAQ: INOD) for violations of §§10(b) and 20(a) of the...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -410,34 +765,14 @@
         "aws"
       ]
     },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Red Cat Holdings, Inc. (NASDAQ: RCAT) between May 7, 2026 and November 16, 2026, inclusive (the \"Class Period\"), of the important February 5, 2027 lead..."
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Innodata Inc. (\"Innodata\" or \"the Company\") (NASDAQ: INOD) for violations of §§10(b) and 20(a) of the..."
   },
   {
-    "title": "PCT Investors Have Opportunity to Lead PureCycle Technologies, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/pct-investors-have-opportunity-to-lead-purecycle-technologies-inc-securities-fraud-lawsuit-302973059.html",
+    "title": "MAGH Investors Have Opportunity to Lead Magnitude International Ltd Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/magh-investors-have-opportunity-to-lead-magnitude-international-ltd-securities-fraud-lawsuit-with-sbs-law-302975158.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T00:33:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock of PureCycle Technologies, Inc. (NASDAQ: PCT) between May 6, 2026 and November 4, 2026, both dates inclusive (the \"Class...",
-    "categories": [
-      "Cloud Infrastructure",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ],
-      "Industry & Market": [
-        "announces"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock of PureCycle Technologies, Inc. (NASDAQ: PCT) between May 6, 2026 and November 4, 2026, both dates inclusive (the \"Class..."
-  },
-  {
-    "title": "Notice of Investigation of SKHY: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
-    "url": "https://www.prnewswire.com/news-releases/notice-of-investigation-of-skhy-sk-hynix-inc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302974372.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-27T00:22:00+00:00",
-    "raw_text": "RADNOR, Pa., Dec. 26, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by SK hynix Inc. (\"SK hynix\") (NASDAQ: SKHY) on behalf of investors...",
+    "published": "2026-12-28T09:37:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Magnitude International Ltd (\"Magnitude\" or \"the Company\") (NASDAQ: MAGH) for violations of the federal...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -446,14 +781,14 @@
         "aws"
       ]
     },
-    "summary": "RADNOR, Pa., Dec. 26, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by SK hynix Inc. (\"SK hynix\") (NASDAQ: SKHY) on behalf of investors..."
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Magnitude International Ltd (\"Magnitude\" or \"the Company\") (NASDAQ: MAGH) for violations of the federal..."
   },
   {
-    "title": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302974651.html",
+    "title": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-with-sbs-law-302975155.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-27T00:16:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock and/or purchased or sold options of The Boeing Company (NYSE: BA) between July 28, 2026 and October 26, 2026, inclusive (the \"Class Period\"), of the important...",
+    "published": "2026-12-28T09:35:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against The Boeing Company (\"Boeing\" or \"the Company\") (NYSE: BA) for violations of §§10(b) and 20(a) of the...",
     "categories": [
       "Cloud Infrastructure"
     ],
@@ -462,507 +797,207 @@
         "aws"
       ]
     },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock and/or purchased or sold options of The Boeing Company (NYSE: BA) between July 28, 2026 and October 26, 2026, inclusive (the \"Class Period\"), of the important..."
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against The Boeing Company (\"Boeing\" or \"the Company\") (NYSE: BA) for violations of §§10(b) and 20(a) of the..."
   },
   {
-    "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
-    "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html",
+    "title": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-with-sbs-law-302975165.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-26T23:31:00+00:00",
-    "raw_text": "Early mass production of 8-High HBM4E based on 32Gb DRAM to proactively address shifting customer demand Delivers industry-leading speeds exceeding 16Gbps per pin and improves power efficiency by more than 20% Optimal combination of 1c DRAM, 12nm base die, and Advanced MR-MUF secures both...",
+    "published": "2026-12-28T09:29:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against ServiceNow, Inc. (\"ServiceNow\" or \"the Company\") (NYSE: NOW) for violations of §§10(b) and 20(a) of the...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against ServiceNow, Inc. (\"ServiceNow\" or \"the Company\") (NYSE: NOW) for violations of §§10(b) and 20(a) of the..."
+  },
+  {
+    "title": "ALHC Investors Have Opportunity to Lead Alignment Healthcare, Inc. Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/alhc-investors-have-opportunity-to-lead-alignment-healthcare-inc-securities-fraud-lawsuit-with-sbs-law-302975162.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:27:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Alignment Healthcare, Inc. (\"Alignment\" or \"the Company\") (NASDAQ: ALHC) for violations of §§10(b) and 20(a)...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Alignment Healthcare, Inc. (\"Alignment\" or \"the Company\") (NASDAQ: ALHC) for violations of §§10(b) and 20(a)..."
+  },
+  {
+    "title": "CAT Investors Have Opportunity to Lead Alignment Caterpillar Inc. Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-alignment-caterpillar-inc-securities-fraud-lawsuit-with-sbs-law-302975157.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:24:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Caterpillar Inc. (\"Caterpillar\" or \"the Company\") (NYSE: CAT) for violations of §§10(b) and 20(a) of the...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Caterpillar Inc. (\"Caterpillar\" or \"the Company\") (NYSE: CAT) for violations of §§10(b) and 20(a) of the..."
+  },
+  {
+    "title": "Alibaba Group Holding Limited Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BABA",
+    "url": "https://www.prnewswire.com/news-releases/alibaba-group-holding-limited-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--baba-302975140.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:22:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Alibaba Group Holding Limited (\"Alibaba\" or \"the Company\") (NYSE: BABA) violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Alibaba Group Holding Limited (\"Alibaba\" or \"the Company\") (NYSE: BABA) violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated..."
+  },
+  {
+    "title": "Applied Aerospace & Defense, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - AADX",
+    "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---aadx-302975153.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:20:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Applied Aerospace & Defense, Inc. (\"Applied Aerospace\" or \"the Company\") (NYSE: AADX) for violations of the federal securities laws. Shareholders who purchased shares of AADX...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Applied Aerospace & Defense, Inc. (\"Applied Aerospace\" or \"the Company\") (NYSE: AADX) for violations of the federal securities laws. Shareholders who purchased shares of AADX..."
+  },
+  {
+    "title": "Stryker Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SYK",
+    "url": "https://www.prnewswire.com/news-releases/stryker-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--syk-302975144.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:17:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Stryker Corporation (\"Stryker\" or \"the Company\") (NYSE: SYK) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Stryker Corporation (\"Stryker\" or \"the Company\") (NYSE: SYK) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by..."
+  },
+  {
+    "title": "Corteva, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CTVA",
+    "url": "https://www.prnewswire.com/news-releases/corteva-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--ctva-302975150.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:15:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Corteva, Inc. (\"Corteva\" or \"the Company\") (NYSE: CTVA) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the U.S....",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Corteva, Inc. (\"Corteva\" or \"the Company\") (NYSE: CTVA) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the U.S...."
+  },
+  {
+    "title": "CBRS Investors Have Opportunity to Lead Cerebras Systems Inc. Securities Fraud Lawsuit with SBS Law",
+    "url": "https://www.prnewswire.com/news-releases/cbrs-investors-have-opportunity-to-lead-cerebras-systems-inc-securities-fraud-lawsuit-with-sbs-law-302975145.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:12:00+00:00",
+    "raw_text": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Cerebras Systems Inc. (\"Cerebras\" or \"the Company\") (NASDAQ: CBRS) for violations of the federal securities...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Cerebras Systems Inc. (\"Cerebras\" or \"the Company\") (NASDAQ: CBRS) for violations of the federal securities..."
+  },
+  {
+    "title": "Cerebras Systems Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CBRS",
+    "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---cbrs-302975141.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:12:00+00:00",
+    "raw_text": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Cerebras Systems Inc. (\"Cerebras\" or \"the Company\") (NASDAQ: CBRS) for violations of the federal securities laws. Shareholders who purchased shares of CBRS during the class period...",
+    "categories": [
+      "Cloud Infrastructure"
+    ],
+    "matched_keywords": {
+      "Cloud Infrastructure": [
+        "aws"
+      ]
+    },
+    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Cerebras Systems Inc. (\"Cerebras\" or \"the Company\") (NASDAQ: CBRS) for violations of the federal securities laws. Shareholders who purchased shares of CBRS during the class period..."
+  },
+  {
+    "title": "Singapore Chief Justice Calls for Greater Collaboration to Safeguard the Rule of Law",
+    "url": "https://www.prnewswire.com/news-releases/singapore-chief-justice-calls-for-greater-collaboration-to-safeguard-the-rule-of-law-302975231.html",
+    "source": "PR Newswire - Technology",
+    "published": "2026-12-28T09:10:00+00:00",
+    "raw_text": "SINGAPORE, Dec. 28, 2026 /PRNewswire/ -- The Honourable the Chief Justice Sundaresh Menon of the Supreme Court of Singapore has called for greater collaboration among courts, legal professionals and the wider community to safeguard the rule of law amid emerging challenges, including...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "Early mass production of 8-High HBM4E based on 32Gb DRAM to proactively address shifting customer demand Delivers industry-leading speeds exceeding 16Gbps per pin and improves power efficiency by more than 20% Optimal combination of 1c DRAM, 12nm base die, and Advanced MR-MUF secures both..."
+    "summary": "SINGAPORE, Dec. 28, 2026 /PRNewswire/ -- The Honourable the Chief Justice Sundaresh Menon of the Supreme Court of Singapore has called for greater collaboration among courts, legal professionals and the wider community to safeguard the rule of law amid emerging challenges, including..."
   },
   {
-    "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302974654.html",
+    "title": "AKEEYO reúne los modelos 711 Air, H2 Air, 750S, XPRO, NV-X2 y las dash cams con conectividad 4G en CES 2027",
+    "url": "https://www.prnewswire.com/news-releases/akeeyo-reune-los-modelos-711-air-h2-air-750s-xpro-nv-x2-y-las-dash-cams-con-conectividad-4g-en-ces-2027-302974947.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-26T23:13:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH) pursuant and/or traceable to the Offering Documents issued in connection with SRX's...",
+    "published": "2026-12-28T09:00:00+00:00",
+    "raw_text": "Ligereza. Integración. Conectividad. — Tres ejes de innovación que definen la visión de AKEEYO para la movilidad cotidiana. SHENZHEN, China, 28 de diciembre de 2026 /PRNewswire/ -- AKEEYO presentará su gama de soluciones de grabación inteligente en CES 2027, que tendrá lugar del 6 al 9 de...",
     "categories": [
-      "Cloud Infrastructure"
+      "Industry & Market"
     ],
     "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
+      "Industry & Market": [
+        "ey"
       ]
     },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH) pursuant and/or traceable to the Offering Documents issued in connection with SRX's..."
+    "summary": "Ligereza. Integración. Conectividad. — Tres ejes de innovación que definen la visión de AKEEYO para la movilidad cotidiana."
   },
   {
-    "title": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302974650.html",
+    "title": "AKEEYO réunit les caméras embarquées 711 Air, H2 Air, 750S, XPRO, NV-X2 et 4G connectées au CES 2027",
+    "url": "https://www.prnewswire.com/news-releases/akeeyo-reunit-les-cameras-embarquees-711-air-h2-air-750s-xpro-nv-x2-et-4g-connectees-au-ces-2027-302974946.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-26T22:52:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of CVRx, Inc. (NASDAQ: CVRX) between July 25, 2023 and August 6, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead plaintiff...",
+    "published": "2026-12-28T09:00:00+00:00",
+    "raw_text": "Légères. Intégrées. Connectées. — Trois axes d'innovation qui façonnent la vision d'AKEEYO pour la mobilité au quotidien. SHENZHEN, Chine, 28 décembre 2026 /PRNewswire/ -- AKEEYO présentera sa gamme de solutions d'enregistrement intelligentes au CES 2027, du 6 au 9 janvier au Las Vegas...",
     "categories": [
-      "Cloud Infrastructure"
+      "Industry & Market"
     ],
     "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
+      "Industry & Market": [
+        "ey"
       ]
     },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of CVRx, Inc. (NASDAQ: CVRX) between July 25, 2023 and August 6, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead plaintiff..."
+    "summary": "Légères. Intégrées. Connectées. — Trois axes d'innovation qui façonnent la vision d'AKEEYO pour la mobilité au quotidien."
   },
   {
-    "title": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
-    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302974648.html",
+    "title": "RPLS Global Reports India Driving 60% of Global Net Job Growth as Hiring Slows",
+    "url": "https://www.prnewswire.com/news-releases/rpls-global-reports-india-driving-60-of-global-net-job-growth-as-hiring-slows-302975208.html",
     "source": "PR Newswire - Technology",
-    "published": "2026-12-26T21:45:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of SK hynix Inc. (NASDAQ: SKHY) resulting from allegations that SK hynix may have issued materially misleading business...",
+    "published": "2026-12-28T09:00:00+00:00",
+    "raw_text": "The latest RPLS Global data shows slowing hiring, continued manufacturing growth in Asia, and a growing reliance on health care employment in the US and Europe. NEW YORK and LONDON, Dec. 28, 2026 /PRNewswire/ -- Revelio Labs, the leading independent provider of labor market data, today...",
     "categories": [
       "Uncategorised"
     ],
     "matched_keywords": {},
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of SK hynix Inc. (NASDAQ: SKHY) resulting from allegations that SK hynix may have issued materially misleading business..."
-  },
-  {
-    "title": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302974578.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-26T21:33:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Tenax Therapeutics, Inc. (NASDAQ: TENX) between November 13, 2023 and August 7, 2026, both dates inclusive (the \"Class Period\"), of the important December 28,...",
-    "categories": [
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Tenax Therapeutics, Inc. (NASDAQ: TENX) between November 13, 2023 and August 7, 2026, both dates inclusive (the \"Class Period\"), of the important December 28,..."
-  },
-  {
-    "title": "100 Days Until the Salt Lake Temple Celebration Begins",
-    "url": "https://www.prnewswire.com/news-releases/100-days-until-the-salt-lake-temple-celebration-begins-302975040.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-26T21:26:00+00:00",
-    "raw_text": "Plan your visit and reserve your free ticket for the historic Salt Lake Temple open house beginning April 5, 2027 Key facts: 100-day milestone: December 26, 2026, marks 100 days until the Salt Lake Temple Celebration begins Celebration dates: April 5 through October 1, 2027, at Temple...",
-    "categories": [
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Plan your visit and reserve your free ticket for the historic Salt Lake Temple open house beginning April 5, 2027 Key facts: 100-day milestone: December 26, 2026, marks 100 days until the Salt Lake Temple Celebration begins Celebration dates: April 5 through October 1, 2027, at Temple..."
-  },
-  {
-    "title": "GAC obtiene reconocimiento a nivel mundial",
-    "url": "https://www.prnewswire.com/news-releases/gac-obtiene-reconocimiento-a-nivel-mundial-302975039.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-26T16:19:00+00:00",
-    "raw_text": "-GAC obtiene reconocimiento a nivel mundial, situándose en el segundo puesto a escala global en servicio posventa en el extranjero y en el primer lugar a nivel mundial en valoraciones de los propietarios entre las marcas de automoción chinas GUANGZHOU, China, 26 de diciembre de 2026...",
-    "categories": [
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Data Centres": [
-        "pue"
-      ]
-    },
-    "summary": "-GAC obtiene reconocimiento a nivel mundial, situándose en el segundo puesto a escala global en servicio posventa en el extranjero y en el primer lugar a nivel mundial en valoraciones de los propietarios entre las marcas de automoción chinas GUANGZHOU, China, 26 de diciembre de 2026..."
-  },
-  {
-    "title": "Jeep® Brand Launches 'Jeep 4x4 Around and Find Out' Marketing Campaign",
-    "url": "https://www.prnewswire.com/news-releases/jeep-brand-launches-jeep-4x4-around-and-find-out-marketing-campaign-302974615.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-26T16:00:00+00:00",
-    "raw_text": "AUBURN HILLS, Mich., Dec. 26, 2026 /PRNewswire/ -- \"Jeep® 4x4 Around and Find Out\" celebrates the adventure seekers who take the unexpected turn, lose the signal, get a little dirty and keep going simply because they want to know what's on the other side Campaign features Jeep Trail Rated...",
-    "categories": [
-      "Industry & Market",
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "wan"
-      ],
-      "Industry & Market": [
-        "launches",
-        "ey"
-      ]
-    },
-    "summary": "AUBURN HILLS, Mich., Dec. 26, 2026 /PRNewswire/ -- \"Jeep® 4x4 Around and Find Out\" celebrates the adventure seekers who take the unexpected turn, lose the signal, get a little dirty and keep going simply because they want to know what's on the other side Campaign features Jeep Trail Rated..."
-  },
-  {
-    "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302974655.html",
-    "source": "PR Newswire - Technology",
-    "published": "2026-12-26T15:27:00+00:00",
-    "raw_text": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Arbor Realty Trust, Inc. (NYSE: ABR) between February 27, 2026 and October 30, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead...",
-    "categories": [
-      "Cloud Infrastructure"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "aws"
-      ]
-    },
-    "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Arbor Realty Trust, Inc. (NYSE: ABR) between February 27, 2026 and October 30, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead..."
-  },
-  {
-    "title": "Crypto Casino in USA 2027 Announced By JACK Highlights New Crypto Payment Features For Christmas Specials.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427517/0/en/crypto-casino-in-usa-2027-announced-by-jack-highlights-new-crypto-payment-features-for-christmas-specials.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T09:09:00+00:00",
-    "raw_text": "New Crypto Casino Announced by JACK Highlights Crypto Payment Features for Casino Players in 2027 New Crypto Casino Announced by JACK Highlights Crypto Payment Features for Casino Players in 2027",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "New Crypto Casino Announced by JACK Highlights Crypto Payment Features for Casino Players in 2027 New Crypto Casino Announced by JACK Highlights Crypto Payment Features for Casino Players in 2027"
-  },
-  {
-    "title": "Narrow Woven Fabrics Market Size to Reach USD 4.94 Billion by 2033, Growing at 5.2% CAGR - Fueled by Lightweight Durability Demand, Regulatory Traceability, and Industrial Automation : Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427515/0/en/narrow-woven-fabrics-market-size-to-reach-usd-4-94-billion-by-2033-growing-at-5-2-cagr-fueled-by-lightweight-durability-demand-regulatory-traceability-and-industrial-automation-ver.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T08:13:00+00:00",
-    "raw_text": "Global Narrow Woven Fabrics Market valued at USD 3.50 Billion in 2025 projects steady expansion through 2033 as specification-led procurement, material substitution trends, and tightening compliance standards reshape demand across high-growth end-use segments worldwide. Global Narrow Woven Fabrics Market valued at USD 3.50 Billion in 2025 projects steady expansion through 2033 as specification-led procurement, material substitution trends, and tightening compliance standards reshape demand across high-growth end-use segments worldwide.",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "compliance",
-        "regulatory"
-      ]
-    },
-    "summary": "Global Narrow Woven Fabrics Market valued at USD 3.50 Billion in 2025 projects steady expansion through 2033 as specification-led procurement, material substitution trends, and tightening compliance standards reshape demand across high-growth end-use segments worldwide. Global Narrow Woven Fabrics Market valued at USD 3.50 Billion in 2025 projects steady expansion through 2033 as specification-led procurement, material substitution trends, and tightening compliance standards reshape demand across high-growth end-use segments worldwide."
-  },
-  {
-    "title": "CBD Isolate Market Size to Reach USD 9.20 Billion by 2033, Growing at 14.2% CAGR Driven by Regulatory Clarity, Formulation Innovation, and Standardized Manufacturing: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427514/0/en/cbd-isolate-market-size-to-reach-usd-9-20-billion-by-2033-growing-at-14-2-cagr-driven-by-regulatory-clarity-formulation-innovation-and-standardized-manufacturing-verified-market-re.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T07:57:00+00:00",
-    "raw_text": "Global CBD Isolate Market Forecast Highlights Rising Demand for High-Purity Cannabidiol Ingredients Across Pharmaceuticals, Nutraceuticals, Food & Beverages, and Cosmetics Applications Global CBD Isolate Market Forecast Highlights Rising Demand for High-Purity Cannabidiol Ingredients Across Pharmaceuticals, Nutraceuticals, Food & Beverages, and Cosmetics Applications",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "regulatory"
-      ]
-    },
-    "summary": "Global CBD Isolate Market Forecast Highlights Rising Demand for High-Purity Cannabidiol Ingredients Across Pharmaceuticals, Nutraceuticals, Food & Beverages, and Cosmetics Applications Global CBD Isolate Market Forecast Highlights Rising Demand for High-Purity Cannabidiol Ingredients Across Pharmaceuticals, Nutraceuticals, Food & Beverages, and Cosmetics Applications"
-  },
-  {
-    "title": "Global Radio Masts and Towers Market Projected to Reach USD 8.20 Billion by 2033, Growing at 4.4% CAGR as 5G Rollouts, Network Densification, and Broadcast Modernization Drive Demand: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427513/0/en/global-radio-masts-and-towers-market-projected-to-reach-usd-8-20-billion-by-2033-growing-at-4-4-cagr-as-5g-rollouts-network-densification-and-broadcast-modernization-drive-demand-v.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T07:36:00+00:00",
-    "raw_text": "Rising demand for telecommunications tower infrastructure, spectrum-driven network capacity upgrades, and advanced broadcast transmission systems is supporting steady long-term growth in the global Radio Masts and Towers Market throughout the 2025-2033 forecast period. Rising demand for telecommunications tower infrastructure, spectrum-driven network capacity upgrades, and advanced broadcast transmission systems is supporting steady long-term growth in the global Radio Masts and Towers Market throughout the 2025-2033 forecast period.",
-    "categories": [
-      "Networks",
-      "Data Centres"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "network",
-        "5g",
-        "telecom"
-      ],
-      "Data Centres": [
-        "capacity"
-      ]
-    },
-    "summary": "Rising demand for telecommunications tower infrastructure, spectrum-driven network capacity upgrades, and advanced broadcast transmission systems is supporting steady long-term growth in the global Radio Masts and Towers Market throughout the 2025-2033 forecast period. Rising demand for telecommunications tower infrastructure, spectrum-driven network capacity upgrades, and advanced broadcast transmission systems is supporting steady long-term growth in the global Radio Masts and Towers Market throughout the 2025-2033 forecast period."
-  },
-  {
-    "title": "Global Seaweed Powder Market Projected to Reach $369.36 Million by 2033, Driven by Food & Beverage Reformulation and Expanding Cultivated Supply – Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427511/0/en/global-seaweed-powder-market-projected-to-reach-369-36-million-by-2033-driven-by-food-beverage-reformulation-and-expanding-cultivated-supply-verified-market-research.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T02:48:00+00:00",
-    "raw_text": "Growing demand for clean-label functional ingredients, advances in cultivation and processing technologies, and stricter regulatory quality standards are reshaping the Global Seaweed Powder Market. Across food and beverage reformulation, animal feed, agriculture, and cosmetics, the industry is moving from niche sourcing toward scalable, specification-based procurement. Verified Market Research® forecasts sustained compound annual growth of 5.0% through 2033, supported by expanding cultivated supply and increasing applications across four major end-use sectors. Growing demand for clean-label functional ingredients, advances in cultivation and processing technologies, and stricter regulatory quality standards are reshaping the Global Seaweed Powder Market. Across food and beverage reformulation, animal feed, agriculture, and cosmetics, the industry is moving from niche sourcing toward scalable, specification-based procurement. Verified Market Research® forecasts sustained compound annual growth of 5.0% through 2033, supported by expanding cultivated supply and increasing applications across four major end-use sectors.",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "regulatory"
-      ]
-    },
-    "summary": "Growing demand for clean-label functional ingredients, advances in cultivation and processing technologies, and stricter regulatory quality standards are reshaping the Global Seaweed Powder Market. Across food and beverage reformulation, animal feed, agriculture, and cosmetics, the industry is moving from niche sourcing toward scalable, specification-based procurement. Verified Market Research® forecasts sustained compound annual growth of 5.0% through 2033, supported by expanding cultivated supply and increasing applications across four major end-use sectors. Growing demand for clean-label functional ingredients, advances in cultivation and processing technologies, and stricter regulatory quality standards are reshaping the Global Seaweed Powder Market."
-  },
-  {
-    "title": "Global Infant Catheter Market Valued at $1.62 Billion in 2025, Expected to Reach $3.02 Billion by 2033 at 8.1% CAGR – NICU Expansion, Standardized Protocols, and Safer Device Development Support Sustained Growth: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427510/0/en/global-infant-catheter-market-valued-at-1-62-billion-in-2025-expected-to-reach-3-02-billion-by-2033-at-8-1-cagr-nicu-expansion-standardized-protocols-and-safer-device-development-s.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T02:42:00+00:00",
-    "raw_text": "The global Infant Catheter Market continues to experience steady demand, supported by expanding neonatal intensive care infrastructure, protocol-based procurement across hospitals and specialty clinics, and ongoing advances in materials science and device engineering. North America accounts for approximately 40% of global market share, supported by substantial investments in neonatal care, while the industry records steady adoption of both intermittent and indwelling catheter solutions across urinary and cardiovascular catheterization applications. The market’s eight-year forecast highlights growing demand alongside structural changes in how catheter technologies are selected, standardized, and incorporated into infant care pathways across five major global regions. The global Infant Catheter Market continues to experience steady demand, supported by expanding neonatal intensive care infrastructure, protocol-based procurement across hospitals and specialty clinics, and ongoing advances in materials science and device engineering. North America accounts for approximately 40% of global market share, supported by substantial investments in neonatal care, while the industry records steady adoption of both intermittent and indwelling catheter solutions across urinary and cardiovascular catheterization applications. The market’s eight-year forecast highlights growing demand alongside structural changes in how catheter technologies are selected, standardized, and incorporated into infant care pathways across five major global regions.",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "investment",
-        "market share"
-      ]
-    },
-    "summary": "The global Infant Catheter Market continues to experience steady demand, supported by expanding neonatal intensive care infrastructure, protocol-based procurement across hospitals and specialty clinics, and ongoing advances in materials science and device engineering. North America accounts for approximately 40% of global market share, supported by substantial investments in neonatal care, while the industry records steady adoption of both intermittent and indwelling catheter solutions across urinary and cardiovascular catheterization applications. The market’s eight-year forecast highlights growing demand alongside structural changes in how catheter technologies are selected, standardized, and incorporated into infant care pathways across five major global regions. The global Infant Catheter Market continues to experience steady demand, supported by expanding neonatal intensive care infrastructure, protocol-based procurement across hospitals and specialty clinics, and ongoing advances in materials science and device engineering."
-  },
-  {
-    "title": "Aluminum Oil Cooler Market Size to Reach US$ 2.10 Billion by 2033, Growing at 6.4% CAGR as Efficiency Regulations and Thermal Management Needs Drive Adoption – Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427507/0/en/aluminum-oil-cooler-market-size-to-reach-us-2-10-billion-by-2033-growing-at-6-4-cagr-as-efficiency-regulations-and-thermal-management-needs-drive-adoption-verified-market-research.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T02:14:00+00:00",
-    "raw_text": "The Global Aluminum Oil Cooler Market is experiencing growing demand as automotive, aerospace, and marine platforms seek more precise thermal control for engine, transmission, and hydraulic systems. Increasing regulatory pressure for efficiency, higher-performance drivetrains, and advances in aluminum thermal component manufacturing are translating engineering requirements into sustained procurement demand. Verified Market Research® forecasts the Aluminum Oil Cooler Market to expand from US$ 1.20 Billion in 2025 to US$ 2.10 Billion by 2033, representing a 6.4% CAGR over the forecast period. The report categorizes the industry by product type, design configuration, and application, providing a comprehensive view of where growth opportunities, competitive advantages, and risks are likely to concentrate. The Global Aluminum Oil Cooler Market is experiencing growing demand as automotive, aerospace, and marine platforms seek more precise thermal control for engine, transmission, and hydraulic systems. Increasing regulatory pressure for efficiency, higher-performance drivetrains, and advances in aluminum thermal component manufacturing are translating engineering requirements into sustained procurement demand. Verified Market Research® forecasts the Aluminum Oil Cooler Market to expand from US$ 1.20 Billion in 2025 to US$ 2.10 Billion by 2033, representing a 6.4% CAGR over the forecast period. The report categorizes the industry by product type, design configuration, and application, providing a comprehensive view of where growth opportunities, competitive advantages, and risks are likely to concentrate.",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "regulation",
-        "regulatory"
-      ]
-    },
-    "summary": "The Global Aluminum Oil Cooler Market is experiencing growing demand as automotive, aerospace, and marine platforms seek more precise thermal control for engine, transmission, and hydraulic systems. Increasing regulatory pressure for efficiency, higher-performance drivetrains, and advances in aluminum thermal component manufacturing are translating engineering requirements into sustained procurement demand. Verified Market Research® forecasts the Aluminum Oil Cooler Market to expand from US$ 1.20 Billion in 2025 to US$ 2.10 Billion by 2033, representing a 6.4% CAGR over the forecast period. The report categorizes the industry by product type, design configuration, and application, providing a comprehensive view of where growth opportunities, competitive advantages, and risks are likely to concentrate."
-  },
-  {
-    "title": "How Sofa Rental Works in Delhi in 2026: Rentomojo's Brooklyn One-Seater at ₹283 a Month, Leo Three-Seater at ₹646, Wingman Sofa Cum Bed at ₹900 and Brooklyn L-Shaped Sofa at ₹1,283",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427506/0/en/how-sofa-rental-works-in-delhi-in-2026-rentomojo-s-brooklyn-one-seater-at-283-a-month-leo-three-seater-at-646-wingman-sofa-cum-bed-at-900-and-brooklyn-l-shaped-sofa-at-1-283.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T01:53:00+00:00",
-    "raw_text": "Sofa on rent in Delhi explained from booking to return: 39 in-stock designs across the Casper, Leo, Moonstone, Roma, Regina, Henry, Brooklyn, Oliver, Barney, Parker and Wingman ranges, what each seat count costs on the 36-month plan, how the three-month minimum, one-month deposit, free installation, exchange and early closure work, and which sofa suits a 1BHK in Laxmi Nagar or a 3BHK in Dwarka, Saket or Vasant Kunj. Sofa on rent in Delhi explained from booking to return: 39 in-stock designs across the Casper, Leo, Moonstone, Roma, Regina, Henry, Brooklyn, Oliver, Barney, Parker and Wingman ranges, what each seat count costs on the 36-month plan, how the three-month minimum, one-month deposit, free installation, exchange and early closure work, and which sofa suits a 1BHK in Laxmi Nagar or a 3BHK in Dwarka, Saket or Vasant Kunj.",
-    "categories": [
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Sofa on rent in Delhi explained from booking to return: 39 in-stock designs across the Casper, Leo, Moonstone, Roma, Regina, Henry, Brooklyn, Oliver, Barney, Parker and Wingman ranges, what each seat count costs on the 36-month plan, how the three-month minimum, one-month deposit, free installation, exchange and early closure work, and which sofa suits a 1BHK in Laxmi Nagar or a 3BHK in Dwarka, Saket or Vasant Kunj. Sofa on rent in Delhi explained from booking to return: 39 in-stock designs across the Casper, Leo, Moonstone, Roma, Regina, Henry, Brooklyn, Oliver, Barney, Parker and Wingman ranges, what each seat count costs on the 36-month plan, how the three-month minimum, one-month deposit, free installation, exchange and early closure work, and which sofa suits a 1BHK in Laxmi Nagar or a 3BHK in Dwarka, Saket or Vasant Kunj."
-  },
-  {
-    "title": "Automotive Welding Market Size to Reach USD 25.30 Billion by 2033, Growing at 4.8% CAGR as Lightweight Vehicle Designs and Automation-Ready Welding Technologies Drive Global Demand – Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427504/0/en/automotive-welding-market-size-to-reach-usd-25-30-billion-by-2033-growing-at-4-8-cagr-as-lightweight-vehicle-designs-and-automation-ready-welding-technologies-drive-global-demand-v.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T01:05:00+00:00",
-    "raw_text": "The Global Automotive Welding Market continues to expand steadily as OEMs and aftermarket operators invest in precision joining technologies to accommodate lightweight vehicle designs, stricter compliance requirements, and increasingly automated production lines. Body-in-White welding remains the leading application, supported by productivity and distortion-control requirements, while Asia Pacific leads global consumption, driven by strong automotive production in China and India. The Automotive Welding Industry is evolving toward a diversified process portfolio in which resistance and arc welding support high-volume assembly, while laser welding and friction stir welding gain targeted market share in lightweight and aluminum-intensive vehicle programs. The Global Automotive Welding Market continues to expand steadily as OEMs and aftermarket operators invest in precision joining technologies to accommodate lightweight vehicle designs, stricter compliance requirements, and increasingly automated production lines. Body-in-White welding remains the leading application, supported by productivity and distortion-control requirements, while Asia Pacific leads global consumption, driven by strong automotive production in China and India. The Automotive Welding Industry is evolving toward a diversified process portfolio in which resistance and arc welding support high-volume assembly, while laser welding and friction stir welding gain targeted market share in lightweight and aluminum-intensive vehicle programs.",
-    "categories": [
-      "GRC",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "compliance"
-      ],
-      "Industry & Market": [
-        "market share"
-      ]
-    },
-    "summary": "The Global Automotive Welding Market continues to expand steadily as OEMs and aftermarket operators invest in precision joining technologies to accommodate lightweight vehicle designs, stricter compliance requirements, and increasingly automated production lines. Body-in-White welding remains the leading application, supported by productivity and distortion-control requirements, while Asia Pacific leads global consumption, driven by strong automotive production in China and India. The Automotive Welding Industry is evolving toward a diversified process portfolio in which resistance and arc welding support high-volume assembly, while laser welding and friction stir welding gain targeted market share in lightweight and aluminum-intensive vehicle programs. The Global Automotive Welding Market continues to expand steadily as OEMs and aftermarket operators invest in precision joining technologies to accommodate lightweight vehicle designs, stricter compliance requirements, and increasingly automated production lines."
-  },
-  {
-    "title": "Metal Diaphragm Compressor Market Size to Reach USD 1.84 Billion by 2033, Growing at a 5.5% CAGR as Leak-Tight Operation and Pharmaceutical Validation Requirements Drive Adoption – Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/27/3427503/0/en/metal-diaphragm-compressor-market-size-to-reach-usd-1-84-billion-by-2033-growing-at-a-5-5-cagr-as-leak-tight-operation-and-pharmaceutical-validation-requirements-drive-adoption-ver.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-27T00:11:00+00:00",
-    "raw_text": "The Global Metal Diaphragm Compressor Market continues to expand as industrial, medical, laboratory, automotive, and aerospace end users increasingly prioritize leak-tight compression technology with contamination control. Growing scrutiny of energy efficiency and stricter pharmaceutical and laboratory validation standards are influencing procurement decisions toward optimized single-stage and multi-stage compressor configurations. Asia Pacific leads global demand, supported by rapid industrialization across China and India, while Howden and other engineered-equipment suppliers shape the market's compliance-focused competitive landscape. The Global Metal Diaphragm Compressor Market continues to expand as industrial, medical, laboratory, automotive, and aerospace end users increasingly prioritize leak-tight compression technology with contamination control. Growing scrutiny of energy efficiency and stricter pharmaceutical and laboratory validation standards are influencing procurement decisions toward optimized single-stage and multi-stage compressor configurations. Asia Pacific leads global demand, supported by rapid industrialization across China and India, while Howden and other engineered-equipment suppliers shape the market's compliance-focused competitive landscape.",
-    "categories": [
-      "Networks",
-      "GRC"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "GRC": [
-        "compliance"
-      ]
-    },
-    "summary": "The Global Metal Diaphragm Compressor Market continues to expand as industrial, medical, laboratory, automotive, and aerospace end users increasingly prioritize leak-tight compression technology with contamination control. Growing scrutiny of energy efficiency and stricter pharmaceutical and laboratory validation standards are influencing procurement decisions toward optimized single-stage and multi-stage compressor configurations. Asia Pacific leads global demand, supported by rapid industrialization across China and India, while Howden and other engineered-equipment suppliers shape the market's compliance-focused competitive landscape. The Global Metal Diaphragm Compressor Market continues to expand as industrial, medical, laboratory, automotive, and aerospace end users increasingly prioritize leak-tight compression technology with contamination control."
-  },
-  {
-    "title": "Cosmetic Packaging Market Size to Reach USD 61.54 Billion by 2032, Growing at 5.76% CAGR Driven by Rising Demand for Premium and Sustainable Packaging Solutions: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427501/0/en/cosmetic-packaging-market-size-to-reach-usd-61-54-billion-by-2032-growing-at-5-76-cagr-driven-by-rising-demand-for-premium-and-sustainable-packaging-solutions-verified-market-resea.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T23:08:00+00:00",
-    "raw_text": "The Global Cosmetic Packaging Market is witnessing steady expansion as brands increasingly focus on premium aesthetics, sustainable materials, and e-commerce-ready designs. Growing disposable incomes and rising consumer demand for personalized, protective packaging are shaping product strategies across skin care, hair care, makeup, and nail care segments. Plastic remains the leading material while tubes dominate the product segment, with glass, paper, and metal gaining traction in specialized, high-growth applications. The Global Cosmetic Packaging Market is witnessing steady expansion as brands increasingly focus on premium aesthetics, sustainable materials, and e-commerce-ready designs. Growing disposable incomes and rising consumer demand for personalized, protective packaging are shaping product strategies across skin care, hair care, makeup, and nail care segments. Plastic remains the leading material while tubes dominate the product segment, with glass, paper, and metal gaining traction in specialized, high-growth applications.",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "e-commerce"
-      ]
-    },
-    "summary": "The Global Cosmetic Packaging Market is witnessing steady expansion as brands increasingly focus on premium aesthetics, sustainable materials, and e-commerce-ready designs. Growing disposable incomes and rising consumer demand for personalized, protective packaging are shaping product strategies across skin care, hair care, makeup, and nail care segments. Plastic remains the leading material while tubes dominate the product segment, with glass, paper, and metal gaining traction in specialized, high-growth applications. The Global Cosmetic Packaging Market is witnessing steady expansion as brands increasingly focus on premium aesthetics, sustainable materials, and e-commerce-ready designs."
-  },
-  {
-    "title": "Catering Management System Market Size to Reach USD 3.30 Billion by 2033, Growing at 12.1% CAGR Driven by Cloud Adoption and Food Safety Traceability: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427499/0/en/catering-management-system-market-size-to-reach-usd-3-30-billion-by-2033-growing-at-12-1-cagr-driven-by-cloud-adoption-and-food-safety-traceability-verified-market-research.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T21:59:00+00:00",
-    "raw_text": "The Catering Management System Market is experiencing sustained technology-driven growth as corporate, hospitality, education, and healthcare operators transition from manual coordination to data-driven catering processes. Growing demand for compliance-ready food safety traceability, coupled with increasing cloud integration, is changing how catering providers plan, procure, and manage service delivery across multiple locations. According to Verified Market Research®, Software Solutions and Cloud-Based deployment are gaining prominence as key drivers of adoption, while North America continues to account for the largest global market share. The Catering Management System Market is experiencing sustained technology-driven growth as corporate, hospitality, education, and healthcare operators transition from manual coordination to data-driven catering processes. Growing demand for compliance-ready food safety traceability, coupled with increasing cloud integration, is changing how catering providers plan, procure, and manage service delivery across multiple locations. According to Verified Market Research®, Software Solutions and Cloud-Based deployment are gaining prominence as key drivers of adoption, while North America continues to account for the largest global market share.",
-    "categories": [
-      "Industry & Market",
-      "Cloud Infrastructure",
-      "Networks",
-      "GRC"
-    ],
-    "matched_keywords": {
-      "Cloud Infrastructure": [
-        "cloud"
-      ],
-      "Networks": [
-        "lan"
-      ],
-      "GRC": [
-        "compliance"
-      ],
-      "Industry & Market": [
-        "market share",
-        "ey"
-      ]
-    },
-    "summary": "The Catering Management System Market is experiencing sustained technology-driven growth as corporate, hospitality, education, and healthcare operators transition from manual coordination to data-driven catering processes. Growing demand for compliance-ready food safety traceability, coupled with increasing cloud integration, is changing how catering providers plan, procure, and manage service delivery across multiple locations. According to Verified Market Research®, Software Solutions and Cloud-Based deployment are gaining prominence as key drivers of adoption, while North America continues to account for the largest global market share. The Catering Management System Market is experiencing sustained technology-driven growth as corporate, hospitality, education, and healthcare operators transition from manual coordination to data-driven catering processes."
-  },
-  {
-    "title": "Methane Analyzers Market Size to Reach $1,120.19 Million by 2033, Growing at 7.2% CAGR as Global Emissions Monitoring Requirements Tighten: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427497/0/en/methane-analyzers-market-size-to-reach-1-120-19-million-by-2033-growing-at-7-2-cagr-as-global-emissions-monitoring-requirements-tighten-verified-market-research.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T21:17:00+00:00",
-    "raw_text": "The Global Methane Analyzers Market continues to expand steadily as industrial operators across oil and gas, chemical, mining, steel, and fertilizer sectors encounter stricter regulatory requirements to detect, measure, and report methane emissions. Demand is transitioning from periodic spot checks toward continuous, audit-ready monitoring, supporting both portable and stationary analyzer platforms. Advances in sensor performance, more rigorous calibration procedures, and greater integration with plant monitoring systems are expanding the range of methane-emitting facilities that can justify analyzer investment. The Global Methane Analyzers Market continues to expand steadily as industrial operators across oil and gas, chemical, mining, steel, and fertilizer sectors encounter stricter regulatory requirements to detect, measure, and report methane emissions. Demand is transitioning from periodic spot checks toward continuous, audit-ready monitoring, supporting both portable and stationary analyzer platforms. Advances in sensor performance, more rigorous calibration procedures, and greater integration with plant monitoring systems are expanding the range of methane-emitting facilities that can justify analyzer investment.",
-    "categories": [
-      "GRC",
-      "Networks",
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "GRC": [
-        "regulatory",
-        "audit"
-      ],
-      "Industry & Market": [
-        "investment"
-      ]
-    },
-    "summary": "The Global Methane Analyzers Market continues to expand steadily as industrial operators across oil and gas, chemical, mining, steel, and fertilizer sectors encounter stricter regulatory requirements to detect, measure, and report methane emissions. Demand is transitioning from periodic spot checks toward continuous, audit-ready monitoring, supporting both portable and stationary analyzer platforms. Advances in sensor performance, more rigorous calibration procedures, and greater integration with plant monitoring systems are expanding the range of methane-emitting facilities that can justify analyzer investment. The Global Methane Analyzers Market continues to expand steadily as industrial operators across oil and gas, chemical, mining, steel, and fertilizer sectors encounter stricter regulatory requirements to detect, measure, and report methane emissions."
-  },
-  {
-    "title": "Alkyd Primers Market Size to Reach USD 1.86 Billion by 2033, Growing at 5.0% CAGR as Global Demand for Corrosion-Resistant, Specification-Driven Coatings Accelerates: Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427496/0/en/alkyd-primers-market-size-to-reach-usd-1-86-billion-by-2033-growing-at-5-0-cagr-as-global-demand-for-corrosion-resistant-specification-driven-coatings-accelerates-verified-market-r.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T20:58:00+00:00",
-    "raw_text": "The Global Alkyd Primers Market continues to expand steadily as architectural, industrial, automotive refinishing, marine, and wood finishing end users increasingly prioritize adhesion, corrosion resistance, and consistent film performance across multi-coat systems. Increasing renovation activity, stricter solvent and worker-exposure regulations, and rising demand for dependable surface preparation are influencing coating specifications across short oil, medium oil, and long oil alkyd chemistries. The Global Alkyd Primers Market continues to expand steadily as architectural, industrial, automotive refinishing, marine, and wood finishing end users increasingly prioritize adhesion, corrosion resistance, and consistent film performance across multi-coat systems. Increasing renovation activity, stricter solvent and worker-exposure regulations, and rising demand for dependable surface preparation are influencing coating specifications across short oil, medium oil, and long oil alkyd chemistries.",
-    "categories": [
-      "GRC"
-    ],
-    "matched_keywords": {
-      "GRC": [
-        "regulation"
-      ]
-    },
-    "summary": "The Global Alkyd Primers Market continues to expand steadily as architectural, industrial, automotive refinishing, marine, and wood finishing end users increasingly prioritize adhesion, corrosion resistance, and consistent film performance across multi-coat systems. Increasing renovation activity, stricter solvent and worker-exposure regulations, and rising demand for dependable surface preparation are influencing coating specifications across short oil, medium oil, and long oil alkyd chemistries. The Global Alkyd Primers Market continues to expand steadily as architectural, industrial, automotive refinishing, marine, and wood finishing end users increasingly prioritize adhesion, corrosion resistance, and consistent film performance across multi-coat systems. Increasing renovation activity, stricter solvent and worker-exposure regulations, and rising demand for dependable surface preparation are influencing coating specifications across short oil, medium oil, and long oil alkyd chemistries."
-  },
-  {
-    "title": "How to Choose a Safe At-Home LED Face Mask: Independent Eye-Safety and Medical-Standard Testing Set a Higher Bar",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427495/0/en/how-to-choose-a-safe-at-home-led-face-mask-independent-eye-safety-and-medical-standard-testing-set-a-higher-bar.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T19:37:00+00:00",
-    "raw_text": "Glotech Mask Pro 2.0 by LED Esthetics was independently tested by SGS to IEC 62471 (Exempt Group) for eye safety and IEC 60601 medical safety standards.",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "ey"
-      ]
-    },
-    "summary": "Glotech Mask Pro 2.0 by LED Esthetics was independently tested by SGS to IEC 62471 (Exempt Group) for eye safety and IEC 60601 medical safety standards."
-  },
-  {
-    "title": "Business Class Air Travel Launches Comprehensive Business Class Flight Routes from the USA and Canada",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427494/0/en/business-class-air-travel-launches-comprehensive-business-class-flight-routes-from-the-usa-and-canada.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T19:24:00+00:00",
-    "raw_text": "Business Class Air Travel Launches Comprehensive Business Class Flight Routes from the USA and Canada",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "launches"
-      ]
-    },
-    "summary": "Business Class Air Travel Launches Comprehensive Business Class Flight Routes from the USA and Canada"
-  },
-  {
-    "title": "Latex Pillows Market Size to Reach $2.53 Billion by 2033, Growing at 8.7% CAGR as Pressure-Relief Sleep Preferences and Hygiene-Focused Healthcare Purchasing Drive Global Demand – Verified Market Research",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427493/0/en/latex-pillows-market-size-to-reach-2-53-billion-by-2033-growing-at-8-7-cagr-as-pressure-relief-sleep-preferences-and-hygiene-focused-healthcare-purchasing-drive-global-demand-verif.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T18:57:00+00:00",
-    "raw_text": "The Global Latex Pillows Market is valued at $1.30 Billion in 2025 and is expected to reach $2.53 Billion by 2033, according to a new industry report from Verified Market Research®. Demand is growing as consumers increasingly seek pressure relief and durability, while healthcare facilities and hospitality operators implement hygiene-focused purchasing standards. Blended Latex Pillows lead segment growth owing to their combination of comfort and affordability, while North America accounts for roughly 40% of global market share, supported by premium, eco-friendly latex demand. The Latex Pillows Market Growth outlook through 2033 indicates continued adoption across residential, hospitality, healthcare, and travel & leisure channels. The Global Latex Pillows Market is valued at $1.30 Billion in 2025 and is expected to reach $2.53 Billion by 2033, according to a new industry report from Verified Market Research®. Demand is growing as consumers increasingly seek pressure relief and durability, while healthcare facilities and hospitality operators implement hygiene-focused purchasing standards. Blended Latex Pillows lead segment growth owing to their combination of comfort and affordability, while North America accounts for roughly 40% of global market share, supported by premium, eco-friendly latex demand. The Latex Pillows Market Growth outlook through 2033 indicates continued adoption across residential, hospitality, healthcare, and travel & leisure channels.",
-    "categories": [
-      "Industry & Market"
-    ],
-    "matched_keywords": {
-      "Industry & Market": [
-        "market share"
-      ]
-    },
-    "summary": "The Global Latex Pillows Market is valued at $1.30 Billion in 2025 and is expected to reach $2.53 Billion by 2033, according to a new industry report from Verified Market Research®. Demand is growing as consumers increasingly seek pressure relief and durability, while healthcare facilities and hospitality operators implement hygiene-focused purchasing standards. Blended Latex Pillows lead segment growth owing to their combination of comfort and affordability, while North America accounts for roughly 40% of global market share, supported by premium, eco-friendly latex demand. The Latex Pillows Market Growth outlook through 2033 indicates continued adoption across residential, hospitality, healthcare, and travel & leisure channels."
-  },
-  {
-    "title": "Mirrorless Lenses Market Size to Reach $4.80 Billion by 2033, Growing at 7.4% CAGR as Creator Demand and Full-Frame Adoption Gain Momentum, Reports Verified Market Research®",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427492/0/en/mirrorless-lenses-market-size-to-reach-4-80-billion-by-2033-growing-at-7-4-cagr-as-creator-demand-and-full-frame-adoption-gain-momentum-reports-verified-market-research.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T18:23:00+00:00",
-    "raw_text": "The Mirrorless Lenses Market is valued at $2.60 Billion in 2025 and is expected to reach $4.80 Billion by 2033, fueled by growing demand for standard and prime lenses, evolving content creation workflows, and accelerating mirrorless camera upgrade cycles. Asia Pacific accounts for the largest regional share at approximately 38%, supported by established manufacturing capabilities and increasing disposable incomes across the region. Market growth throughout the forecast period is further supported by sensor-format-specific lens development for full-frame and Micro Four Thirds systems, alongside expanding e-commerce access that is increasing lens availability for professional, prosumer, and amateur buyers alike. The Mirrorless Lenses Market is valued at $2.60 Billion in 2025 and is expected to reach $4.80 Billion by 2033, fueled by growing demand for standard and prime lenses, evolving content creation workflows, and accelerating mirrorless camera upgrade cycles. Asia Pacific accounts for the largest regional share at approximately 38%, supported by established manufacturing capabilities and increasing disposable incomes across the region. Market growth throughout the forecast period is further supported by sensor-format-specific lens development for full-frame and Micro Four Thirds systems, alongside expanding e-commerce access that is increasing lens availability for professional, prosumer, and amateur buyers alike.",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "e-commerce"
-      ]
-    },
-    "summary": "The Mirrorless Lenses Market is valued at $2.60 Billion in 2025 and is expected to reach $4.80 Billion by 2033, fueled by growing demand for standard and prime lenses, evolving content creation workflows, and accelerating mirrorless camera upgrade cycles. Asia Pacific accounts for the largest regional share at approximately 38%, supported by established manufacturing capabilities and increasing disposable incomes across the region. Market growth throughout the forecast period is further supported by sensor-format-specific lens development for full-frame and Micro Four Thirds systems, alongside expanding e-commerce access that is increasing lens availability for professional, prosumer, and amateur buyers alike. The Mirrorless Lenses Market is valued at $2.60 Billion in 2025 and is expected to reach $4.80 Billion by 2033, fueled by growing demand for standard and prime lenses, evolving content creation workflows, and accelerating mirrorless camera upgrade cycles."
-  },
-  {
-    "title": "Airtripmaker Expend Top Business Class Flight Routes for Travelers from USA and Canada",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427489/0/en/airtripmaker-expend-top-business-class-flight-routes-for-travelers-from-usa-and-canada.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T16:49:00+00:00",
-    "raw_text": "Airtripmaker Expend Top Business Class Flight Routes for Travelers from USA and Canada",
-    "categories": [
-      "Uncategorised"
-    ],
-    "matched_keywords": {},
-    "summary": "Airtripmaker Expend Top Business Class Flight Routes for Travelers from USA and Canada"
-  },
-  {
-    "title": "Updated Water Purifier Rents in Bangalore for Cauvery, Borewell and Tanker Supply: Rentomojo's Nirapure UV+UF at ₹292 a Month, DriftGo Seven-Stage RO at ₹391 and DriftPro at ₹419 in 2026",
-    "url": "https://www.globenewswire.com/news-release/2026/12/26/3427480/0/en/updated-water-purifier-rents-in-bangalore-for-cauvery-borewell-and-tanker-supply-rentomojo-s-nirapure-uv-uf-at-292-a-month-driftgo-seven-stage-ro-at-391-and-driftpro-at-419-in-2026.html",
-    "source": "GlobeNewswire - Technology",
-    "published": "2026-12-26T13:49:00+00:00",
-    "raw_text": "Water purifier on rent in Bangalore from water purifier specialist Rentomojo, sorted by water source: Nirapure UV+UF for soft Cauvery supply, DriftGo, DriftPro, NiraFlo, Mineral Enhancer and RM Premium RO models for hard borewell and mixed tanker water, against a ₹15,000 to ₹20,000 purchase and ₹3,500 to ₹6,000 a year in filters, with a one-month deposit, a three-month minimum and free relocation for homes in Whitefield, Electronic City, HSR Layout, Bellandur, Marathahalli and Sarjapur Road. Water purifier on rent in Bangalore from water purifier specialist Rentomojo, sorted by water source: Nirapure UV+UF for soft Cauvery supply, DriftGo, DriftPro, NiraFlo, Mineral Enhancer and RM Premium RO models for hard borewell and mixed tanker water, against a ₹15,000 to ₹20,000 purchase and ₹3,500 to ₹6,000 a year in filters, with a one-month deposit, a three-month minimum and free relocation for homes in Whitefield, Electronic City, HSR Layout, Bellandur, Marathahalli and Sarjapur Road.",
-    "categories": [
-      "Networks"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ]
-    },
-    "summary": "Water purifier on rent in Bangalore from water purifier specialist Rentomojo, sorted by water source: Nirapure UV+UF for soft Cauvery supply, DriftGo, DriftPro, NiraFlo, Mineral Enhancer and RM Premium RO models for hard borewell and mixed tanker water, against a ₹15,000 to ₹20,000 purchase and ₹3,500 to ₹6,000 a year in filters, with a one-month deposit, a three-month minimum and free relocation for homes in Whitefield, Electronic City, HSR Layout, Bellandur, Marathahalli and Sarjapur Road. Water purifier on rent in Bangalore from water purifier specialist Rentomojo, sorted by water source: Nirapure UV+UF for soft Cauvery supply, DriftGo, DriftPro, NiraFlo, Mineral Enhancer and RM Premium RO models for hard borewell and mixed tanker water, against a ₹15,000 to ₹20,000 purchase and ₹3,500 to ₹6,000 a year in filters, with a one-month deposit, a three-month minimum and free relocation for homes in Whitefield, Electronic City, HSR Layout, Bellandur, Marathahalli and Sarjapur Road."
+    "summary": "The latest RPLS Global data shows slowing hiring, continued manufacturing growth in Asia, and a growing reliance on health care employment in the US and Europe. NEW YORK and LONDON, Dec. 28, 2026 /PRNewswire/ -- Revelio Labs, the leading independent provider of labor market data, today..."
   },
   {
     "title": "‘What makes companies money tends to stick’: Economist Nick Bloom explains why hybrid work survived - Fortune",
@@ -985,6 +1020,198 @@
     "summary": "‘What makes companies money tends to stick’: Economist Nick Bloom explains why hybrid work survived Fortune"
   },
   {
+    "title": "The Future Of Work Depends On What Employers Are Prepared To Give Back - Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGxUWnk5UWRyZUNrQnlfYjVqLXdFQ0NhVk5rRDdVb2UybXk3Q3JlcC1RUnF1QldQUkw1TDNmdHdwZ3lXYngzb2JZRkxGamVwcHhZU1JNVG4zQngzNks4amxZSXZ1MWNyb2w4TXVEZDZzZkxHWEtvdUh3ektEV0x5TGJ0UW5mQlZyc3puNC15YUZEV1Mwd2NVb2pYLXpNUEV2czFSa19WQlMweER1SzZQT3BNT09kWG9WdndMbWplM1NSRk0?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-27T14:00:00+00:00",
+    "raw_text": "The Future Of Work Depends On What Employers Are Prepared To Give Back Forbes",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "The Future Of Work Depends On What Employers Are Prepared To Give Back Forbes"
+  },
+  {
+    "title": "Metricon marks 50th anniversary with immersive employee experience via The Bite Project - marketech apac",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEdkcUhRTWNDbjZOeGZ0eDk1UGc1ZEh4Yk1zMUJvQS1kREVoXzZGdUgzc25oR00wMmRtcjVqRmM2WEwyeURuNEtrTEpKRHgwa2tuSmNnQ3FOZnEweWpmVUFia2wweVgtUUNfcmtnSFBKLWF5TGUxUlNzSUlPSUlKVmgxQW91c0NsTld3N2FLXzU0R1pxbF9fNklKalhMRV94eGtHdkI1WWpEZWFNeHdrdTB0ZG9Kdw?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-28T06:53:43+00:00",
+    "raw_text": "Metricon marks 50th anniversary with immersive employee experience via The Bite Project marketech apac",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "employee experience"
+      ]
+    },
+    "summary": "Metricon marks 50th anniversary with immersive employee experience via The Bite Project marketech apac"
+  },
+  {
+    "title": "Future of work: What makes a career ‘safe’ in 2035? Why skills, not just degree titles, will decide - Education Times",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNENHV1ZCMS1Va3R6N3owMENianNfcnh1SkhTMjZob085WHphR0V6dG9VSXJDRGg2a2ZLbFJoTkVTdTYxTVUtVEgwNFd4eFBEaFl1V1U1b0IzRklRRDJuTFlYR0FHTXJKMWNuOHhSSGQ3ZXhMQkpCVmJiSE1LTDhnaDBQQmltS2hmVHJOU0Fob0tXWlk1bUFNa1hTS2t4em5NQUNTZUhMcDJkS003cW9qdkVuTk5fMnlMU05yZGhIcHNnLWRrcW1YTWNKZVZWbjd0dVFaLTR1LVVQQVYzMEpJdjFYbVQ0aVZKc2FnWkZtSTTSAfYBQVVfeXFMUDRFaDU5dnBkN25UV21wdVZFcks4SkY5TUlNYmVCZEZ2XzhzaHN6TGt6VXlKUmU0cG8yOU9qMDlybnQ2S3ZYeDlJeFN0QmtGS2h4OEJVU0lPSjlUVXVzRFowR3dON2sxVU5YbXExd0dzOWRMbG5rUUUyMG85eWEyQXh6R3BTb1FzRmRqbGszaGplaTFSWm42RGRERWxPeVZpQVVFamJZWE9ITWQxTVktSVRlWGgxbkZUZXdHZldwNUZJZ1hTVjdSQTkzQWxlbEQ1STNMazdKX2lGVG8zWTdoLUF5Vm9aS3lVNWVKeWlhUHZqaHJKb0hn?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-28T09:35:00+00:00",
+    "raw_text": "Future of work: What makes a career ‘safe’ in 2035? Why skills, not just degree titles, will decide Education Times",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "Future of work: What makes a career ‘safe’ in 2035? Why skills, not just degree titles, will decide Education Times"
+  },
+  {
+    "title": "How Africa’s future of work will be decided - Business Daily",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmpsWVE3cnlLdXpmbkhqTUlwVlAtTVpXaWszbk0zdFJacjF5SUNmM3VYeG1RVDdnRVRwY0ltN3VvOHVRMFJvUFU0elRMTFRhRGVVb0xRaXNVVXRDM216UnR0RjdFMm01UnRjRTA4X3Z1ajNxQWlXV0JvR24xRkxhekJVMXNWQnVnUU8zZUJoQ2E0MktYR0NURG9tWXA2UnlPcGN0cTEwTmRZNURoV3hPOU03VkVmQnVN?oc=5",
+    "source": "Google News: Digital Workplace",
+    "published": "2026-12-27T17:00:00+00:00",
+    "raw_text": "How Africa’s future of work will be decided Business Daily",
+    "categories": [
+      "Digital Workplace"
+    ],
+    "matched_keywords": {
+      "Digital Workplace": [
+        "future of work"
+      ]
+    },
+    "summary": "How Africa’s future of work will be decided Business Daily"
+  },
+  {
+    "title": "Virtual Desktop for Steam Frame Could Slip to January, Its Developer Says - https://vr.org/",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXMzRmRpdkZVYUd0VGdIS0c1VURqZUVOQWVMODJrRkFYV1ZzelgteFdDVnAwb2RxbHF6cVdaWEN1RE5BU0JaXzhoRmZzeUdUWHZTd0Zkb185R19jdjYyYVVqTTN0cWhJYWsxWlQ0c0V1ZG01SGd4WE1rX0twZWJ3OXVaQUdBYnFSQ3U5cDV4ak8tRTBvZE9zMA?oc=5",
+    "source": "Google News: End User Computing",
+    "published": "2026-12-27T18:53:52+00:00",
+    "raw_text": "Virtual Desktop for Steam Frame Could Slip to January, Its Developer Says https://vr.org/",
+    "categories": [
+      "End User Computing"
+    ],
+    "matched_keywords": {
+      "End User Computing": [
+        "virtual desktop"
+      ]
+    },
+    "summary": "Virtual Desktop for Steam Frame Could Slip to January, Its Developer Says https://vr.org/"
+  },
+  {
+    "title": "Just opened: CLEAR Conversational AI & Member Experience Intern - Buttondown",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlVjMjhIcDc2UkhnNzg4LVA3YUk1REU2S0c2SzVYU3FOLUFPYUxGTkpsV0ZHM3VyZC05VDZJT3FXenlkekxfcDktaWNVbkdoWlk2UURTdkJmN0RhTGhkRUEtQk5OMGFwNkFUT3J6RkNzWV9lelNUTHFqa0Vfd0NadDdkcVpfV3RxS09wTkZma2Jobm5tODRB?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-27T21:07:39+00:00",
+    "raw_text": "Just opened: CLEAR Conversational AI & Member Experience Intern Buttondown",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "conversational ai"
+      ]
+    },
+    "summary": "Just opened: CLEAR Conversational AI & Member Experience Intern Buttondown"
+  },
+  {
+    "title": "Report Sees Need for More Clarity on Customer Experience Improvement Efforts - FEDweek",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmdnTDA2WC1RVFgyYlF5Z3A1VVAtbGRXZl9qX0xhc3Fwd2NJT21YWnZZa1JKSENBcXVsTk9hUThNd29OanctVzBMTFpyc1BHY0tPTmFCcE9OZ09SUVhuekE1N2I4bmdPVnVjSm1mUTZua0pJVERiQjU1VDdrMjA1ZzJrTlNDWE5RaFBWZkZkbVAwVFhzNHZueHhOeElzUGNVNVdSeE8yWU5CaWVXNHhPZmxVdkpDTWlYenpsSnJabjRnaVVkcXM2MTJOUQ?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-27T18:21:00+00:00",
+    "raw_text": "Report Sees Need for More Clarity on Customer Experience Improvement Efforts FEDweek",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Report Sees Need for More Clarity on Customer Experience Improvement Efforts FEDweek"
+  },
+  {
+    "title": "Christmas Village vendors and shoppers said booth changes have affected sales and the customer experience - Inquirer.com",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3JuS3RBZm1kZUFFWFpORUx1dngwV3c5TFdjNTFvWjVmN05RMWFtQXFNS2I5Qm1zajQwS1ZYczlNa0tLMllrLXpqQ0hwM1pBSUpnTXJUT3BOTWtZeXQ4dHVxSXRmYW1FYmFscnp1ck5MNDdZUVJFTkVfWU5sVkt1d09SdkdrSF9CTHpoWHVER3M0UDQ0OUI3d2RDeU1zUnlfMVR0dWFENTZSU1k4SDNBclhR?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-27T22:41:31+00:00",
+    "raw_text": "Christmas Village vendors and shoppers said booth changes have affected sales and the customer experience Inquirer.com",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "vendor"
+      ],
+      "Digital Customer Experience": [
+        "customer experience"
+      ]
+    },
+    "summary": "Christmas Village vendors and shoppers said booth changes have affected sales and the customer experience Inquirer.com"
+  },
+  {
+    "title": "AIS Contact Center Wins Two Global Honors at ContactCenterWorld 2026 - kaohoon international",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zNDZKbjVvU2N0SHhHbl9BMkFPdWpmT1NYVGJuQUdpY0hBek4wVHJSeHlra0JIVlBHaGxVUFNKSHlXRWpNdHRPRDFpNkt3M05FRE1zY2EzNmxwbVVUTnBMZA?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-28T09:13:14+00:00",
+    "raw_text": "AIS Contact Center Wins Two Global Honors at ContactCenterWorld 2026 kaohoon international",
+    "categories": [
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Digital Customer Experience": [
+        "contact center"
+      ]
+    },
+    "summary": "AIS Contact Center Wins Two Global Honors at ContactCenterWorld 2026 kaohoon international"
+  },
+  {
+    "title": "Why Would Customers Trust Conversational AI in Insurance with their Money? - - Insurance Edge",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSm9aSTBfYU9LdVBjbmhDeUFkNjFQUk5qSEZ6b0pYOTVtZ2ZYU2ROSFpLdDJhR1Nrd19CTnN2TUZYT0dmdDQxV3JDZUNqU0Nxa1JFT2RqSmJWQ3dDRWNhLXl1cnNjaG1ULW5KZndSTEJQalEwelhDbzZsUTBXWWEwUzZfcmJxTlg3V21pNDdVUDZyTUYzYWthVmdLNUk5aVdmZU15aTkyY1IwTnAtc3pnTkpB?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-27T16:33:14+00:00",
+    "raw_text": "Why Would Customers Trust Conversational AI in Insurance with their Money? - Insurance Edge",
+    "categories": [
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Industry & Market": [
+        "ey"
+      ],
+      "Digital Customer Experience": [
+        "conversational ai"
+      ]
+    },
+    "summary": "Why Would Customers Trust Conversational AI in Insurance with their Money? - Insurance Edge"
+  },
+  {
+    "title": "Medusa Launches Planning Agent, a Conversational AI Media Planner - Digital Journal",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1JpQWtDLUJGaWdLazBEOWxCZ3R1TUJLb1J5RGlGLVF4TG1WZi1ic016VHVadzNweFVNaldZOTgyMVdNSEZXOEdnUklrUUh4T2h2WHczZjVDUXVpSVUzY2Q0bFMxMFVCLTNrYVlPdnlpZXhUTVlUY3hYenZZMHN3Vzl2RGdNN2NGdXFvNGYwejVrREVjaHo3UUJSWWRtMU51cTBPUEpRcWppMmZTT0E?oc=5",
+    "source": "Google News: Digital Customer Experience",
+    "published": "2026-12-27T06:20:38+00:00",
+    "raw_text": "Medusa Launches Planning Agent, a Conversational AI Media Planner Digital Journal",
+    "categories": [
+      "Networks",
+      "Industry & Market",
+      "Digital Customer Experience"
+    ],
+    "matched_keywords": {
+      "Networks": [
+        "lan"
+      ],
+      "Industry & Market": [
+        "launches"
+      ],
+      "Digital Customer Experience": [
+        "conversational ai"
+      ]
+    },
+    "summary": "Medusa Launches Planning Agent, a Conversational AI Media Planner Digital Journal"
+  },
+  {
     "title": "AI Is Handling the Easy Calls. Your Agents Get the Rest - CX Today",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN2xNQ0w2X2pyOThxNVFMekQ0S09idGk3SWUxR3JrT1JFWUt5QVVnUE5GTVQ1Q0dqZEdaMXE4UXJvcC1GdXhXX1o3TEpwelJYNHh6WFY3TktubGtHSTBCaS1YZzc2eVhrajdSY3lGdVo2OWMtU0dXLUFhbjhISlE?oc=5",
     "source": "Google News: Digital Customer Experience",
@@ -995,70 +1222,6 @@
     ],
     "matched_keywords": {},
     "summary": "AI Is Handling the Easy Calls. Your Agents Get the Rest CX Today"
-  },
-  {
-    "title": "Medusa Launches Planning Agent, a Conversational AI Media Planner - TMX Newsfile",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkRuRXhCZDNOUHhOazVCbGF1Wk9DM215TXBoblc1enZLMnlJSG1HVHg1RlRFNmdvc3RPY2tzaGtzTGp3ZVVpSXl4Qlhvdkw0Y1ZWYllDcTgzMVFoYW1paHplQTFSc0tCeVhDY1R3ZFF1WDROUnhQZl9LRHVQUk02T3pyTlZfcHd2QkdwYjlOOUZvakd2YVFXZmJ5QkxfS2F6a29UQ0hSTkNIeXFx?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-27T00:56:00+00:00",
-    "raw_text": "Medusa Launches Planning Agent, a Conversational AI Media Planner TMX Newsfile",
-    "categories": [
-      "Networks",
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "launches"
-      ],
-      "Digital Customer Experience": [
-        "conversational ai"
-      ]
-    },
-    "summary": "Medusa Launches Planning Agent, a Conversational AI Media Planner TMX Newsfile"
-  },
-  {
-    "title": "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First - CX Today",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMndkemlENzhOM3ZKLXpHNEF0Z0JZeVBsUXpPazNkMUxaZEp1YWw1TkstRzM5dkFubnZCNHVraE9mampZYVpnbW1KLUNqbWdmYVplcXROYlgta2QxdnJ2RzZwZ3F0cTJDQmJLM3dLbUYtZXc5QWctblN4cXNlUmxFLVN1ZVpyVWVwRDJZ?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-26T12:05:47+00:00",
-    "raw_text": "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First CX Today",
-    "categories": [
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Digital Customer Experience": [
-        "crm"
-      ]
-    },
-    "summary": "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First CX Today"
-  },
-  {
-    "title": "Medusa Launches Planning Agent, A Conversational AI Media Planner - Mena FN",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVV4Y0VSYlZsblZWUVdzU0dUNHREcFpXNzJBLWJPLTNaRjYtUWh4VUh1Ny13TVNDUm9PbldZLTRNNDFHdzBvQng2c2FNVE1PdHh4SUlsSlRmblFmMkh5dDJvLUloVDZNNHg2VnBNRm5NVHBzVXk4LV8yRmFnYnM5OWJfUHpudFlwTHlwU2pkTGM0TEF5M2JETlFn?oc=5",
-    "source": "Google News: Digital Customer Experience",
-    "published": "2026-12-26T13:24:59+00:00",
-    "raw_text": "Medusa Launches Planning Agent, A Conversational AI Media Planner Mena FN",
-    "categories": [
-      "Networks",
-      "Industry & Market",
-      "Digital Customer Experience"
-    ],
-    "matched_keywords": {
-      "Networks": [
-        "lan"
-      ],
-      "Industry & Market": [
-        "launches"
-      ],
-      "Digital Customer Experience": [
-        "conversational ai"
-      ]
-    },
-    "summary": "Medusa Launches Planning Agent, A Conversational AI Media Planner Mena FN"
   },
   {
     "title": "Retail Banks Must Embrace Conversational AI To Retain Customer Loyalty - Mena FN",
